@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_06",
+ "b": "Malika",
+ "title": "오랜만에 만난 학원 친구",
+ "scene": "거리. {name}이 몇 달 만에 학원 친구를 만난다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Malika? Voy, koʻrishmaganimizga qancha boʻldi!",
+   "ko": "말리카? 와, 우리 못 본 지 얼마나 된 거야!",
+   "v": [
+    "Malika? Voy, qancha boʻldi koʻrishmaganimiz!",
+    "Malika? Voy, koʻpdan beri koʻrinmading!"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "{name}! Rostdan ham senmisan? Umuman oʻzgarmabsan!",
+   "ko": "{name}! 진짜 너야? 하나도 안 변했네!",
+   "v": [
+    "{name}! Rostdan senmisan? Hech oʻzgarmabsan-ku!",
+    "{name}! Haqiqatan senmisan? Hech oʻzgarmagan ekansan!"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Sen ham. Hali ham oʻsha kursga borasanmi?",
+   "ko": "너도. 아직 그 학원 다녀?",
+   "v": [
+    "Sen ham. Hali ham oʻsha kursga borib turibsanmi?",
+    "Sen ham. Hali ham oʻsha kursdasanmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yoʻq, endi ishlayman. Turizm firmasida.",
+   "ko": "아니, 이제 일해. 여행사에서.",
+   "v": [
+    "Yoʻq, endi ishlayapman. Turizm firmasida.",
+    "Yoʻq, endi ishlayman. Turizm kompaniyasida."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Zoʻr-ku! Demak, endi inglizcha gaplashasan.",
+   "ko": "대박! 그럼 이제 영어로 말하겠네.",
+   "v": [
+    "Zoʻr-ku! Endi inglizcha gapiradigan boʻlibsan-da.",
+    "Zoʻr-ku! Demak, inglizcha gapira olasan."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha, lekin mijozlar koʻpincha yaponlar.",
+   "ko": "응, 근데 손님이 대부분 일본 사람이야.",
+   "v": [
+    "Ha, lekin mijozlar koʻpincha yaponlar boʻladi.",
+    "Ha, lekin koʻproq yaponlar kelishadi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yaponcha ham oʻrgandingmi?",
+   "ko": "일본어도 배웠어?",
+   "v": [
+    "Yaponchani ham oʻrgandingmi?",
+    "Yaponchani ham oʻrgandingmi shundayam?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Faqat \"arigato\". Qolganini qoʻl bilan tushuntiraman.",
+   "ko": "\"아리가토\"만. 나머지는 손짓으로 설명해.",
+   "v": [
+    "Faqat \"arigato\"ni. Qolganini qoʻlim bilan tushuntiraman.",
+    "Faqat \"arigato\"ni. Qolganini imo-ishora bilan aytaman."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Koʻrishmaganimizga qancha boʻldi!",
+   "ko": "못 본 지 얼마나 됐어!",
+   "use": "오랜만에 만났을 때"
+  },
+  {
+   "uz": "Umuman oʻzgarmabsan!",
+   "ko": "하나도 안 변했네!",
+   "use": "오랜만에 본 사람에게"
+  },
+  {
+   "uz": "Demak, …",
+   "ko": "그럼, 그러니까 …",
+   "use": "앞 말에서 결론을 낼 때"
+  }
+ ]
+}

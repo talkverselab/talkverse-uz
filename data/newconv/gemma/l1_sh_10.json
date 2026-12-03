@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_10",
+ "b": "Otabek",
+ "title": "지갑을 또 두고 왔어",
+ "scene": "찻집. 계산하려던 {name}이 지갑이 없다는 걸 안다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Otabek, kechirasan, hamyonimni uyda qoldiribman.",
+   "ko": "오타벡, 미안, 지갑을 집에 두고 왔나 봐.",
+   "v": [
+    "Otabek, uzr, hamyonimni uyda unutibman.",
+    "Otabek, kechir, hamyonimni uyda qoldiribman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Voy, yana-ya? Oʻtgan hafta ham shunday boʻlgandi.",
+   "ko": "어이구, 또? 지난주에도 그랬잖아.",
+   "v": [
+    "Voy, yanami? Oʻtgan hafta ham shunaqa boʻlgandi.",
+    "Yanami? Oʻtgan hafta ham xuddi shunaqa boʻldi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Bilaman, bilaman. Ertaga albatta qaytaraman.",
+   "ko": "알아, 알아. 내일 꼭 갚을게.",
+   "v": [
+    "Bilaman, bilaman. Ertaga albatta beraman.",
+    "Bilaman. Ertaga aniq qaytaraman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mayli, choyni men toʻlayman.",
+   "ko": "그래, 차는 내가 낼게.",
+   "v": [
+    "Mayli, choyni men toʻlayveraman.",
+    "Boʻlaverdi, choyni men toʻlayman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Rahmat, doʻstim. Sen haqiqiy doʻstsan.",
+   "ko": "고마워, 친구야. 넌 진짜 친구다.",
+   "v": [
+    "Rahmat, doʻstim. Haqiqiy doʻst ekansan.",
+    "Rahmat, doʻstim. Zoʻr doʻst ekansan."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Lekin bitta sharti bor.",
+   "ko": "근데 조건이 하나 있어.",
+   "v": [
+    "Lekin bitta sharti bor.",
+    "Faqat bitta sharti bor."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Qanaqa shart?",
+   "ko": "무슨 조건?",
+   "v": [
+    "Qanaqa shart?",
+    "Nima shart?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ertaga sen osh qilib berasan. Ikki kishilik!",
+   "ko": "내일 네가 플롭 해 줘. 2인분으로!",
+   "v": [
+    "Ertaga osh qilib berasan. Ikki kishiga!",
+    "Ertaga osh pishirib berasan. Ikki kishilik!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "… qoldiribman",
+   "ko": "…을 두고 왔나 봐",
+   "use": "깜빡 두고 온 걸 알았을 때"
+  },
+  {
+   "uz": "Yana-ya?",
+   "ko": "또야?",
+   "use": "같은 일이 되풀이될 때"
+  },
+  {
+   "uz": "bitta sharti bor",
+   "ko": "조건이 하나 있어",
+   "use": "부탁을 들어주며 조건을 걸 때"
+  }
+ ]
+}

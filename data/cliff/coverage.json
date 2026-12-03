@@ -8,14 +8,14 @@
  },
  "bands": [
   {
-   "band": "L0·R1",
+   "band": "L0",
    "ranks": [
     1,
-    63
+    92
    ],
-   "size": 63,
-   "hit": 56,
-   "pct": 88.9,
+   "size": 92,
+   "hit": 73,
+   "pct": 79.3,
    "missing": [
     "va",
     "ular",
@@ -23,19 +23,7 @@
     "-adigan (미래 분사)",
     "odam",
     "alloh",
-    "agar"
-   ]
-  },
-  {
-   "band": "R2",
-   "ranks": [
-    64,
-    92
-   ],
-   "size": 29,
-   "hit": 17,
-   "pct": 58.6,
-   "missing": [
+    "agar",
     "yoki",
     "-yotgan (진행 분사)",
     "boshqa",
@@ -51,7 +39,7 @@
    ]
   },
   {
-   "band": "R3",
+   "band": "L1",
    "ranks": [
     93,
     232
@@ -150,7 +138,7 @@
    ]
   },
   {
-   "band": "R4",
+   "band": "L2",
    "ranks": [
     233,
     690
@@ -548,7 +536,7 @@
    ]
   },
   {
-   "band": "~1000",
+   "band": "L3",
    "ranks": [
     691,
     1000

@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_05",
+ "b": "Ravshan",
+ "title": "택시 기사와 수다",
+ "scene": "택시 안. 기사가 우즈베크어로 말하는 {name}에게 이것저것 묻는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Assalomu alaykum. Chilonzorga borasizmi?",
+   "ko": "안녕하세요. 칠론조르 가세요?",
+   "v": [
+    "Assalomu alaykum. Chilonzorga borasizmi?",
+    "Salom. Chilonzorga borasizmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Boraman, oʻtiring. Voy, oʻzbekcha bilasizmi?",
+   "ko": "가요, 타세요. 어, 우즈베크어 하시네요?",
+   "v": [
+    "Boraman, oʻtiring. Voy, oʻzbekcha gapirasizmi?",
+    "Boramiz, oʻtiring. Iye, oʻzbekcha bilasizmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ozroq bilaman. Bir yildan beri shu yerdaman.",
+   "ko": "조금 해요. 여기 온 지 1년 됐어요.",
+   "v": [
+    "Ozroq bilaman. Bir yildan beri shu yerdaman.",
+    "Shundaycha bilaman. Bir yildan beri shu yerdaman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Barakalla! Qayerda oʻrgandingiz?",
+   "ko": "잘하시네! 어디서 배웠어요?",
+   "v": [
+    "Barakalla! Qayerda oʻrgandingiz?",
+    "Qoyil! Qayerda oʻrgandingiz?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Kursda, yana bozorda. Bozor eng yaxshi ustoz.",
+   "ko": "학원에서요, 그리고 시장에서요. 시장이 최고의 선생님이에요.",
+   "v": [
+    "Kursda, yana bozorda. Bozor eng yaxshi ustoz.",
+    "Kursda, keyin bozorda. Bozor eng zoʻr ustoz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha-ha, toʻgʻri aytasiz! Savdolashishni ham bilsangiz kerak.",
+   "ko": "하하, 맞는 말이에요! 흥정도 하실 줄 알겠네요.",
+   "v": [
+    "Ha-ha, toʻgʻri aytasiz! Savdolashishni ham bilsangiz kerak.",
+    "Ha-ha, gapingiz toʻgʻri! Savdolashishni ham bildingiz-da."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Albatta. Shuning uchun sizdan ham chegirma soʻrayman.",
+   "ko": "물론이죠. 그래서 기사님한테도 깎아 달라고 할 거예요.",
+   "v": [
+    "Albatta. Shuning uchun sizdan ham chegirma soʻrayman.",
+    "Albatta. Shunga sizdan ham chegirma soʻrayman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Voy, qoyil! Mayli, oʻn ming kam bering.",
+   "ko": "아이고, 졌네요! 좋아요, 만 숨 덜 주세요.",
+   "v": [
+    "Voy, qoyil! Mayli, oʻn ming kam bering.",
+    "Voy, gap yoʻq! Mayli, oʻn ming kamroq bering."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Barakalla!",
+   "ko": "잘했어요! 장하네!",
+   "use": "칭찬할 때"
+  },
+  {
+   "uz": "Toʻgʻri aytasiz.",
+   "ko": "맞는 말씀이에요.",
+   "use": "상대 말에 맞장구칠 때"
+  },
+  {
+   "uz": "Qoyil!",
+   "ko": "대단해요, 졌어요!",
+   "use": "감탄하거나 손들 때"
+  }
+ ]
+}

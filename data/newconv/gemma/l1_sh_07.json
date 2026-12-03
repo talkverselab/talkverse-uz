@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_07",
+ "b": "Bekzod",
+ "title": "레기스탄에서 사진 부탁",
+ "scene": "사마르칸트 레기스탄 광장. {name}이 지나가는 사람에게 사진을 부탁한다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Kechirasiz, rasmga tushirib bera olasizmi?",
+   "ko": "실례지만, 사진 좀 찍어 주실 수 있어요?",
+   "v": [
+    "Kechirasiz, rasmga olib bera olasizmi?",
+    "Uzr, rasmga tushirib bera olasizmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Albatta. Registon orqada chiqsinmi?",
+   "ko": "물론이죠. 레기스탄이 뒤에 나오게 할까요?",
+   "v": [
+    "Albatta. Registon orqada chiqsinmi?",
+    "Albatta. Orqada Registon ko'rinsinmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ha, iltimos. Hammasi koʻrinsin.",
+   "ko": "네, 부탁해요. 전부 다 보이게요.",
+   "v": [
+    "Ha, iltimos. Hammasi ko'rinsin.",
+    "Ha, iltimos. Hammasi sig'sin."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bir, ikki, uch... Kuling! Ana, boʻldi.",
+   "ko": "하나, 둘, 셋… 웃으세요! 자, 됐어요.",
+   "v": [
+    "Bir, ikki, uch... Kuling! Bo'ldi.",
+    "Bir, ikki, uch... Kuling! Mana, bo'ldi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Voy, juda chiroyli chiqibdi! Rahmat.",
+   "ko": "와, 정말 예쁘게 나왔네요! 고마워요.",
+   "v": [
+    "Voy, juda chiroyli chiqibdi! Rahmat.",
+    "Voy, zo'r chiqibdi-ku! Rahmat."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Arzimaydi. Samarqandga birinchi marta keldingizmi?",
+   "ko": "별말씀을요. 사마르칸트는 처음 오셨어요?",
+   "v": [
+    "Arzimaydi. Samarqandga birinchi marta keldingizmi?",
+    "Arzimaydi. Samarqandga birinchi bor keldingizmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ha. Lekin oxirgi marta emas, shekilli.",
+   "ko": "네. 근데 마지막은 아닐 것 같아요.",
+   "v": [
+    "Ha. Lekin oxirgi marta emas, shekilli.",
+    "Ha. Lekin oxirgisi bo'lmasa kerak."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Toʻgʻri. Kechqurun yana keling, chiroqlar yonganda yanada zoʻr.",
+   "ko": "그럼요. 저녁에 또 오세요, 불 켜지면 더 멋져요.",
+   "v": [
+    "To'g'ri. Kechqurun yana keling, chiroqlar yonganda yanada zo'r.",
+    "To'g'ri. Kechqurun yana keling, chiroqlar yonganda yanada chiroyli."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "rasmga tushirib bera olasizmi?",
+   "ko": "사진 찍어 주실 수 있어요?",
+   "use": "사진을 부탁할 때"
+  },
+  {
+   "uz": "Arzimaydi.",
+   "ko": "별말씀을요.",
+   "use": "고맙다는 말에 답할 때"
+  },
+  {
+   "uz": "…, shekilli.",
+   "ko": "…인 것 같아요.",
+   "use": "짐작을 말할 때"
+  }
+ ]
+}

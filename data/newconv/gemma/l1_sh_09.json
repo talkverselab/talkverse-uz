@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_09",
+ "b": "Nargiza",
+ "title": "집에 뭐 가져갈까",
+ "scene": "전화. 내일 친구 집에 초대받은 {name}이 무엇을 가져갈지 묻는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Nargiza, ertaga uyingga nima olib boray?",
+   "ko": "나르기자, 내일 너희 집에 뭐 가져갈까?",
+   "v": [
+    "Nargiza, ertaga nima olib kelay?",
+    "Nargiza, ertaga uyingga nima olib boray?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Hech narsa kerak emas. Oʻzing kelsang boʻldi.",
+   "ko": "아무것도 필요 없어. 너만 오면 돼.",
+   "v": [
+    "Hech narsa shart emas. Oʻzing kelsang boʻldi.",
+    "Hech narsa kerak emas. Shunchaki kel."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Boʻlmaydi-da. Quruq qoʻl bilan bormayman.",
+   "ko": "그건 안 되지. 빈손으로는 안 가.",
+   "v": [
+    "Yomon-da. Quruq qoʻl bilan bormayman.",
+    "Boʻlmaydi-da. Quruq qoʻl bilan kirmayman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mayli, unda non olib kel. Bizda shunaqa odat.",
+   "ko": "그래, 그럼 빵 사 와. 우리는 그런 풍습이 있어.",
+   "v": [
+    "Mayli, unda non olib kel. Bizda shunaqa.",
+    "Mayli, unda non olib kel. Odatimiz shunaqa."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Faqat nonmi? Shirinlik ham olaymi?",
+   "ko": "빵만? 단것도 살까?",
+   "v": [
+    "Faqat nonmi? Shirinlik ham olaymi?",
+    "Faqat nonmi? Biror shirinlik ham olsammi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Onam tort pishiryapti. Ikkita shirinlik koʻp boʻladi.",
+   "ko": "엄마가 케이크 굽고 계셔. 단것이 두 개면 너무 많아.",
+   "v": [
+    "Onam tort pishiryapti. Ikkita koʻp boʻladi.",
+    "Onam tort pishiryapti. Shirinlik koʻp boʻlib ketadi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Xoʻp. Lekin onangga gul olib boraman.",
+   "ko": "알았어. 그래도 어머니께 꽃은 가져갈게.",
+   "v": [
+    "Xoʻp. Lekin onangga gul olib boraman.",
+    "Boʻpti. Lekin onangga gul olib kelaman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda onam seni mendan ham yaxshi koʻrib qoladi!",
+   "ko": "그럼 엄마가 나보다 너를 더 좋아하시겠다!",
+   "v": [
+    "Unda onam seni mendan ham yaxshi koʻradi!",
+    "Unda onam seni mendan ham koʻproq yaxshi koʻradi!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Oʻzing kelsang boʻldi.",
+   "ko": "너만 오면 돼.",
+   "use": "손님에게 아무것도 가져오지 말라고 할 때"
+  },
+  {
+   "uz": "quruq qoʻl bilan",
+   "ko": "빈손으로",
+   "use": "남의 집에 갈 때"
+  },
+  {
+   "uz": "Xoʻp.",
+   "ko": "알았어, 그래.",
+   "use": "부탁이나 말에 따를 때"
+  }
+ ]
+}

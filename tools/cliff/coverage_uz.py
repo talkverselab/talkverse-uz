@@ -43,8 +43,8 @@ def main(src, paths):
     bal = Counter({t: f * wgt for t, f in tok['spoken'].items()}); bal.update(tok['web'])
     rows, ends, _, _ = C.cliff(bal)
     rank = {t: r for r, t, _, _ in rows}
-    cuts = [('L0·R1', 1, ends['R1']), ('R2', ends['R1'] + 1, ends['R2']), ('R3', ends['R2'] + 1, ends['R3']),
-            ('R4', ends['R3'] + 1, ends['R4']), ('~1000', ends['R4'] + 1, 1000)]
+    # 구간 이름(2026-12-03 uk 공지 4ce197d8: L0A·L0B 를 L0 하나로) — L0 = 60%까지, L1 70%, L2 80%, L3 = 가르치는 끝 1,000위
+    cuts = [('L0', 1, ends['R2']), ('L1', ends['R2'] + 1, ends['R3']), ('L2', ends['R3'] + 1, ends['R4']), ('L3', ends['R4'] + 1, 1000)]
     eps = dialogue_lines(paths)
     seen, per_ep = set(), {}
     for e, lines in eps.items():

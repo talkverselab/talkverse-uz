@@ -35,3 +35,5 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 ## 참고 자료
 - 음성학: `~/talkverse/grammar-anim/phon/`(읽기만). 우즈베크어는 인벤토리 표에 없음 → `src/phoible/phoible.csv` Inventory 603(uzn)에서 뽑는다.
 - 기준 문서: `~/talkverse/VI_STANDARD.md` · `~/talkverse/NOTICES.md`.
+
+- **구간 이름(2026-12-03 uk 공지 4ce197d8, L0A·L0B → L0 하나)**: L0 = 1~92위 · L1 = 93~232 · L2 = 233~690 · L3 = 691~1,000위(가르치는 끝). 옛 표기 R1·R2 = L0, R3 = L1, R4 = L2. 도구 안 변수 이름(ends R1~R4)은 그대로.
