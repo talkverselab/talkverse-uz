@@ -1,0 +1,135 @@
+name: uz_app
+description: "Talkverse — 언어 학습 앱 (uz 빌드, vi 기반 초기 복제)"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  package_info_plus: ^10.2.2
+
+  # Talkverse ID 로그인 + 스토어 결제(평생 이용권) — 한자 앱과 같은 구성(2026-11-02)
+  http: ^1.6.0
+  flutter_web_auth_2: ^5.1.0
+  flutter_secure_storage: ^11.2.0
+  sign_in_with_apple: ^8.2.0
+  crypto: ^3.0.8
+  in_app_purchase: ^3.3.1
+  in_app_purchase_storekit: ^0.4.16
+  url_launcher: ^6.3.3
+  cupertino_icons: ^1.0.8
+
+  # Audio (회화/발음 재생 — vbee.ai 합성 mp3 우선, 없으면 기기 TTS 폴백)
+  audioplayers: ^6.1.0
+  flutter_tts: ^4.2.0
+  record: ^6.2.1   # 성조연습 마이크 녹음(16kHz PCM) — 기기 안에서만 분석
+  speech_to_text: ^7.4.0 # 문장 말하기(음성 인식)
+  talkverse_pitch:   # 음높이 추적·곡선 비교 모듈(uk 담당 원본 ~/talkverse/talkverse-pitch 를 복사 — 여기서 고치지 말 것)
+    path: packages/talkverse_pitch
+  video_player: ^2.14.1
+
+  # Storage (학습 진도/설정 로컬 저장)
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+
+  # Util
+  flutter_svg: ^2.0.10+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Launcher icons
+  flutter_launcher_icons: ^0.14.1
+
+# 앱 아이콘: daydream 연두(#C7FFD6) 배경 + 다크 말풍선 + 흰 "Vt"
+# (branding/icons/A-vietnamese.svg → tool/make_icon_vi.py 로 PNG 생성)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/vi_icon.png"
+  adaptive_icon_background: "#C7FFD6"
+  adaptive_icon_foreground: "assets/icon/vi_icon_fg.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  # 본문·제목 = Be Vietnam Pro(베트남어 전용 설계 — 성조 2단 쌓임·đ ơ ư 또렷, OFL; 사용자 결정 2026-11-02 "좋은거 하나로").
+  # 옛 Raleway 는 latin 서브셋이라 ạ ậ ề 같은 성조 글자가 없어 시스템 폰트와 섞여 보였다.
+  # 한국어 글리프는 시스템 폴백(Noto)이 처리. 모노 강조 = Source Code Pro.
+  fonts:
+    - family: BeVietnamPro
+      fonts:
+        - asset: assets/fonts/BeVietnamPro-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BeVietnamPro-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/BeVietnamPro-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/BeVietnamPro-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/BeVietnamPro-ExtraBold.ttf
+          weight: 800
+    - family: SourceCodePro
+      fonts:
+        - asset: assets/fonts/SourceCodePro-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/SourceCodePro-SemiBold.ttf
+          weight: 600
+
+  assets:
+    # 콘텐츠 데이터 (JSON 직접 로딩)
+    - assets/data/alphabet/
+    - assets/audio/alpha/south/
+    - assets/audio/alpha/north/
+    - assets/images/ipa/
+    - assets/images/sagittal/
+    - assets/data/sentences/
+    - assets/data/sentences/addr/
+    - assets/data/words/
+    - assets/data/freq/
+    - assets/data/cliff/
+    - assets/data/script_rev.json
+    - assets/data/curriculum_vi.json
+    - assets/data/tone_drill.json
+    - assets/data/grammar/
+    - assets/data/dialogues/
+    - assets/data/dialogues/south/
+    - assets/data/dialogues/south/R1/friends/
+    - assets/data/dialogues/south/R1/life/
+    - assets/data/dialogues/south/R1/work/
+    - assets/data/dialogues/south/R1/study/
+    - assets/data/dialogues/south/R1/travel/
+    - assets/data/dialogues/south/R1/culture/
+    - assets/data/dialogues/south/R1/love/
+    - assets/data/dialogues/south/R1/chat/
+    - assets/data/dialogues/north/
+    - assets/data/dialogues/north/R1/friends/
+    - assets/data/dialogues/north/R1/life/
+    - assets/data/dialogues/north/R1/work/
+    - assets/data/dialogues/north/R1/study/
+    - assets/data/dialogues/north/R1/travel/
+    - assets/data/dialogues/north/R1/culture/
+    - assets/data/dialogues/north/R1/love/
+    - assets/data/dialogues/north/R1/chat/
+    - assets/data/wordsets/
+    - assets/data/opi/
+    - assets/data/map_places.json
+    # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee. R1=여성, R2 챗=A(anh)남성·B(em)여성.
+    - assets/audio/
+    - assets/audio/north/female/
+    - assets/audio/south/female/
+    - assets/audio/south/male/
+    # 브랜딩 이미지 / 아이콘
+    - assets/images/
+    - assets/icon/
+    # 캐릭터/무기 스프라이트 (GPT 생성 → tool/import_assets3.py로 슬라이스)
+    - assets/character/
+    - assets/weapons/

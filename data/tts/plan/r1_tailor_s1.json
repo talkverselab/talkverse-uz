@@ -1,0 +1,32 @@
+{
+ "ep": "r1_tailor_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "shy"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "worried"
+  ],
+  "8": [
+   "teasing"
+  ]
+ }
+}

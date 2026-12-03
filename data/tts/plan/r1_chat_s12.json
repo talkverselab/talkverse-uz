@@ -1,0 +1,32 @@
+{
+ "ep": "r1_chat_s12",
+ "cast": {
+  "B": "woman_o"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "amused"
+  ],
+  "4": [
+   "shout"
+  ],
+  "5": [
+   "teasing"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "excited"
+  ],
+  "8": [
+   "worried"
+  ]
+ }
+}

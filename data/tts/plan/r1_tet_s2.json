@@ -1,0 +1,32 @@
+{
+ "ep": "r1_tet_s2",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "stiff"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

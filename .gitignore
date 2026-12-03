@@ -1,0 +1,70 @@
+# Flutter / Dart
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+.flutter-plugins
+.flutter-plugins-dependencies
+**/*.iml
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Android
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/android/**/GeneratedPluginRegistrant.*
+**/android/app/release/
+*.keystore
+*.jks
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/App.framework
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Project-local
+tmp/
+tmp_vsl/
+_archive_old_db/
+_run.log
+_diag.txt
+_dev.txt
+_logcat.txt
+_build.log
+_shot*.png
+_s[0-9]*.png
+_splash*.png
+_uni*.png
+_main*.png
+_journey*.png
+_skill*.png
+
+# Audio binaries (vbee.ai 합성 mp3는 용량이 커서 git 제외)
+assets/audio/*.mp3
+
+# 임시 스크린샷·로그
+tmp_*.png
+tmp_*.log
+
+# 서명 키 (로컬 전용)
+android/key.properties
+android/app/signing-key.jks
+
+# 분석 작업용 말뭉치 (로컬 전용 — 저장소에 올리지 않는다)
+corpus/
+.wrangler/
+data/review/records.json

@@ -1,0 +1,32 @@
+{
+ "ep": "r1_laundry_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "amused"
+  ],
+  "5": [
+   "shout"
+  ],
+  "6": [
+   "teasing"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

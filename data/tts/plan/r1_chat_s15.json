@@ -1,0 +1,35 @@
+{
+ "ep": "r1_chat_s15",
+ "cast": {
+  "B": "man_y"
+ },
+ "cast_f": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "worried"
+  ],
+  "8": [
+   "cheerful"
+  ]
+ }
+}

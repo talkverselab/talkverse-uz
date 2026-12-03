@@ -1,0 +1,32 @@
+{
+ "ep": "r1_rooftop_s2",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "gentle"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "excited"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

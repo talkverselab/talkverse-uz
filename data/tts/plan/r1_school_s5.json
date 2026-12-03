@@ -1,0 +1,32 @@
+{
+ "ep": "r1_school_s5",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "worried"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "worried"
+  ],
+  "5": [
+   "polite"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "teasing"
+  ]
+ }
+}

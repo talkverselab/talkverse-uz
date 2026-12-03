@@ -1,0 +1,32 @@
+{
+ "ep": "r1_cafe_s2",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

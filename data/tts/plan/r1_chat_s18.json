@@ -1,0 +1,32 @@
+{
+ "ep": "r1_chat_s18",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "surprised"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "polite"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "teasing"
+  ]
+ }
+}

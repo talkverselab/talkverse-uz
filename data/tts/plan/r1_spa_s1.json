@@ -1,0 +1,32 @@
+{
+ "ep": "r1_spa_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "polite"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "shout"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "shout"
+  ],
+  "7": [
+   "shout"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "ep": "r1_bus_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "polite"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "shout"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

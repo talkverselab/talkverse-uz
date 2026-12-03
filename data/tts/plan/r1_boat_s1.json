@@ -1,0 +1,32 @@
+{
+ "ep": "r1_boat_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "shout"
+  ],
+  "4": [
+   "worried"
+  ],
+  "5": [
+   "gentle"
+  ],
+  "6": [
+   "surprised"
+  ],
+  "7": [
+   "amused"
+  ],
+  "8": [
+   "flustered"
+  ]
+ }
+}

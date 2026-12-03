@@ -1,0 +1,32 @@
+{
+ "ep": "r1_wedding_s1",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "surprised"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "worried"
+  ],
+  "8": [
+   "cheerful"
+  ]
+ }
+}

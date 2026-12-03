@@ -1,0 +1,29 @@
+twist 5
+read cơ=꺼 nhé=녜 nhỉ=니 thế=테 vâng=벙 ôi=오이 đáng=당 đấy=더이
+expr chưa|đúng không|cơ mà|đáng yêu
+note 1 có ai ngồi chưa = 누가 앉았나요(자리 확인) — 여성이 먼저 다가감
+note 2 chưa đâu = 아직 아니에요 · cứ … tự nhiên = 편하게 ~하세요
+note 3 đúng không = 맞죠?
+note 4 ừ = 응(가벼운 긍정) · hay thế = 그렇게 잘(북부)
+note 5 반전(콜백 r1_market_s2): 고추 때문에 울던 장면을 봤음 · chỗ = ~ 있는 곳
+note 6 tại … chứ = ~때문이지 · có … đâu = 전혀 ~ 안 했어(부정)
+note 7 cơ mà = 근데(북부 구어) · đáng yêu = 귀엽다 — 심쿵
+note 8 외우고 싶은 한 줄 — 다음 약속
+[m]
+1 B polite | Anh ơi, bàn này còn trống không ạ? | 저기요, 이 테이블 비었어요?
+2 A gentle | Còn trống. Mời em ngồi. | 네, 비었어요. 앉으세요.
+3 B cheerful | Anh là người Hàn phải không? | 한국 분 맞죠?
+4 A surprised | Đúng rồi. Sao em biết hay thế? | 네. 어떻게 그렇게 잘 아세요?
+5 B teasing | Hôm qua em thấy anh khóc ở xe bánh mì. | 어제 반미 수레 앞에서 우시는 거 봤어요.
+6 A flustered | Trời… tại ớt chứ, anh có muốn khóc đâu! | 아이고… 고추 때문이지, 제 탓 아니에요!
+7 B gentle | Em biết. Nhưng anh khóc trông đáng yêu lắm. | 알아요. 근데 우는 모습 귀여웠어요.
+8 A shy | Thế… mai mình đi ăn bánh mì cùng nhé? | 그럼… 내일 같이 반미 먹으러 갈래요?
+[f]
+1 B polite | Xin lỗi, bàn này còn trống không em? | 저기요, 이 테이블 비었어요?
+2 A polite | Dạ còn. Anh ngồi đi ạ. | 네, 비었어요. 앉으세요.
+3 B cheerful | Em là người Hàn phải không? | 한국 분 맞죠?
+4 A surprised | Dạ đúng. Sao anh biết hay thế? | 네. 어떻게 그렇게 잘 아세요?
+5 B teasing | Hôm qua anh thấy em khóc ở xe bánh mì. | 어제 반미 수레 앞에서 우시는 거 봤어요.
+6 A flustered | Trời… tại ớt chứ, em có muốn khóc đâu! | 아이고… 고추 때문이지, 제 탓 아니에요!
+7 B gentle | Anh biết. Nhưng em khóc trông đáng yêu lắm. | 알아요. 근데 우는 모습 귀여웠어요.
+8 A shy | Thế… mai mình đi ăn bánh mì cùng nhé? | 그럼… 내일 같이 반미 먹으러 갈래요?

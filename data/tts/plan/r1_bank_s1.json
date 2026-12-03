@@ -1,0 +1,32 @@
+{
+ "ep": "r1_bank_s1",
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": {
+  "1": [
+   "worried"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "stiff"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "shout"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "excited"
+  ]
+ }
+}

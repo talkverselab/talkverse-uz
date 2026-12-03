@@ -1,0 +1,29 @@
+twist 7
+read dặn=잔 hôn=혼 nhé=녜 nhầm=념 nhỉ=니 sang=상 thế=테 trải=짜이 vâng=벙 đấy=더이 ơ=어
+expr vâng|ai|đâu|thôi chết
+note 1 nhận phòng = 체크인 · phải không = 맞죠?
+note 2 đặt trước = 미리 예약하다
+note 3 phòng đôi = 더블룸
+note 4 có một mình = 혼자뿐
+note 5 vừa nãy = 아까(북부) · dặn = 부탁해 두다 · trải = 깔다
+note 6 có … đâu = 전혀 ~ 안 했어 · cái đấy = 그거(북부)
+note 7 카오스: thôi chết = 아차 · nhầm = 잘못 · phòng tân hôn = 신혼 방
+note 8 cứ để đấy = 그냥 둬요 · cho anh xin luôn = 저 주세요 — 심쿵 한 방
+[m]
+1 B polite | Dạ, anh nhận phòng ạ? | 체크인하시나요?
+2 A polite | Ừ, anh có đặt phòng, tên {name}. | {name}(으)로 예약했어요.
+3 B cheerful | Vâng, em thấy rồi. Phòng đôi cho hai người ạ. | 네, 확인됐어요. 2인 더블룸이에요.
+4 A surprised | Hai người? Đâu có, anh đi một mình mà. | 두 명이요? 아니요, 혼자 왔는데요.
+5 B flustered | Ơ thế lúc nãy ai đặt hoa hồng ạ? | 어, 그럼 아까 장미꽃은 누가 주문했어요?
+6 A flustered | Hoa hồng? Anh có biết gì đâu! | 장미요? 저 그런 거 몰라요!
+7 B surprised | Chết, em xếp nhầm anh vào phòng trăng mật! | 헉, 제가 신혼여행 방으로 잘못 배정했어요!
+8 A amused | Thôi khỏi đổi. Hoa đấy để anh giữ luôn! | 안 바꿔도 돼요. 그 장미는 제가 가질게요!
+[f]
+1 B polite | Dạ, chị nhận phòng ạ? | 체크인하시나요?
+2 A polite | Ừ, chị có đặt phòng, tên {name}. | {name}(으)로 예약했어요.
+3 B cheerful | Vâng, em thấy rồi. Phòng đôi cho hai người ạ. | 네, 확인됐어요. 2인 더블룸이에요.
+4 A surprised | Hai người? Đâu có, chị đi một mình mà. | 두 명이요? 아니요, 혼자 왔는데요.
+5 B flustered | Ơ thế lúc nãy ai đặt hoa hồng ạ? | 어, 그럼 아까 장미꽃은 누가 주문했어요?
+6 A flustered | Hoa hồng? Chị có biết gì đâu! | 장미요? 저 그런 거 몰라요!
+7 B surprised | Chết, em xếp nhầm chị vào phòng trăng mật! | 헉, 제가 신혼여행 방으로 잘못 배정했어요!
+8 A amused | Thôi khỏi đổi. Hoa đấy để chị giữ luôn! | 안 바꿔도 돼요. 그 장미는 제가 가질게요!

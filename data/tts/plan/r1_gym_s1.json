@@ -1,0 +1,32 @@
+{
+ "ep": "r1_gym_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "cheerful"
+  ],
+  "2": [
+   "excited"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "amused"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "teasing"
+  ],
+  "8": [
+   "sad"
+  ]
+ }
+}

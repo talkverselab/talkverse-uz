@@ -1,0 +1,32 @@
+{
+ "ep": "r1_moto_s5",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "cheerful"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "polite"
+  ],
+  "6": [
+   "shout"
+  ],
+  "7": [
+   "flustered"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

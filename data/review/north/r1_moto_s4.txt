@@ -1,0 +1,29 @@
+twist 6
+read cậu=꺼우 cổ=꼬 giời=저이 hà=하 nghìn=응인 nhé=녜 nội=노이 thế=테 ôi=오이 ơ=어
+expr chứ|tiền lẻ|ôi giời|hộ|miễn
+note 1 phố cổ = 구시가지 · có qua … không = ~ 지나가요?
+note 2 có chứ = 그럼(당연)
+note 3 chết = 어쩌지 · toàn tờ = 온통 ~짜리 지폐
+note 4 ôi giời = 아이고 · lấy đâu ra = 어디서 나 · tiền lẻ = 잔돈
+note 5 phải xuống xe = 내려야 하다
+note 6 반전 시작: trả hộ = 대신 내 주다(북부 hộ)
+note 7 ơ = 어? · mọi người = 다들
+note 8 tốt bụng = 인심 좋다 · miễn = 면제하다
+[m]
+1 A polite | Chú ơi, xe này có đi phố cổ không ạ? | 아저씨, 이 버스 구시가지 가요?
+2 B cheerful | Có chứ cháu! Lên đi, tám nghìn thôi. | 가지! 타, 8천 동밖에 안 해.
+3 A flustered | Dạ… cháu chỉ có tờ năm trăm nghìn. | 저… 50만 동짜리밖에 없어요.
+4 B surprised | Trời ơi, năm trăm? Chú làm gì có tiền trả lại! | 아이고, 50만? 거스름돈이 없는데!
+5 A worried | Thế… cháu phải xuống ạ? | 그럼… 내려야 해요?
+6 B shout | Khoan! Ai có tiền lẻ không? Trả hộ cháu nó với! | 잠깐! 잔돈 있는 분? 얘 것 좀 내 주세요!
+7 A surprised | Ơ… sao mọi người trả tiền hộ cháu thế ạ? | 네… 왜 다들 제 차비를 내 줘요?
+8 B gentle | Người Hà Nội tốt bụng mà… chú cũng không lấy tiền! | 하노이 사람들 인심 좋거든… 아저씨도 돈 안 받을게!
+[f]
+1 A polite | Chú ơi, xe này có đi phố cổ không ạ? | 아저씨, 이 버스 구시가지 가요?
+2 B cheerful | Có chứ cháu! Lên đi, tám nghìn thôi. | 가지! 타, 8천 동밖에 안 해.
+3 A flustered | Dạ… cháu chỉ có tờ năm trăm nghìn. | 저… 50만 동짜리밖에 없어요.
+4 B surprised | Trời ơi, năm trăm? Chú làm gì có tiền trả lại! | 아이고, 50만? 거스름돈이 없는데!
+5 A worried | Thế… cháu phải xuống ạ? | 그럼… 내려야 해요?
+6 B shout | Khoan! Ai có tiền lẻ không? Trả hộ cháu nó với! | 잠깐! 잔돈 있는 분? 얘 것 좀 내 주세요!
+7 A surprised | Ơ… sao mọi người trả tiền hộ cháu thế ạ? | 네… 왜 다들 제 차비를 내 줘요?
+8 B gentle | Người Hà Nội tốt bụng mà… chú cũng không lấy tiền! | 하노이 사람들 인심 좋거든… 아저씨도 돈 안 받을게!

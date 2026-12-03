@@ -1,0 +1,35 @@
+{
+ "ep": "r1_bookstore_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "cast_f": {
+  "B": "khoa"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "neutral"
+  ],
+  "4": [
+   "teasing"
+  ],
+  "5": [
+   "flustered"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "gentle"
+  ]
+ }
+}

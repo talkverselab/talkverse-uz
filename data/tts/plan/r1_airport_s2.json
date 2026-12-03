@@ -1,0 +1,32 @@
+{
+ "ep": "r1_airport_s2",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": [
+   "surprised"
+  ],
+  "2": [
+   "flustered"
+  ],
+  "3": [
+   "polite"
+  ],
+  "4": [
+   "cheerful"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "amused"
+  ],
+  "7": [
+   "worried"
+  ],
+  "8": [
+   "excited"
+  ]
+ }
+}

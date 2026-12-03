@@ -1,0 +1,32 @@
+{
+ "ep": "r1_food_s1",
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "cheerful"
+  ],
+  "3": [
+   "worried"
+  ],
+  "4": [
+   "surprised"
+  ],
+  "5": [
+   "stiff"
+  ],
+  "6": [
+   "excited"
+  ],
+  "7": [
+   "surprised"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

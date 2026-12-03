@@ -1,0 +1,32 @@
+{
+ "ep": "r1_clinic_s1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": [
+   "polite"
+  ],
+  "2": [
+   "worried"
+  ],
+  "3": [
+   "gentle"
+  ],
+  "4": [
+   "stiff"
+  ],
+  "5": [
+   "surprised"
+  ],
+  "6": [
+   "flustered"
+  ],
+  "7": [
+   "cheerful"
+  ],
+  "8": [
+   "amused"
+  ]
+ }
+}

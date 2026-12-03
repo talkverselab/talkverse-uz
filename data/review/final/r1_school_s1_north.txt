@@ -1,0 +1,23 @@
+twist 7
+read cậu=꺼우 nhé=녜 nhỉ=니 thật=텃 thế=테 to=또 tớ=떠 ôi=오이 đấy=더이 ngôn=응온 ngữ=응으 trao=짜오
+expr cậu|tớ|à|thật á|khó
+note 1 à = ~야?
+note 6 thật á = 진짜?(북부)
+[m]
+1 B cheerful | Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ. | 너 한국 사람 맞지? 나 언어 교환하고 싶어.
+2 A surprised | Ừ, được chứ. Cậu nói tiếng Hàn được à? | 응, 좋아. 너 한국말 할 줄 알아?
+3 B shy | Tớ mới học. Cậu dạy tớ câu đầu tiên nhé. | 나 이제 배워. 첫 문장 가르쳐 줘.
+4 A polite | Cậu muốn học câu gì? | 어떤 문장 배우고 싶어?
+5 B excited | Câu "tớ thích cậu" đi. Khó không? | 나 너 좋아해" 문장으로. 어려워?
+6 A flustered | Câu đó... hơi khó nói thật á. | 그 문장... 말하기 좀 어려워.
+7 B gentle | Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa. | 정말? 나 그냥 공부만 하고 싶었는데. 너 얼굴 빨개졌네.
+8 A shy | {name} sẽ dạy cậu câu khác trước nhé. | {name}은 다른 문장부터 가르쳐 줄게.
+[f]
+1 B cheerful | Cậu người Hàn đúng không? Tớ muốn trao đổi ngôn ngữ. | 너 한국 사람 맞지? 나 언어 교환하고 싶어.
+2 A surprised | Ừ, được chứ. Cậu nói tiếng Hàn được à? | 응, 좋아. 너 한국말 할 줄 알아?
+3 B shy | Tớ mới học. Cậu dạy tớ câu đầu tiên nhé. | 나 이제 배워. 첫 문장 가르쳐 줘.
+4 A polite | Cậu muốn học câu gì? | 어떤 문장 배우고 싶어?
+5 B excited | Câu "tớ thích cậu" đi. Khó không? | 나 너 좋아해" 문장으로. 어려워?
+6 A flustered | Câu đó... hơi khó nói thật á. | 그 문장... 말하기 좀 어려워.
+7 B gentle | Thật á? Tớ chỉ muốn học thôi. Cậu đỏ mặt rồi kìa. | 정말? 나 그냥 공부만 하고 싶었는데. 너 얼굴 빨개졌네.
+8 A shy | {name} sẽ dạy cậu câu khác trước nhé. | {name}은 다른 문장부터 가르쳐 줄게.

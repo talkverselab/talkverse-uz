@@ -1,0 +1,29 @@
+twist 7
+read dịch=직 giồi=조이 hà=하 mang=망 ngay=응아이 nhé=녜 nhỡ=녀 nội=노이 thế=테 to=또 tận=떤 vào=바오 vâng=벙 ô=오 ôi=오이 đấy=더이 ơ=어 ấy=어이
+expr này|toàn|ngay|mượn|nhé
+note 1 ôi giồi ôi = 아이고(하노이 구어) · mưa to = 큰비(북부)
+note 2 dịch vào = 안쪽으로 비켜 들어오다 — 여성이 먼저 다가감
+note 3 toàn = 늘·온통 · thế này = 이렇게(북부)
+note 4 tí = 잠깐 · tạnh = (비가) 그치다 · ấy mà = ~거든요
+note 5 tận = ~씩이나 · ô = 우산(북부, 남부는 dù)
+note 6 nhỡ = 혹시(북부) · cho mượn = 빌려주다
+note 7 반전·심쿵
+note 8 làm gì có = 그럴 리가 · trả = 돌려주다 — 다음 만남 약속
+[m]
+1 A surprised | Trời ơi, mưa to thế! | 아이고, 비가 엄청 세게 오네!
+2 B gentle | Anh vào đây trú mưa với em này. | 이리 와서 저랑 비 피해요.
+3 A polite | Cảm ơn em. Mưa Hà Nội lúc nào cũng thế à? | 고마워요. 하노이 비는 늘 이래요?
+4 B cheerful | Vâng, mưa một lúc rồi tạnh ngay ấy mà. | 네, 잠깐 오다가 금방 그쳐요.
+5 A surprised | Ơ, sao em mang tận hai cái ô thế? | 어, 왜 우산을 무려 두 개나 들고 있어요?
+6 B shy | Tại… lỡ có ai cần thì em cho mượn. | 그게… 필요한 사람 있으면 빌려주려고요.
+7 A surprised | Thế… người đấy là anh à? | 그럼… 그 사람이 저예요?
+8 B flustered | Dạ… em… không phải… Mai anh trả ô ở quán này nhé. | 네… 저… 아니에요… 내일 이 카페에서 우산 돌려줘요.
+[f]
+1 A surprised | Trời ơi, mưa to thế! | 아이고, 비가 엄청 세게 오네!
+2 B gentle | Em vào đây trú mưa với anh này. | 이리 와서 나랑 비 피해요.
+3 A polite | Dạ, cảm ơn anh. Mưa Hà Nội lúc nào cũng thế ạ? | 네, 고마워요. 하노이 비는 늘 이래요?
+4 B cheerful | Mưa một lúc rồi tạnh ngay ấy mà. | 잠깐 오다가 금방 그쳐요.
+5 A surprised | Ơ, sao anh mang tận hai cái ô thế? | 어, 왜 우산을 무려 두 개나 들고 있어요?
+6 B shy | Tại… lỡ có ai cần thì anh cho mượn. | 그게… 필요한 사람 있으면 빌려주려고요.
+7 A surprised | Thế… người đấy là em ạ? | 그럼… 그 사람이 저예요?
+8 B flustered | Ờ… anh… không phải… Mai em trả ô ở quán này nhé. | 아… 저… 그게 아니라… 내일 이 카페에서 우산 돌려줘요.
