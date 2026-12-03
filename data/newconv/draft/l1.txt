@@ -1,0 +1,243 @@
+# Claude 밑글(2026-12-03) — L1 20편 × 8턴. 표기: 우즈베크 라틴 문자(oʻ gʻ = U+02BB, 끊는 소리 ʼ = U+02BC).
+# 줄: 화자|우즈베크어|한국어. 편 머리: @id|B 이름|한국어 제목|장면. 통째 표현: +|우즈베크어|한국어 뜻|언제 쓰는지
+# {name} = 학습자(A) 이름 자리 — 어미를 붙이지 않는다. A 를 성별이 드러나는 호칭(aka·opa·uka·singil)으로 부르지 않는다.
+@l1_sh_01|Dilnoza|옆집 이웃과 아침 인사|아파트 마당. {name}이 옆집 사람과 아침에 마주친다.
+A|Assalomu alaykum! Xayrli tong.|안녕하세요! 좋은 아침이에요.
+B|Vaalaykum assalom! Yaxshimisiz? Yaxshi uxladingizmi?|안녕하세요! 잘 지내죠? 잘 잤어요?
+A|Rahmat, yaxshi. Faqat kechasi bir it rosa vovulladi.|고마워요, 좋아요. 근데 밤에 개 한 마리가 엄청 짖더라고요.
+B|Voy, sizni ham uxlatmadimi? Bu bizning Boboy edi.|어머, 그쪽도 못 자게 했어요? 그거 우리 보보이였어요.
+A|Sizning itingizmi? Oʻsha kichkina oq it-mi?|그쪽 개예요? 그 작은 하얀 개요?
+B|Ha, oʻsha. Kechirasiz, endi kechasi uyda yotqizaman.|네, 걔요. 미안해요, 이제 밤엔 집 안에서 재울게요.
+A|Hechqisi yoʻq. Lekin u juda shirin-ku!|괜찮아요. 근데 걔 진짜 귀엽던데요!
+B|Unda payshanba kuni oshga keling, Boboy bilan tanishasiz.|그럼 목요일에 플롭 드시러 오세요, 보보이랑 인사도 하고요.
++|Yaxshimisiz?|잘 지내세요?|만나자마자 안부를 물을 때
++|Hechqisi yoʻq.|괜찮아요.|상대가 사과하거나 걱정할 때
++|oshga keling|플롭 먹으러 오세요|집으로 초대할 때(목요일 플롭은 흔한 풍습)
+@l1_sh_02|Sardor|어, 여기서 다 만나네|초르수 시장 빵 가게 앞. {name}이 친구를 뜻밖에 만난다.
+A|Sardor! Sen bu yerda nima qilyapsan?|사르도르! 너 여기서 뭐 해?
+B|Ie, {name}! Qara-ya, qayerda uchrashib qoldik!|어, {name}! 이야, 이런 데서 다 만나네!
+A|Men non olgani keldim. Sen-chi?|나 빵 사러 왔어. 너는?
+B|Men ham! Chorsuning noni boshqacha-da.|나도! 초르수 빵은 다르잖아.
+A|Toʻgʻri. Qaysi rastadan olasan?|맞아. 어느 줄에서 사?
+B|Anavi burchakdagi xoladan. Hammadan issiq oʻsha.|저기 모퉁이 아주머니한테서. 거기가 제일 따끈해.
+A|Voy, men ham doim oʻshandan olaman-ku!|어, 나도 맨날 거기서 사는데!
+B|Unda bugun ikkita olamiz, bittasini yoʻlda yeymiz.|그럼 오늘은 두 개 사서 하나는 가면서 먹자.
++|Qara-ya!|이야, 이것 봐!|뜻밖의 일에 놀랄 때
++|Sen-chi?|너는?|같은 질문을 되돌려 물을 때
++|boshqacha-da|다르잖아, 뭔가 달라|어떤 것이 특별히 낫다고 할 때
+@l1_sh_03|Jasur|길 좀 물을게요|길거리. {name}이 지나가는 사람에게 지하철역을 묻는다.
+A|Kechirasiz, metro qayerda ekan?|실례합니다, 지하철역이 어디예요?
+B|Qaysi metro? Bu yerda ikkitasi bor.|어느 역요? 여기 두 개 있어요.
+A|Amir Temur xiyoboni. Uzoqmi?|아미르 테무르 공원역이요. 멀어요?
+B|Yoʻq, yaqin. Toʻgʻriga yuring, keyin chapga.|아니요, 가까워요. 쭉 가다가 왼쪽이요.
+A|Toʻgʻriga, keyin chapga. Rahmat!|쭉 가다가 왼쪽. 고맙습니다!
+B|Shoshmang, oʻzbekcha gapiryapsizmi? Zoʻr-ku!|잠깐만요, 우즈베크어 하시네요? 대단한데요!
+A|Ozgina. Hali oʻrganyapman.|조금요. 아직 배우는 중이에요.
+B|Yuring, men ham oʻsha tomonga ketyapman. Yoʻlda gaplashamiz.|가요, 저도 그쪽으로 가는 길이에요. 가면서 얘기해요.
++|Kechirasiz|실례합니다|모르는 사람에게 말을 걸 때
++|Shoshmang|잠깐만요|상대를 잠깐 멈춰 세울 때
++|Zoʻr-ku!|대단한데요!|감탄할 때
+@l1_sh_04|Oydin|이름이 뭐예요|친구네 모임. {name}이 처음 본 사람과 이름을 주고받는다.
+A|Salom! Tanishaylik. Ismingiz nima?|안녕하세요! 인사해요. 이름이 뭐예요?
+B|Salom! Mening ismim Oydin. Sizniki-chi?|안녕하세요! 저는 오이딘이에요. 그쪽은요?
+A|Men {name}. Oydin degani nima degani?|저는 {name}이에요. 오이딘이 무슨 뜻이에요?
+B|"Oy nuri" degani. Oydek yorugʻ.|"달빛"이라는 뜻이에요. 달처럼 환하다는.
+A|Juda chiroyli ism ekan! Meniki hech narsa anglatmaydi.|정말 예쁜 이름이네요! 제 이름은 아무 뜻도 없어요.
+B|Unda sizga oʻzbekcha ism qoʻyamiz.|그럼 우즈베크 이름을 지어 드릴게요.
+A|Rostdanmi? Qanaqa ism?|정말요? 어떤 이름이요?
+B|"Quvonch" boʻlsin. Doim kulib turasiz-ku.|"쿠본치(기쁨)"로 해요. 늘 웃고 계시잖아요.
++|Tanishaylik.|인사해요(서로 알고 지내요).|처음 만나 이름을 주고받을 때
++|… degani nima degani?|…이 무슨 뜻이에요?|낱말 뜻을 물을 때
++|Rostdanmi?|정말요?|놀라서 되물을 때
+@l1_sh_05|Ravshan|택시 기사와 수다|택시 안. 기사가 우즈베크어로 말하는 {name}에게 이것저것 묻는다.
+A|Assalomu alaykum. Chilonzorga borasizmi?|안녕하세요. 칠론조르 가세요?
+B|Boraman, oʻtiring. Voy, oʻzbekcha bilasizmi?|가요, 타세요. 어, 우즈베크어 하시네요?
+A|Ozroq bilaman. Bir yildan beri shu yerdaman.|조금 해요. 여기 온 지 1년 됐어요.
+B|Barakalla! Qayerda oʻrgandingiz?|잘하시네! 어디서 배웠어요?
+A|Kursda, yana bozorda. Bozor eng yaxshi ustoz.|학원에서요, 그리고 시장에서요. 시장이 최고의 선생님이에요.
+B|Ha-ha, toʻgʻri aytasiz! Savdolashishni ham bilsangiz kerak.|하하, 맞는 말이에요! 흥정도 하실 줄 알겠네요.
+A|Albatta. Shuning uchun sizdan ham chegirma soʻrayman.|물론이죠. 그래서 기사님한테도 깎아 달라고 할 거예요.
+B|Voy, qoyil! Mayli, oʻn ming kam bering.|아이고, 졌네요! 좋아요, 만 숨 덜 주세요.
++|Barakalla!|잘했어요! 장하네!|칭찬할 때
++|Toʻgʻri aytasiz.|맞는 말씀이에요.|상대 말에 맞장구칠 때
++|Qoyil!|대단해요, 졌어요!|감탄하거나 손들 때
+@l1_sh_06|Malika|오랜만에 만난 학원 친구|거리. {name}이 몇 달 만에 학원 친구를 만난다.
+A|Malika? Voy, koʻrishmaganimizga qancha boʻldi!|말리카? 와, 우리 못 본 지 얼마나 된 거야!
+B|{name}! Rostdan ham senmisan? Umuman oʻzgarmabsan!|{name}! 진짜 너야? 하나도 안 변했네!
+A|Sen ham. Hali ham oʻsha kursga borasanmi?|너도. 아직 그 학원 다녀?
+B|Yoʻq, endi ishlayman. Turizm firmasida.|아니, 이제 일해. 여행사에서.
+A|Zoʻr-ku! Demak, endi inglizcha gaplashasan.|대박! 그럼 이제 영어로 말하겠네.
+B|Ha, lekin mijozlar koʻpincha yaponlar.|응, 근데 손님이 대부분 일본 사람이야.
+A|Yaponcha ham oʻrgandingmi?|일본어도 배웠어?
+B|Faqat "arigato". Qolganini qoʻl bilan tushuntiraman.|"아리가토"만. 나머지는 손짓으로 설명해.
++|Koʻrishmaganimizga qancha boʻldi!|못 본 지 얼마나 됐어!|오랜만에 만났을 때
++|Umuman oʻzgarmabsan!|하나도 안 변했네!|오랜만에 본 사람에게
++|Demak, …|그럼, 그러니까 …|앞 말에서 결론을 낼 때
+@l1_sh_07|Bekzod|레기스탄에서 사진 부탁|사마르칸트 레기스탄 광장. {name}이 지나가는 사람에게 사진을 부탁한다.
+A|Kechirasiz, rasmga tushirib bera olasizmi?|실례지만, 사진 좀 찍어 주실 수 있어요?
+B|Albatta. Registon orqada chiqsinmi?|물론이죠. 레기스탄이 뒤에 나오게 할까요?
+A|Ha, iltimos. Hammasi koʻrinsin.|네, 부탁해요. 전부 다 보이게요.
+B|Bir, ikki, uch... Kuling! Ana, boʻldi.|하나, 둘, 셋… 웃으세요! 자, 됐어요.
+A|Voy, juda chiroyli chiqibdi! Rahmat.|와, 정말 예쁘게 나왔네요! 고마워요.
+B|Arzimaydi. Samarqandga birinchi marta keldingizmi?|별말씀을요. 사마르칸트는 처음 오셨어요?
+A|Ha. Lekin oxirgi marta emas, shekilli.|네. 근데 마지막은 아닐 것 같아요.
+B|Toʻgʻri. Kechqurun yana keling, chiroqlar yonganda yanada zoʻr.|그럼요. 저녁에 또 오세요, 불 켜지면 더 멋져요.
++|rasmga tushirib bera olasizmi?|사진 찍어 주실 수 있어요?|사진을 부탁할 때
++|Arzimaydi.|별말씀을요.|고맙다는 말에 답할 때
++|…, shekilli.|…인 것 같아요.|짐작을 말할 때
+@l1_sh_08|Aziz|심심해서 전화|전화. {name}이 심심해서 친구에게 전화를 건다.
+A|Allo, Aziz? Nima qilyapsan?|여보세요, 아지즈? 뭐 해?
+B|Hech narsa. Uyda zerikib oʻtiribman.|아무것도. 집에서 심심해서 앉아 있어.
+A|Men ham zerikdim. Biror joyga chiqamizmi?|나도 심심해. 어디 좀 나갈래?
+B|Qayerga? Havo juda issiq-ku.|어디로? 날씨 엄청 덥잖아.
+A|Unda muzqaymoq yeymiz. Salqin joyda.|그럼 아이스크림 먹자. 시원한 데서.
+B|Muzqaymoq desang, men doim tayyorman!|아이스크림이라면 나야 언제든 좋지!
+A|Yarim soatdan keyin metro oldida.|30분 뒤에 지하철역 앞에서.
+B|Kelishdik. Faqat bu safar kechikma, xoʻpmi?|좋아. 근데 이번엔 늦지 마, 알았지?
++|zerikib oʻtiribman|심심해서 뒹굴고 있어|할 일 없이 심심할 때
++|… desang, men doim tayyorman!|…라면 나야 언제든 좋지!|좋아하는 것을 제안받았을 때
++|Kelishdik.|좋아, 그렇게 하자.|약속을 정할 때
+@l1_sh_09|Nargiza|집에 뭐 가져갈까|전화. 내일 친구 집에 초대받은 {name}이 무엇을 가져갈지 묻는다.
+A|Nargiza, ertaga uyingga nima olib boray?|나르기자, 내일 너희 집에 뭐 가져갈까?
+B|Hech narsa kerak emas. Oʻzing kelsang boʻldi.|아무것도 필요 없어. 너만 오면 돼.
+A|Boʻlmaydi-da. Quruq qoʻl bilan bormayman.|그건 안 되지. 빈손으로는 안 가.
+B|Mayli, unda non olib kel. Bizda shunaqa odat.|그래, 그럼 빵 사 와. 우리는 그런 풍습이 있어.
+A|Faqat nonmi? Shirinlik ham olaymi?|빵만? 단것도 살까?
+B|Onam tort pishiryapti. Ikkita shirinlik koʻp boʻladi.|엄마가 케이크 굽고 계셔. 단것이 두 개면 너무 많아.
+A|Xoʻp. Lekin onangga gul olib boraman.|알았어. 그래도 어머니께 꽃은 가져갈게.
+B|Unda onam seni mendan ham yaxshi koʻrib qoladi!|그럼 엄마가 나보다 너를 더 좋아하시겠다!
++|Oʻzing kelsang boʻldi.|너만 오면 돼.|손님에게 아무것도 가져오지 말라고 할 때
++|quruq qoʻl bilan|빈손으로|남의 집에 갈 때
++|Xoʻp.|알았어, 그래.|부탁이나 말에 따를 때
+@l1_sh_10|Otabek|지갑을 또 두고 왔어|찻집. 계산하려던 {name}이 지갑이 없다는 걸 안다.
+A|Otabek, kechirasan, hamyonimni uyda qoldiribman.|오타벡, 미안, 지갑을 집에 두고 왔나 봐.
+B|Voy, yana-ya? Oʻtgan hafta ham shunday boʻlgandi.|어이구, 또? 지난주에도 그랬잖아.
+A|Bilaman, bilaman. Ertaga albatta qaytaraman.|알아, 알아. 내일 꼭 갚을게.
+B|Mayli, choyni men toʻlayman.|그래, 차는 내가 낼게.
+A|Rahmat, doʻstim. Sen haqiqiy doʻstsan.|고마워, 친구야. 넌 진짜 친구다.
+B|Lekin bitta sharti bor.|근데 조건이 하나 있어.
+A|Qanaqa shart?|무슨 조건?
+B|Ertaga sen osh qilib berasan. Ikki kishilik!|내일 네가 플롭 해 줘. 2인분으로!
++|… qoldiribman|…을 두고 왔나 봐|깜빡 두고 온 걸 알았을 때
++|Yana-ya?|또야?|같은 일이 되풀이될 때
++|bitta sharti bor|조건이 하나 있어|부탁을 들어주며 조건을 걸 때
+@l1_sh_11|Shahzod|요즘 왜 이렇게 웃어|카페. 친구가 계속 휴대폰을 보며 웃는다.
+A|Shahzod, nega bunaqa jilmayib yuribsan?|샤흐조드, 왜 그렇게 실실 웃고 다녀?
+B|Menmi? Yoʻq, oddiy-ku.|내가? 아니, 평소랑 같은데.
+A|Telefoningga har daqiqa qarayapsan.|휴대폰을 1분마다 보고 있잖아.
+B|Ish xabarini kutyapman, xolos.|업무 연락 기다리는 것뿐이야.
+A|Ish xabariga yurakcha qoʻyilmaydi-ku.|업무 연락에 하트를 보내진 않잖아.
+B|Qayerdan koʻrding?! Mayli, tan olaman.|그걸 어떻게 봤어?! 그래, 인정할게.
+A|Kim u? Men taniymanmi?|누군데? 내가 아는 사람이야?
+B|Taniysan. Kursdagi Malika.|알아. 학원의 말리카.
++|…, xolos.|…일 뿐이야.|별것 아니라고 둘러댈 때
++|Tan olaman.|인정할게.|숨기던 걸 털어놓을 때
++|Qayerdan koʻrding?|어디서 봤어?|들켜서 놀랄 때
+@l1_sh_12|Gulnora|시장에서 흥정하기|초르수 시장 말린 과일 가게. {name}이 살구 값을 묻는다.
+A|Opa, bu oʻrik necha pul?|아주머니, 이 살구 얼마예요?
+B|Kilosi oltmish ming. Tatib koʻring, shirin.|1킬로에 6만 숨이에요. 맛보세요, 달아요.
+A|Voy, rostdan shirin ekan! Lekin biroz qimmat.|와, 진짜 다네요! 근데 좀 비싸요.
+B|Bu Fargʻonaning oʻrigi-da. Qancha olasiz?|이건 페르가나 살구라서요. 얼마나 사실 거예요?
+A|Ikki kilo olsam, ellik mingdan berasizmi?|2킬로 사면 5만 숨씩 해 주실래요?
+B|Ellik besh. Oxirgi narx.|5만 5천. 마지막 가격이에요.
+A|Kelishdik! Ustiga bir hovuch mayiz qoʻshing.|좋아요! 덤으로 건포도 한 줌만 넣어 주세요.
+B|Voy, siz oʻzbekdan ham ustasiz-ku!|어머, 우즈베크 사람보다 더 고수네!
++|necha pul?|얼마예요?|값을 물을 때
++|Oxirgi narx.|마지막 가격이에요.|더 못 깎는다고 할 때
++|ustiga … qoʻshing|덤으로 …을 넣어 주세요|덤을 달라고 할 때
+@l1_sh_13|Bobur|찻집에서 주문|동네 찻집. {name}이 젊은 종업원에게 주문한다.
+A|Kechirasiz, menyu bormi?|저기요, 메뉴 있어요?
+B|Bor, lekin bugun osh juda zoʻr chiqqan.|있어요, 근데 오늘 플롭이 정말 잘 됐어요.
+A|Unda bitta osh. Salat ham.|그럼 플롭 하나요. 샐러드도요.
+B|Achchiq-chuchukmi? Pomidor-piyozli.|아치크-추추크요? 토마토랑 양파 들어간 거.
+A|Ha, oʻsha. Choy ham bering, koʻk choy.|네, 그거요. 차도 주세요, 녹차로요.
+B|Bir choynakmi? Non ham olib kelaymi?|한 주전자요? 빵도 가져다 드릴까요?
+A|Albatta, nonsiz ovqat boʻlmaydi-ku.|당연하죠, 빵 없이 밥이 되나요.
+B|Toʻgʻri aytasiz! Siz allaqachon oʻzbek boʻlib qolibsiz.|맞는 말씀! 벌써 우즈베크 사람 다 되셨네요.
++|… zoʻr chiqqan|…이 아주 잘 됐어요|오늘 음식이 특히 맛있다고 권할 때
++|… olib kelaymi?|…을 가져다 드릴까요?|손님에게 권할 때
++|… boʻlib qolibsiz|…이 다 되셨네요|상대가 어느새 달라졌을 때
+@l1_sh_14|Zuhra|셔츠 치수 바꾸기|옷 가게. {name}이 어제 산 셔츠를 들고 온다.
+A|Kechirasiz, kecha shu koʻylakni oldim.|실례합니다, 어제 이 셔츠를 샀는데요.
+B|Ha, eslayman. Nima boʻldi, yoqmadimi?|네, 기억나요. 무슨 일이에요, 마음에 안 드셨어요?
+A|Yoqdi, lekin kichkina ekan.|마음에 들어요, 근데 작더라고요.
+B|Chekingiz bormi? Almashtirib beramiz.|영수증 있어요? 바꿔 드릴게요.
+A|Mana. Bir oʻlcham kattarogʻi kerak.|여기요. 한 치수 큰 게 필요해요.
+B|Shoshmang, qarayman... Bu rangdan oxirgisi qolibdi.|잠깐만요, 볼게요… 이 색은 마지막 하나 남았네요.
+A|Omadim bor ekan! Kiyib koʻrsam boʻladimi?|운이 좋네요! 입어 봐도 돼요?
+B|Albatta. Bu safar toʻgʻri kelsa kerak.|물론이죠. 이번엔 맞을 거예요.
++|Nima boʻldi?|무슨 일이에요?|사정을 물을 때
++|Almashtirib beramiz.|바꿔 드릴게요.|교환해 줄 때
++|… koʻrsam boʻladimi?|…해 봐도 돼요?|허락을 구할 때
+@l1_sh_15|Dilshod|점심 뭐 먹지|사무실. {name}이 동료와 점심 메뉴를 고른다.
+A|Dilshod, tushlikka nima yeymiz?|딜쇼드, 점심 뭐 먹을까?
+B|Bilmadim. Somsa-chi?|모르겠어. 삼사 어때?
+A|Kecha ham somsa yedik-ku.|어제도 삼사 먹었잖아.
+B|Unda lagʻmon. Yangi joy ochilibdi.|그럼 라그몬. 새로 생긴 데가 있대.
+A|Qayerda? Uzoq boʻlsa, vaqt yetmaydi.|어디? 멀면 시간 안 돼.
+B|Ikki qadam. Ofisning orqasida.|코앞이야. 사무실 뒤에.
+A|Unda ketdik. Bugun men toʻlayman.|그럼 가자. 오늘은 내가 낼게.
+B|Ha? Bugun bayrammi? Unda ikki porsiya olaman!|응? 오늘 무슨 날이야? 그럼 두 그릇 먹어야지!
++|… -chi?|…은 어때?|가볍게 제안할 때
++|Ikki qadam.|코앞이야.|아주 가깝다고 할 때
++|Ketdik!|가자!|바로 출발하자고 할 때
+@l1_sh_16|Nilufar|손으로 그린 접시|부하라 공방. {name}이 장인이 그린 접시를 본다.
+A|Bu likopcha juda chiroyli ekan. Qoʻlda chizilganmi?|이 접시 정말 예쁘네요. 손으로 그린 거예요?
+B|Ha, oʻzim chizganman. Rishton naqshi.|네, 제가 직접 그렸어요. 리시톤 무늬예요.
+A|Rostdanmi? Qancha vaqt ketadi?|정말요? 얼마나 걸려요?
+B|Bittasiga uch kun. Shuning uchun har biri boshqacha.|하나에 사흘요. 그래서 하나하나 다 달라요.
+A|Onamga sovgʻa qilmoqchiman. Qaysi biri yaxshi?|어머니께 선물하고 싶은데요. 어느 게 좋아요?
+B|Mana bu koʻki. Koʻk rang baxt olib keladi deyishadi.|이 파란 거요. 파란색은 행복을 가져온대요.
+A|Unda ikkita olaman. Bittasi menga.|그럼 두 개 살게요. 하나는 제 거요.
+B|Oʻzingizga ham baxt kerak-da. Juda toʻgʻri!|본인한테도 행복이 필요하죠. 아주 잘하셨어요!
++|Qancha vaqt ketadi?|얼마나 걸려요?|시간을 물을 때
++|… deyishadi|…래요, …라고들 해요|들은 말을 전할 때
++|sovgʻa qilmoqchiman|선물하고 싶어요|선물을 고를 때
+@l1_sh_17|Zarina|노래 하나 가르쳐 줘|공원 벤치. {name}이 친구에게 우즈베크 노래를 배우려 한다.
+A|Zarina, qanaqa musiqa yoqtirasan?|자리나, 어떤 음악 좋아해?
+B|Hammasini. Lekin eng koʻpi — eski oʻzbek qoʻshiqlari.|다 좋아. 근데 제일은 옛날 우즈베크 노래.
+A|Menga ham bittasini oʻrgat. Toʻyda aytaman.|나한테도 하나 가르쳐 줘. 결혼식에서 부를래.
+B|Toʻyda? Kimning toʻyida?|결혼식에서? 누구 결혼식?
+A|Hamkasbimning. Keyingi oy. Hamma meni raqsga tushirmoqchi.|직장 동료 거. 다음 달이야. 다들 나를 춤추게 하려고 해.
+B|Raqs ham kerak, qoʻshiq ham. Tayyorlanishing kerak!|춤도 필요하고 노래도 필요해. 준비해야겠네!
+A|Unda bugundan boshlaymizmi?|그럼 오늘부터 시작할까?
+B|Boshladik! Birinchi soʻz: "Yor-yor".|시작! 첫 소절은 "요르-요르".
++|eng koʻpi|제일, 무엇보다|가장 좋아하는 것을 말할 때
++|raqsga tushmoq|춤추다|잔치에서 춤출 때
++|Boshladik!|시작!|바로 시작하자고 할 때
+@l1_sh_18|Hamid|공원 아침 운동|아침 공원. {name}이 매일 뛰는 아저씨에게 말을 건다.
+A|Assalomu alaykum, amaki! Har kuni shu yerda yugurasizmi?|안녕하세요, 아저씨! 매일 여기서 뛰세요?
+B|Vaalaykum assalom! Ha, oʻttiz yildan beri.|안녕하세요! 응, 30년째야.
+A|Oʻttiz yil? Qoyil! Men uch kun yugurib charchadim.|30년요? 대단해요! 저는 사흘 뛰고 지쳤어요.
+B|Boshida hamma shunday. Sekin-sekin boʻladi.|처음엔 다 그래. 천천히 하면 돼.
+A|Sirini ayting. Nima yeysiz?|비결 좀 알려 주세요. 뭐 드세요?
+B|Ertalab qatiq, kechqurun osh.|아침엔 카틱(요구르트), 저녁엔 플롭.
+A|Osh-mi? Har kuni-mi?|플롭요? 매일요?
+B|Har kuni! Shuning uchun har kuni yuguraman-da.|매일! 그러니까 매일 뛰는 거지.
++|… yildan beri|…년째|얼마나 오래 했는지 말할 때
++|Sekin-sekin boʻladi.|천천히 하면 돼.|조급한 사람을 달랠 때
++|Sirini ayting.|비결 좀 알려 주세요.|요령을 물을 때
+@l1_sh_19|Akmal|아르바이트 문의|카페. {name}이 문에 붙은 공고를 보고 들어간다.
+A|Salom, eʼlonni koʻrdim. Sizlarga ofitsiant kerakmi?|안녕하세요, 공고 봤어요. 서빙할 사람 필요하세요?
+B|Ha, kerak. Oʻzbekcha yaxshi bilasizmi?|네, 필요해요. 우즈베크어 잘하세요?
+A|Ozgina. Lekin menyuni yod oldim.|조금요. 근데 메뉴는 다 외웠어요.
+B|Rostdanmi? Unda ayting-chi, "manti" nima?|진짜요? 그럼 말해 봐요, "만티"가 뭐예요?
+A|Bugʻda pishgan goʻshtli chuchvara. Qatiq bilan beriladi.|김으로 찐 고기만두요. 카틱이랑 같이 나와요.
+B|Barakalla! Yana bitta savol: osh damlay olasizmi?|훌륭해요! 하나 더요, 플롭 뜸 들일 줄 알아요?
+A|Yoʻq. Lekin yeyishni juda yaxshi bilaman.|아니요. 근데 먹는 건 정말 잘해요.
+B|Ha-ha! Mayli, ertaga keling. Sinab koʻramiz.|하하! 좋아요, 내일 오세요. 한번 해 봐요.
++|eʼlonni koʻrdim|공고 봤어요|구인 공고를 보고 찾아갈 때
++|yod oldim|외웠어요|무언가를 외웠다고 할 때
++|Sinab koʻramiz.|한번 해 봐요.|시험 삼아 맡겨 볼 때
+@l1_sh_20|Feruza|내일이 시험이라고?|학원 복도. {name}이 친구에게 내일 시험을 알려 준다.
+A|Feruza, ertaga imtihon borligini bilasanmi?|페루자, 내일 시험 있는 거 알아?
+B|Nima?! Ertagami? Men payshanba deb oʻylabman.|뭐?! 내일? 난 목요일인 줄 알았어.
+A|Yoʻq, ertaga. Soat toʻqqizda.|아니, 내일. 9시에.
+B|Voy, hali hech narsa oʻqimadim-ku!|어떡해, 아직 하나도 공부 안 했는데!
+A|Men ham yarmini oʻqidim, xolos. Birga oʻqiymizmi?|나도 반밖에 못 했어. 같이 공부할래?
+B|Ha, kutubxonaga boramiz. Kechgacha oʻtiramiz.|응, 도서관 가자. 저녁까지 앉아 있자.
+A|Faqat telefonlarni oʻchiramiz. Kelishdikmi?|대신 휴대폰은 끄는 거야. 약속?
+B|Kelishdik... lekin avval bitta rasm joylab qoʻyay.|약속… 근데 사진 하나만 먼저 올리고.
++|… deb oʻylabman|…인 줄 알았어|착각했을 때
++|Kelishdikmi?|약속이지?, 그렇게 하는 거다?|약속을 다짐받을 때
++|Voy!|어떡해!, 어머!|놀라거나 당황할 때
