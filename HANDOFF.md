@@ -4,7 +4,7 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 
 ## 앱 운영 사실
 - 이름: Dart 패키지 `uz_app` · applicationId·번들 ID `com.talkverse.uz` · 폰 이름 「우즈베크어 유니버스」/「Uzbek Universe」 · 로그인 client_id `uz`(통합 모드 `talkverse`) · 딥링크 `talkverse.uz://auth`.
-- Zealot 앱 이름 **「우즈베크어유니버스」**. 빌드 1(0.1.0+1) https://apps.talkverse.uk/op1L2/888 (2026-12-03).
+- Zealot 앱 이름 **「우즈베크어유니버스」**. 빌드 1(0.1.0+1) https://apps.talkverse.uk/op1L2/888 (2026-12-03). **빌드 2(0.1.0+2, 커밋 e3de0af) https://apps.talkverse.uk/op1L2/941 (2026-12-03 20:06)** — L1 20편·화면 언어 20개·서버 자리 uz. PC 백업 `D:\OneDrive\app project\uz\uz-latest.apk`, `~/talkverse/BUILD_DONE.tsv` 에 적음, 올린 뒤 flutter clean. 실제 기기에서 켜 보지는 않음.
 - 서명: 키 없이 M6 debug 키 폴백(`~/.android/debug.keystore`, Doppler `ANDROID_DEBUG_KEYSTORE_B64`) — APK SHA-1 `72080258f3b8ebac2c9293fb7dbee3377e77e7bb`. 다른 키로 빌드하면 덮어 설치 안 됨.
 - 빌드: `flutter build apk --release --build-number=<이전+1>` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "우즈베크어유니버스" -c "<한 줄>"`. `tools/zealot_push.sh` 는 vi 값(앱 이름·SHA-1) 그대로라 아직 쓰지 말 것.
 - **아직 베트남어 그대로인 것**: 화면 콘텐츠 전부(회화·단어·성조연습·북부/남부·L0 문장 등), `tools/*_vi.py`, 결제 상품 id(`lang_vi_*`), 서버 커리큘럼 호출 언어 코드. 로그인은 서버에 client_id `uz`·`talkverse.uz` 가 등록돼야 됨(uk 확인 필요). iOS·TestFlight·GitHub 원격·PC 백업은 안 함.
