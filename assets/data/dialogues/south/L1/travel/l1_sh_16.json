@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_16",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "여행",
+ "domain": [
+  "travel"
+ ],
+ "title": "손으로 그린 접시",
+ "scene": "부하라 공방. {name}이 장인이 그린 접시를 본다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nilufar"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "Qancha vaqt ketadi?",
+  "… deyishadi",
+  "sovgʻa qilmoqchiman"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Qancha vaqt ketadi?",
+   "ko": "얼마나 걸려요?",
+   "use": "시간을 물을 때"
+  },
+  {
+   "tl": "… deyishadi",
+   "ko": "…래요, …라고들 해요",
+   "use": "들은 말을 전할 때"
+  },
+  {
+   "tl": "sovgʻa qilmoqchiman",
+   "ko": "선물하고 싶어요",
+   "use": "선물을 고를 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Voy, juda chiroyli ekan. Qoʻlda chizilganmi?",
+   "rd": "버이, 주다 치러일리 에칸. 콜다 치질간미?",
+   "ko": "와, 정말 예쁘네요. 손으로 그린 거예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ha, oʻzim chizganman. Rishton naqshi.",
+   "rd": "하, 오짐 치즈간만. 리시턴 나크시.",
+   "ko": "네, 제가 직접 그렸어요. 리시톤 무늬예요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Rostdanmi? Qancha vaqt ketadi?",
+   "rd": "러스트단미? 칸차 바크트 케타디?",
+   "ko": "정말요? 얼마나 걸려요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bittasiga uch kun. Shuning uchun har biri boshqacha.",
+   "rd": "비트타시가 우치 쿤. 슈닝 우춘 하르 비리 버시카차.",
+   "ko": "하나에 사흘요. 그래서 하나하나 다 달라요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Onamga sovgʻa qilmoqchiman. Qaysi biri yaxshi?",
+   "rd": "어남가 서브가 킬머크치만. 카이시 비리 야흐시?",
+   "ko": "어머니께 선물하고 싶은데요. 어느 게 좋아요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Mana bu koʻk ranglisi. Koʻk rang baxt keltiradi deyishadi.",
+   "rd": "마나 부 코크 랑리시. 코크 랑 바흐트 켈티라디 데이샤디.",
+   "ko": "이 파란 거요. 파란색은 행복을 가져온대요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Unda ikkita olaman. Bittasi oʻzimga.",
+   "rd": "운다 이크키타 얼라만. 비트타시 오짐가.",
+   "ko": "그럼 두 개 살게요. 하나는 제 거요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Oʻzingizga ham baxt kerak-da. Juda toʻgʻri!",
+   "rd": "오징기즈가 함 바흐트 케라크-다. 주다 토그리!",
+   "ko": "본인한테도 행복이 필요하죠. 아주 잘하셨어요!",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

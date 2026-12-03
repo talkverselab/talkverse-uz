@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_09",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "전화",
+ "domain": [
+  "life"
+ ],
+ "title": "집에 뭐 가져갈까",
+ "scene": "전화. 내일 친구 집에 초대받은 {name}이 무엇을 가져갈지 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nargiza"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Oʻzing kelsang boʻldi.",
+  "quruq qoʻl bilan",
+  "Xoʻp."
+ ],
+ "expression_notes": [
+  {
+   "tl": "Oʻzing kelsang boʻldi.",
+   "ko": "너만 오면 돼.",
+   "use": "손님에게 아무것도 가져오지 말라고 할 때"
+  },
+  {
+   "tl": "quruq qoʻl bilan",
+   "ko": "빈손으로",
+   "use": "남의 집에 갈 때"
+  },
+  {
+   "tl": "Xoʻp.",
+   "ko": "알았어, 그래.",
+   "use": "부탁이나 말에 따를 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Nargiza, ertaga uyingga nima olib boray?",
+   "rd": "나르기자, 에르타가 우잉가 니마 얼리브 버라이?",
+   "ko": "나르기자, 내일 너희 집에 뭐 가져갈까?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hech narsa shart emas. Oʻzing kelsang boʻldi.",
+   "rd": "헤치 나르사 샤르트 에마스. 오징 켈상 볼디.",
+   "ko": "아무것도 필요 없어. 너만 오면 돼.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Boʻlmaydi-da. Quruq qoʻl bilan bormayman.",
+   "rd": "볼마이디-다. 쿠루크 콜 빌란 버르마이만.",
+   "ko": "그건 안 되지. 빈손으로는 안 가.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mayli, unda non olib kel. Bizda shunaqa odat.",
+   "rd": "마일리, 운다 넌 얼리브 켈. 비즈다 슈나카 어다트.",
+   "ko": "그래, 그럼 빵 사 와. 우리는 그런 풍습이 있어.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Faqat nonmi? Yoki shirinlik ham olaymi?",
+   "rd": "파카트 넌미? 여키 시린리크 함 얼라이미?",
+   "ko": "빵만? 아니면 단것도 살까?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Onam tort pishiryapti. Shirinlik koʻp boʻlib ketadi.",
+   "rd": "어남 터르트 피시랴프티. 시린리크 코프 볼리브 케타디.",
+   "ko": "엄마가 케이크 굽고 계셔. 단것이 너무 많아져.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Xoʻp. Lekin onangga gul olib boraman.",
+   "rd": "호프. 레킨 어낭가 굴 얼리브 버라만.",
+   "ko": "알았어. 그래도 어머니께 꽃은 가져갈게.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Unda onam seni mendan ham yaxshi koʻrib qoladi!",
+   "rd": "운다 어남 세니 멘단 함 야흐시 코리브 컬라디!",
+   "ko": "그럼 엄마가 나보다 너를 더 좋아하시겠다!",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

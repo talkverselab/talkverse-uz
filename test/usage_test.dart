@@ -13,8 +13,8 @@ void main() {
     expect({for (final p in pages) p['page']}.length, pages.length);
     expect(pages.where((p) => p['tier'] == 'pro'), isNotEmpty);
     // 앱이 보내는 ID 와 같은 꼴
-    expect(pages.any((p) => p['page'] == 'r1_cafe_s1' && p['tier'] == 'free'), isTrue);
-    expect(pages.any((p) => p['page'] == 'r2_1' && p['tier'] == 'pro'), isTrue);
+    expect(pages.any((p) => p['page'] == 'l1_sh_01' && p['tier'] == 'free'), isTrue);
+    expect(pages.any((p) => p['page'] == 'l1_sh_20' && p['tier'] == 'pro'), isTrue);
     expect(pages.any((p) => p['page'] == 'sense/L1-talk' && p['tier'] == 'free'), isTrue);
     expect(pages.any((p) => p['page'] == 'sense/L6-talk' && p['tier'] == 'pro'), isTrue);
     expect(pages.any((p) => p['page'] == 'l0/day1'), isTrue);

@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_17",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "공원",
+ "domain": [
+  "friends"
+ ],
+ "title": "노래 하나 가르쳐 줘",
+ "scene": "공원 벤치. {name}이 친구에게 우즈베크 노래를 배우려 한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zarina"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "eng koʻp yoqadigani",
+  "raqsga tushmoq",
+  "Boshladik!"
+ ],
+ "expression_notes": [
+  {
+   "tl": "eng koʻp yoqadigani",
+   "ko": "제일 좋아하는 건",
+   "use": "가장 좋아하는 것을 말할 때"
+  },
+  {
+   "tl": "raqsga tushmoq",
+   "ko": "춤추다",
+   "use": "잔치에서 춤출 때"
+  },
+  {
+   "tl": "Boshladik!",
+   "ko": "시작!",
+   "use": "바로 시작하자고 할 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Zarina, qanaqa musiqa yoqadi senga?",
+   "rd": "자리나, 카나카 무시카 여카디 셍가?",
+   "ko": "자리나, 어떤 음악 좋아해?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hammasi. Lekin eng koʻp yoqadigani — eski oʻzbek qoʻshiqlari.",
+   "rd": "함마시. 레킨 엥 코프 여카디가니 — 에스키 오즈베크 코시클라리.",
+   "ko": "다 좋아. 근데 제일은 옛날 우즈베크 노래.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Menga ham bittasini oʻrgat, toʻyda aytib beraman.",
+   "rd": "멩가 함 비트타시니 오르가트, 토이다 아이티브 베라만.",
+   "ko": "나한테도 하나 가르쳐 줘. 결혼식에서 부를래.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Toʻyda? Kimning toʻyi ekan?",
+   "rd": "토이다? 킴닝 토이 에칸?",
+   "ko": "결혼식에서? 누구 결혼식?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Hamkasbimniki. Kelasi oy. Hamma meni raqsga tushirmoqchi.",
+   "rd": "함카스빔니키. 켈라시 어이. 함마 메니 라크스가 투시르머크치.",
+   "ko": "직장 동료 거. 다음 달이야. 다들 나를 춤추게 하려고 해.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Raqs ham kerak, qoʻshiq ham. Tayyorlanishing kerak!",
+   "rd": "라크스 함 케라크, 코시크 함. 타이여를라니싱 케라크!",
+   "ko": "춤도 필요하고 노래도 필요해. 준비해야겠네!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Unda bugundan boshlaymizmi?",
+   "rd": "운다 부군단 버실라이미즈미?",
+   "ko": "그럼 오늘부터 시작할까?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Qani, boshladik! Birinchi qator: \"Yor-yor\".",
+   "rd": "카니, 버실라디크! 비린치 카터르: \"여르-여르\".",
+   "ko": "자, 시작! 첫 줄은 \"요르-요르\".",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

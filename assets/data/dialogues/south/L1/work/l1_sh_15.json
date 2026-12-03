@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_15",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "회사",
+ "domain": [
+  "work"
+ ],
+ "title": "점심 뭐 먹지",
+ "scene": "사무실. {name}이 동료와 점심 메뉴를 고른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dilshod"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "… -chi?",
+  "Ikki qadam.",
+  "Ketdik!"
+ ],
+ "expression_notes": [
+  {
+   "tl": "… -chi?",
+   "ko": "…은 어때?",
+   "use": "가볍게 제안할 때"
+  },
+  {
+   "tl": "Ikki qadam.",
+   "ko": "코앞이야.",
+   "use": "아주 가깝다고 할 때"
+  },
+  {
+   "tl": "Ketdik!",
+   "ko": "가자!",
+   "use": "바로 출발하자고 할 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Dilshod, tushlikka nima yeymiz?",
+   "rd": "딜셔드, 투실리크카 니마 예이미즈?",
+   "ko": "딜쇼드, 점심 뭐 먹을까?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bilmadim. Somsa-chi?",
+   "rd": "빌마딤. 섬사-치?",
+   "ko": "모르겠어. 삼사 어때?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Kecha ham somsa yedik-ku. Boshqa narsa yeylik.",
+   "rd": "케차 함 섬사 예디크-쿠. 버시카 나르사 예일리크.",
+   "ko": "어제도 삼사 먹었잖아. 다른 거 먹자.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Unda lagʻmon. Yangi joy ochilibdi.",
+   "rd": "운다 라그먼. 양기 저이 어칠리브디.",
+   "ko": "그럼 라그몬. 새로 생긴 데가 있대.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Qayerda? Uzoq boʻlsa, ulgurmaymiz.",
+   "rd": "카예르다? 우저크 볼사, 울구르마이미즈.",
+   "ko": "어디? 멀면 시간 안에 못 가.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ikki qadam. Ofisning orqasida.",
+   "rd": "이크키 카담. 어피스닝 어르카시다.",
+   "ko": "코앞이야. 사무실 뒤에.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Unda ketdik. Bugun hisob mendan.",
+   "rd": "운다 케트디크. 부군 히서브 멘단.",
+   "ko": "그럼 가자. 오늘은 내가 살게.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Iye, bayrammi? Unda ikki porsiya yeyman!",
+   "rd": "이예, 바이람미? 운다 이크키 퍼르시야 예이만!",
+   "ko": "어, 무슨 날이야? 그럼 두 그릇 먹어야지!",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

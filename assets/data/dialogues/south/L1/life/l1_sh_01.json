@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_01",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "집",
+ "domain": [
+  "life"
+ ],
+ "title": "옆집 이웃과 아침 인사",
+ "scene": "아파트 마당. {name}이 옆집 사람과 아침에 마주친다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dilnoza"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Yaxshimisiz?",
+  "Hechqisi yoʻq.",
+  "oshga keling"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Yaxshimisiz?",
+   "ko": "잘 지내세요?",
+   "use": "만나자마자 안부를 물을 때"
+  },
+  {
+   "tl": "Hechqisi yoʻq.",
+   "ko": "괜찮아요.",
+   "use": "상대가 사과하거나 걱정할 때"
+  },
+  {
+   "tl": "oshga keling",
+   "ko": "플롭 먹으러 오세요",
+   "use": "집으로 초대할 때(목요일 플롭은 흔한 풍습)"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum! Yaxshimisiz?",
+   "rd": "아스살러무 알라이쿰! 야흐시미시즈?",
+   "ko": "안녕하세요! 잘 지내세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Vaalaykum assalom! Rahmat, yaxshi. Oʻzingiz yaxshi uxladingizmi?",
+   "rd": "바알라이쿰 아스살럼! 라흐마트, 야흐시. 오징기즈 야흐시 우흘라딩기즈미?",
+   "ko": "안녕하세요! 고마워요, 잘 지내요. 그쪽은 잘 잤어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Rahmat, yaxshi. Faqat kechasi bir it rosa hurdi.",
+   "rd": "라흐마트, 야흐시. 파카트 케차시 비르 이트 러사 후르디.",
+   "ko": "고마워요, 잘 잤어요. 근데 밤에 개 한 마리가 엄청 짖더라고요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Voy, sizni ham bezovta qildimi? Boboy edi u.",
+   "rd": "버이, 시즈니 함 베저브타 킬디미? 버버이 에디 우.",
+   "ko": "어머, 그쪽도 깨웠어요? 그거 보보이였어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sizniki ekan-da? Oʻsha kichkina oq itmi?",
+   "rd": "시즈니키 에칸-다? 오샤 키치키나 어크 이트미?",
+   "ko": "그쪽 개였구나? 그 작은 하얀 개요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ha, oʻshasi. Kechiring, endi uyga olib kiraman.",
+   "rd": "하, 오샤시. 케치링, 엔디 우이가 얼리브 키라만.",
+   "ko": "네, 걔예요. 미안해요, 이제 집 안에 들일게요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Hechqisi yoʻq. Lekin juda shirin ekan-ku!",
+   "rd": "헤치키시 요크. 레킨 주다 시린 에칸-쿠!",
+   "ko": "괜찮아요. 근데 걔 진짜 귀엽던데요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Unda payshanba kuni oshga keling, Boboy bilan tanishasiz.",
+   "rd": "운다 파이샨바 쿠니 어시가 켈링, 버버이 빌란 타니샤시즈.",
+   "ko": "그럼 목요일에 플롭 드시러 오세요, 보보이랑 인사도 하고요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

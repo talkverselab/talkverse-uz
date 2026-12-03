@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_07",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "여행",
+ "domain": [
+  "travel"
+ ],
+ "title": "레기스탄에서 사진 부탁",
+ "scene": "사마르칸트 레기스탄 광장. {name}이 지나가는 사람에게 사진을 부탁한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bekzod"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "rasmga tushirib bera olasizmi?",
+  "Arzimaydi.",
+  "…, shekilli."
+ ],
+ "expression_notes": [
+  {
+   "tl": "rasmga tushirib bera olasizmi?",
+   "ko": "사진 찍어 주실 수 있어요?",
+   "use": "사진을 부탁할 때"
+  },
+  {
+   "tl": "Arzimaydi.",
+   "ko": "별말씀을요.",
+   "use": "고맙다는 말에 답할 때"
+  },
+  {
+   "tl": "…, shekilli.",
+   "ko": "…인 것 같아요.",
+   "use": "짐작을 말할 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Kechirasiz, rasmga tushirib bera olasizmi?",
+   "rd": "케치라시즈, 라슴가 투시리브 베라 얼라시즈미?",
+   "ko": "실례지만, 사진 좀 찍어 주실 수 있어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Albatta. Orqada Registon koʻrinsinmi?",
+   "rd": "알바트타. 어르카다 레기스턴 코린신미?",
+   "ko": "물론이죠. 레기스탄이 뒤에 나오게 할까요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ha, iltimos. Hammasi tushsin.",
+   "rd": "하, 일티머스. 함마시 투시신.",
+   "ko": "네, 부탁해요. 전부 다 나오게요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Bir, ikki, uch... Jilmaying! Mana, boʻldi.",
+   "rd": "비르, 이크키, 우치... 질마잉! 마나, 볼디.",
+   "ko": "하나, 둘, 셋… 웃으세요! 자, 됐어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Voy, juda chiroyli chiqibdi! Rahmat.",
+   "rd": "버이, 주다 치러일리 치키브디! 라흐마트.",
+   "ko": "와, 정말 예쁘게 나왔네요! 고마워요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Arzimaydi. Samarqandga birinchi marta keldingizmi?",
+   "rd": "아르지마이디. 사마르칸드가 비린치 마르타 켈딩기즈미?",
+   "ko": "별말씀을요. 사마르칸트는 처음 오셨어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ha. Lekin oxirgi marta emas, shekilli.",
+   "rd": "하. 레킨 어히르기 마르타 에마스, 셰킬리.",
+   "ko": "네. 근데 마지막은 아닐 것 같아요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Toʻgʻri. Kechqurun yana keling, chiroqlar yonganda yanada chiroyli.",
+   "rd": "토그리. 케치쿠룬 야나 켈링, 치러클라르 영간다 야나다 치러일리.",
+   "ko": "그럼요. 저녁에 또 오세요, 불 켜지면 더 예뻐요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

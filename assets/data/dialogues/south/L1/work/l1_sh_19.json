@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_19",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "카페",
+ "domain": [
+  "work"
+ ],
+ "title": "아르바이트 문의",
+ "scene": "카페. {name}이 문에 붙은 공고를 보고 들어간다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Akmal"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "eʼlonni koʻrdim",
+  "yod oldim",
+  "Sinab koʻramiz."
+ ],
+ "expression_notes": [
+  {
+   "tl": "eʼlonni koʻrdim",
+   "ko": "공고 봤어요",
+   "use": "구인 공고를 보고 찾아갈 때"
+  },
+  {
+   "tl": "yod oldim",
+   "ko": "외웠어요",
+   "use": "무언가를 외웠다고 할 때"
+  },
+  {
+   "tl": "Sinab koʻramiz.",
+   "ko": "한번 해 봐요.",
+   "use": "시험 삼아 맡겨 볼 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum, eʼlonni koʻrdim. Ofitsiant qidiryapsizlarmi?",
+   "rd": "아스살러무 알라이쿰, 엘런니 코르딤. 어피치안트 키디랴프시즐라르미?",
+   "ko": "안녕하세요, 공고 봤어요. 서빙할 사람 구하세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ha, kerak. Oʻzbekcha yaxshi gapirasizmi?",
+   "rd": "하, 케라크. 오즈베크차 야흐시 가피라시즈미?",
+   "ko": "네, 필요해요. 우즈베크어 잘하세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ozgina. Lekin menyuni yod oldim.",
+   "rd": "어즈기나. 레킨 메뉴니 여드 얼딤.",
+   "ko": "조금요. 근데 메뉴는 다 외웠어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Rostdanmi? Unda ayting-chi, manti nima?",
+   "rd": "러스트단미? 운다 아이팅-치, 만티 니마?",
+   "ko": "진짜요? 그럼 말해 봐요, \"만티\"가 뭐예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Bugʻda pishgan goʻshtli chuchvara. Qatiq bilan beriladi.",
+   "rd": "부그다 피시간 고시틀리 추치바라. 카티크 빌란 베릴라디.",
+   "ko": "김으로 찐 고기만두요. 카틱이랑 같이 나와요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Barakalla! Yana bitta savol: osh damlay olasizmi?",
+   "rd": "바라칼라! 야나 비트타 사벌: 어시 담라이 얼라시즈미?",
+   "ko": "훌륭해요! 하나 더요, 플롭 뜸 들일 줄 알아요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yoʻq. Lekin yeyishni juda yaxshi bilaman.",
+   "rd": "요크. 레킨 예이시니 주다 야흐시 빌라만.",
+   "ko": "아니요. 근데 먹는 건 정말 잘해요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ha-ha! Mayli, ertaga keling. Sinab koʻramiz.",
+   "rd": "하-하! 마일리, 에르타가 켈링. 시나브 코라미즈.",
+   "ko": "하하! 좋아요, 내일 오세요. 한번 해 봐요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

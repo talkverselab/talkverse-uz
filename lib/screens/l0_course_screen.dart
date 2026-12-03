@@ -93,7 +93,7 @@ class L0Data {
 
   /// 2일차 맨 위에 트는 「누적 복습」 소개 영상 — 서버에 올라와 있을 때만 보인다(새 빌드 없이 넣고 바꾼다).
   static const reviewVideoUrl =
-      'https://auth.talkverse.uk/art/video/vi/cumulative_review.mp4';
+      'https://auth.talkverse.uk/art/video/uz/cumulative_review.mp4';
 
   static List<L0Item> parse(String raw) => [
     for (final s in (jsonDecode(raw) as Map<String, dynamic>)['sets'] as List)

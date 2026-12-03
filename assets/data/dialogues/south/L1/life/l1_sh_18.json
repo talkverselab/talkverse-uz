@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_18",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "공원",
+ "domain": [
+  "life"
+ ],
+ "title": "공원 아침 운동",
+ "scene": "아침 공원. {name}이 매일 뛰는 아저씨에게 말을 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hamid"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "… yildan beri",
+  "Sekin-sekin boʻladi.",
+  "Sirini ayting."
+ ],
+ "expression_notes": [
+  {
+   "tl": "… yildan beri",
+   "ko": "…년째",
+   "use": "얼마나 오래 했는지 말할 때"
+  },
+  {
+   "tl": "Sekin-sekin boʻladi.",
+   "ko": "천천히 하면 돼.",
+   "use": "조급한 사람을 달랠 때"
+  },
+  {
+   "tl": "Sirini ayting.",
+   "ko": "비결 좀 알려 주세요.",
+   "use": "요령을 물을 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum, amaki! Har kuni shu yerda yugurasizmi?",
+   "rd": "아스살러무 알라이쿰, 아마키! 하르 쿠니 슈 예르다 유구라시즈미?",
+   "ko": "안녕하세요, 아저씨! 매일 여기서 뛰세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Vaalaykum assalom! Ha, oʻttiz yildan beri.",
+   "rd": "바알라이쿰 아스살럼! 하, 오트티즈 일단 베리.",
+   "ko": "안녕하세요! 응, 30년째야.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Oʻttiz yil? Qoyil! Men uch kunda charchadim.",
+   "rd": "오트티즈 일? 커일! 멘 우치 쿤다 차르차딤.",
+   "ko": "30년요? 대단해요! 저는 사흘 만에 지쳤어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Boshida hamma shunday. Sekin-sekin boʻladi.",
+   "rd": "버시다 함마 슌다이. 세킨-세킨 볼라디.",
+   "ko": "처음엔 다 그래. 천천히 하면 돼.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sirini ayting. Nima yeysiz?",
+   "rd": "시리니 아이팅. 니마 예이시즈?",
+   "ko": "비결 좀 알려 주세요. 뭐 드세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ertalab qatiq, kechqurun osh.",
+   "rd": "에르탈라브 카티크, 케치쿠룬 어시.",
+   "ko": "아침엔 카틱(요구르트), 저녁엔 플롭.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Osh? Har kuni yeysizmi?",
+   "rd": "어시? 하르 쿠니 예이시즈미?",
+   "ko": "플롭요? 매일 드세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Har kuni! Shuning uchun har kuni yuguraman-da.",
+   "rd": "하르 쿠니! 슈닝 우춘 하르 쿠니 유구라만-다.",
+   "ko": "매일! 그러니까 매일 뛰는 거지.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

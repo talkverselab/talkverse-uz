@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_04",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "모임",
+ "domain": [
+  "friends"
+ ],
+ "title": "이름이 뭐예요",
+ "scene": "친구네 모임. {name}이 처음 본 사람과 이름을 주고받는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Oydin"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Tanishaylik.",
+  "… nima degani?",
+  "Rostdanmi?"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Tanishaylik.",
+   "ko": "인사해요(서로 알고 지내요).",
+   "use": "처음 만나 이름을 주고받을 때"
+  },
+  {
+   "tl": "… nima degani?",
+   "ko": "…이 무슨 뜻이에요?",
+   "use": "낱말 뜻을 물을 때"
+  },
+  {
+   "tl": "Rostdanmi?",
+   "ko": "정말요?",
+   "use": "놀라서 되물을 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Salom! Tanishaylik, ismingiz nima?",
+   "rd": "살럼! 타니샤일리크, 이스밍기즈 니마?",
+   "ko": "안녕하세요! 인사해요, 이름이 뭐예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Salom! Ismim Oydin. Sizniki-chi?",
+   "rd": "살럼! 이스밈 어이딘. 시즈니키-치?",
+   "ko": "안녕하세요! 오이딘이에요. 그쪽은요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Mening ismim {name}. Oydin nima degani?",
+   "rd": "메닝 이스밈 {name}. 어이딘 니마 데가니?",
+   "ko": "제 이름은 {name}이에요. 오이딘이 무슨 뜻이에요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Oy nuri degani. Xuddi oydek yorugʻ.",
+   "rd": "어이 누리 데가니. 후드디 어이데크 여루그.",
+   "ko": "\"달빛\"이라는 뜻이에요. 꼭 달처럼 환하다는.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Juda chiroyli ism ekan! Menikining hech qanday maʼnosi yoʻq.",
+   "rd": "주다 치러일리 이슴 에칸! 메니키닝 헤치 칸다이 마너시 요크.",
+   "ko": "정말 예쁜 이름이네요! 제 이름은 아무 뜻도 없어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Unda sizga oʻzbekcha ism qoʻyamiz.",
+   "rd": "운다 시즈가 오즈베크차 이슴 코야미즈.",
+   "ko": "그럼 우즈베크 이름을 지어 드릴게요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Rostdanmi? Qanaqa ism qoʻyasiz?",
+   "rd": "러스트단미? 카나카 이슴 코야시즈?",
+   "ko": "정말요? 어떤 이름 지어 주실 건데요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Quvonch boʻlsin. Doim kulib yurasiz-ku.",
+   "rd": "쿠번치 볼신. 더임 쿨리브 유라시즈-쿠.",
+   "ko": "\"쿠본치(기쁨)\"로 해요. 늘 웃고 다니시잖아요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

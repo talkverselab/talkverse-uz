@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_10",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "찻집",
+ "domain": [
+  "friends"
+ ],
+ "title": "지갑을 또 두고 왔어",
+ "scene": "찻집. 계산하려던 {name}이 지갑이 없다는 걸 안다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Otabek"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "… qoldiribman",
+  "Yana-ya?",
+  "bitta sharti bor"
+ ],
+ "expression_notes": [
+  {
+   "tl": "… qoldiribman",
+   "ko": "…을 두고 왔나 봐",
+   "use": "깜빡 두고 온 걸 알았을 때"
+  },
+  {
+   "tl": "Yana-ya?",
+   "ko": "또야?",
+   "use": "같은 일이 되풀이될 때"
+  },
+  {
+   "tl": "bitta sharti bor",
+   "ko": "조건이 하나 있어",
+   "use": "부탁을 들어주며 조건을 걸 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Otabek, kechir, hamyonimni uyda qoldiribman.",
+   "rd": "어타베크, 케치르, 하며님니 우이다 컬디리브만.",
+   "ko": "오타벡, 미안, 지갑을 집에 두고 왔나 봐.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Voy, yana-ya? Oʻtgan hafta ham shunaqa boʻlgandi.",
+   "rd": "버이, 야나-야? 오트간 하프타 함 슈나카 볼간디.",
+   "ko": "어이구, 또야? 지난주에도 그랬잖아.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Bilaman, bilaman. Ertaga aniq qaytaraman.",
+   "rd": "빌라만, 빌라만. 에르타가 아니크 카이타라만.",
+   "ko": "알아, 알아. 내일 꼭 갚을게.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mayli, choyni men toʻlayman.",
+   "rd": "마일리, 처이니 멘 톨라이만.",
+   "ko": "그래, 차는 내가 낼게.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Rahmat! Haqiqiy doʻst ekansan.",
+   "rd": "라흐마트! 하키키이 도스트 에칸산.",
+   "ko": "고마워! 넌 진짜 친구다.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Lekin bitta sharti bor.",
+   "rd": "레킨 비트타 샤르티 버르.",
+   "ko": "근데 조건이 하나 있어.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Qanaqa shart?",
+   "rd": "카나카 샤르트?",
+   "ko": "무슨 조건?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Ertaga osh pishirib berasan. Ikki kishilik!",
+   "rd": "에르타가 어시 피시리브 베라산. 이크키 키실리크!",
+   "ko": "내일 네가 플롭 해 줘. 2인분으로!",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

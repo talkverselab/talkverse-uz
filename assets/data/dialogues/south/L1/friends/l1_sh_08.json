@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_08",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "전화",
+ "domain": [
+  "friends"
+ ],
+ "title": "심심해서 전화",
+ "scene": "전화. {name}이 심심해서 친구에게 전화를 건다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Aziz"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "zerikib oʻtiribman",
+  "… desang, men doim tayyorman!",
+  "Kelishdik."
+ ],
+ "expression_notes": [
+  {
+   "tl": "zerikib oʻtiribman",
+   "ko": "심심해서 뒹굴고 있어",
+   "use": "할 일 없이 심심할 때"
+  },
+  {
+   "tl": "… desang, men doim tayyorman!",
+   "ko": "…라면 나야 언제든 좋지!",
+   "use": "좋아하는 것을 제안받았을 때"
+  },
+  {
+   "tl": "Kelishdik.",
+   "ko": "좋아, 그렇게 하자.",
+   "use": "약속을 정할 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Allo, Aziz? Nima qilyapsan?",
+   "rd": "알러, 아지즈? 니마 킬랴프산?",
+   "ko": "여보세요, 아지즈? 뭐 해?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Hech narsa. Uyda zerikib oʻtiribman.",
+   "rd": "헤치 나르사. 우이다 제리키브 오티리브만.",
+   "ko": "아무것도. 집에서 심심해서 빈둥거리고 있어.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Men ham zerikdim. Qayergadir chiqamizmi?",
+   "rd": "멘 함 제리크딤. 카예르가디르 치카미즈미?",
+   "ko": "나도 심심해. 어디 좀 나갈래?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Qayerga? Havo juda issiq-ku.",
+   "rd": "카예르가? 하버 주다 이스시크-쿠.",
+   "ko": "어디로? 날씨 엄청 덥잖아.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Unda salqin joyda muzqaymoq yeymiz.",
+   "rd": "운다 살킨 저이다 무즈카이머크 예이미즈.",
+   "ko": "그럼 시원한 데서 아이스크림 먹자.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Muzqaymoq desang, men doim tayyorman!",
+   "rd": "무즈카이머크 데상, 멘 더임 타이여르만!",
+   "ko": "아이스크림이라면 나야 언제든 좋지!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yarim soatdan keyin metro oldida koʻrishamiz.",
+   "rd": "야림 서아트단 케인 메트러 얼디다 코리샤미즈.",
+   "ko": "30분 뒤에 지하철역 앞에서 보자.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Kelishdik. Faqat bu safar kechikma, xoʻpmi?",
+   "rd": "켈리시디크. 파카트 부 사파르 케치크마, 호프미?",
+   "ko": "좋아. 근데 이번엔 늦지 마, 알았지?",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

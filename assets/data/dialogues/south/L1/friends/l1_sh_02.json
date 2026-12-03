@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_02",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "시장",
+ "domain": [
+  "friends"
+ ],
+ "title": "어, 여기서 다 만나네",
+ "scene": "초르수 시장 빵 가게 앞. {name}이 친구를 뜻밖에 만난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sardor"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Qara-ya!",
+  "Sen-chi?",
+  "boshqacha-da"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Qara-ya!",
+   "ko": "이야, 이것 봐!",
+   "use": "뜻밖의 일에 놀랄 때"
+  },
+  {
+   "tl": "Sen-chi?",
+   "ko": "너는?",
+   "use": "같은 질문을 되돌려 물을 때"
+  },
+  {
+   "tl": "boshqacha-da",
+   "ko": "다르잖아, 뭔가 달라",
+   "use": "어떤 것이 특별히 낫다고 할 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sardor! Sen bu yerda nima qilib yuribsan?",
+   "rd": "사르더르! 센 부 예르다 니마 킬리브 유리브산?",
+   "ko": "사르도르! 너 여기서 뭐 하고 다녀?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ie, {name}! Qara-ya, qayerda uchrashdik!",
+   "rd": "이에, {name}! 카라-야, 카예르다 우치라시디크!",
+   "ko": "어, {name}! 이야, 이런 데서 다 만나네!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Non olgani keldim. Sen-chi?",
+   "rd": "넌 얼가니 켈딤. 센-치?",
+   "ko": "빵 사러 왔어. 너는?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Men ham! Chorsuning noni boshqacha-da.",
+   "rd": "멘 함! 처르수닝 너니 버시카차-다.",
+   "ko": "나도! 초르수 빵은 다르잖아.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Rostdan ham. Qaysi rastadan olasan?",
+   "rd": "러스트단 함. 카이시 라스타단 얼라산?",
+   "ko": "그러게. 어느 줄에서 사?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Anavi burchakdagi xoladan. Eng issigʻi oʻsha.",
+   "rd": "아나비 부르차크다기 헐라단. 엥 이스시기 오샤.",
+   "ko": "저기 모퉁이 아주머니한테서. 거기가 제일 따끈해.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ie, men ham doim oʻsha xoladan olaman-ku!",
+   "rd": "이에, 멘 함 더임 오샤 헐라단 얼라만-쿠!",
+   "ko": "어, 나도 맨날 그 아주머니한테서 사는데!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Unda ikkita olamiz, bittasini yoʻlda yeymiz.",
+   "rd": "운다 이크키타 얼라미즈, 비트타시니 욜다 예이미즈.",
+   "ko": "그럼 두 개 사서 하나는 가면서 먹자.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

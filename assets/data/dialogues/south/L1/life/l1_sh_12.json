@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_12",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "시장",
+ "domain": [
+  "life"
+ ],
+ "title": "시장에서 흥정하기",
+ "scene": "초르수 시장 말린 과일 가게. {name}이 말린 살구 값을 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gulnora"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "necha pul?",
+  "Oxirgi narx.",
+  "ustiga … tashlab bering"
+ ],
+ "expression_notes": [
+  {
+   "tl": "necha pul?",
+   "ko": "얼마예요?",
+   "use": "값을 물을 때"
+  },
+  {
+   "tl": "Oxirgi narx.",
+   "ko": "마지막 가격이에요.",
+   "use": "더 못 깎는다고 할 때"
+  },
+  {
+   "tl": "ustiga … tashlab bering",
+   "ko": "덤으로 …을 얹어 주세요",
+   "use": "덤을 달라고 할 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Opa, bu turshak necha pul?",
+   "rd": "어파, 부 투르샤크 네차 풀?",
+   "ko": "아주머니, 이 말린 살구 얼마예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Kilosi oltmish ming. Tatib koʻring, asal.",
+   "rd": "킬러시 얼트미시 밍. 타티브 코링, 아살.",
+   "ko": "1킬로에 6만 숨이에요. 맛보세요, 꿀이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Voy, rostdan shirin ekan! Lekin qimmatroq.",
+   "rd": "버이, 러스트단 시린 에칸! 레킨 킴마트러크.",
+   "ko": "와, 진짜 다네요! 근데 좀 비싸요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Fargʻona turshagi-da bu. Qancha olasiz?",
+   "rd": "파르거나 투르샤기-다 부. 칸차 얼라시즈?",
+   "ko": "이건 페르가나 말린 살구라서요. 얼마나 사실 거예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ikki kilo olsam, ellik mingdan berasizmi?",
+   "rd": "이크키 킬러 얼삼, 엘리크 밍단 베라시즈미?",
+   "ko": "2킬로 사면 5만 숨씩 해 주실래요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ellik besh. Oxirgi narx.",
+   "rd": "엘리크 베시. 어히르기 나르흐.",
+   "ko": "5만 5천. 마지막 가격이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Kelishdik! Ustiga bir hovuch mayiz tashlab bering.",
+   "rd": "켈리시디크! 우스티가 비르 허부치 마이즈 타실라브 베링.",
+   "ko": "좋아요! 덤으로 건포도 한 줌만 얹어 주세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Voy, oʻzbeklardan ham oʻtib ketibsiz-ku!",
+   "rd": "버이, 오즈베클라르단 함 오티브 케티브시즈-쿠!",
+   "ko": "어머, 우즈베크 사람들보다 한 수 위네!",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_05",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "택시",
+ "domain": [
+  "travel"
+ ],
+ "title": "택시 기사와 수다",
+ "scene": "택시 안. 기사가 우즈베크어로 말하는 {name}에게 이것저것 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ravshan"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Barakalla!",
+  "Toʻgʻri aytasiz.",
+  "Qoyil!"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Barakalla!",
+   "ko": "잘했어요! 장하네!",
+   "use": "칭찬할 때"
+  },
+  {
+   "tl": "Toʻgʻri aytasiz.",
+   "ko": "맞는 말씀이에요.",
+   "use": "상대 말에 맞장구칠 때"
+  },
+  {
+   "tl": "Qoyil!",
+   "ko": "대단해요, 졌어요!",
+   "use": "감탄하거나 손들 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum. Chilonzorga borasizmi?",
+   "rd": "아스살러무 알라이쿰. 칠런저르가 버라시즈미?",
+   "ko": "안녕하세요. 칠론조르 가세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Boraman, oʻtiring. Voy, oʻzbekcha bilasizmi?",
+   "rd": "버라만, 오티링. 버이, 오즈베크차 빌라시즈미?",
+   "ko": "가요, 타세요. 어, 우즈베크어 하실 줄 아세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Ozroq bilaman. Bir yildan beri shu yerdaman.",
+   "rd": "어즈러크 빌라만. 비르 일단 베리 슈 예르다만.",
+   "ko": "조금 해요. 여기 온 지 1년 됐어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Barakalla! Qayerda oʻrgandingiz?",
+   "rd": "바라칼라! 카예르다 오르간딩기즈?",
+   "ko": "잘하시네! 어디서 배웠어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Kursda va bozorda. Bozor eng zoʻr ustoz.",
+   "rd": "쿠르스다 바 버저르다. 버저르 엥 조르 우스터즈.",
+   "ko": "학원에서요, 그리고 시장에서요. 시장이 최고의 선생님이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ha-ha, toʻgʻri aytasiz! Savdolashishni ham bilsangiz kerak.",
+   "rd": "하-하, 토그리 아이타시즈! 사브덜라시시니 함 빌상기즈 케라크.",
+   "ko": "하하, 맞는 말이에요! 흥정도 하실 줄 알겠네요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Albatta. Shuning uchun sizdan ham chegirma soʻrayman.",
+   "rd": "알바트타. 슈닝 우춘 시즈단 함 체기르마 소라이만.",
+   "ko": "물론이죠. 그래서 기사님한테도 깎아 달라고 할 거예요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Voy, qoyil! Mayli, oʻn ming kam bering.",
+   "rd": "버이, 커일! 마일리, 온 밍 캄 베링.",
+   "ko": "아이고, 졌네요! 좋아요, 만 숨 덜 주세요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

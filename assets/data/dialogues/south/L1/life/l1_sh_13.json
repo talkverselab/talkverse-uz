@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_13",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "찻집",
+ "domain": [
+  "life"
+ ],
+ "title": "찻집에서 주문",
+ "scene": "동네 찻집. {name}이 젊은 종업원에게 주문한다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bobur"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "… zoʻr chiqqan",
+  "… olib kelaymi?",
+  "… boʻlib qolibsiz"
+ ],
+ "expression_notes": [
+  {
+   "tl": "… zoʻr chiqqan",
+   "ko": "…이 아주 잘 됐어요",
+   "use": "오늘 음식이 특히 맛있다고 권할 때"
+  },
+  {
+   "tl": "… olib kelaymi?",
+   "ko": "…을 가져다 드릴까요?",
+   "use": "손님에게 권할 때"
+  },
+  {
+   "tl": "… boʻlib qolibsiz",
+   "ko": "…이 다 되셨네요",
+   "use": "상대가 어느새 달라졌을 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Kechirasiz, menyu bormi?",
+   "rd": "케치라시즈, 메뉴 버르미?",
+   "ko": "저기요, 메뉴 있어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Bor, lekin bugun osh juda zoʻr chiqqan.",
+   "rd": "버르, 레킨 부군 어시 주다 조르 치크칸.",
+   "ko": "있어요, 근데 오늘 플롭이 정말 잘 됐어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Unda bitta osh va salat.",
+   "rd": "운다 비트타 어시 바 살라트.",
+   "ko": "그럼 플롭 하나랑 샐러드요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Achchiq-chuchukmi?",
+   "rd": "아치치크-추추크미?",
+   "ko": "아치크-추추크(토마토 양파 샐러드)요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Ha, shuni. Koʻk choy ham bering.",
+   "rd": "하, 슈니. 코크 처이 함 베링.",
+   "ko": "네, 그거요. 녹차도 주세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bir choynakmi? Non ham olib kelaymi?",
+   "rd": "비르 처이나크미? 넌 함 얼리브 켈라이미?",
+   "ko": "한 주전자요? 빵도 가져다 드릴까요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Albatta, nonsiz ovqat oʻtmaydi-ku.",
+   "rd": "알바트타, 넌시즈 어브카트 오트마이디-쿠.",
+   "ko": "당연하죠, 빵 없이는 밥이 안 넘어가죠.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Toʻppa-toʻgʻri! Haqiqiy oʻzbek boʻlib qolibsiz.",
+   "rd": "토프파-토그리! 하키키이 오즈베크 볼리브 컬리브시즈.",
+   "ko": "딱 맞는 말씀! 진짜 우즈베크 사람 다 되셨네요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

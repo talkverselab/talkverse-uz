@@ -25,22 +25,13 @@ void main() {
     expect([for (final l in DialogueLevel.all) l.code], ['L1', 'L2', 'L3', 'L4']);
     final all = [for (final l in DialogueLevel.all) await loadDomains(l)];
     int fresh(Map<String, List<DomainItem>> by) => by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(all.map(fresh).reduce((a, b) => a + b), 188); // 새 회화 전체가 어느 한 단계에 들어 있다
-    expect(all.every((by) => fresh(by) > 0), isTrue);
-    final l2 = all[1];
-    final love = l2['love']!;
-    expect(love.where((x) => x.repo == DialogueRepository.flirt).length, 10);
-    expect(love.where((x) => x.cardCat != null).map((x) => x.cardCat).toSet(), {'praise', 'date'});
-    expect(l2.values.expand((x) => x).where((x) => x.repo == DialogueRepository.r2).length, 50); // 옛 챗 대화(친구·문화 등에 묶임)
-    expect(l2.values.expand((x) => x).any((x) => x.cardCat == 'pub' || x.cardCat == 'club'), isFalse); // 술자리·클럽 묶음은 감춤
-    for (final k in [0, 2, 3]) {
-      expect(all[k].values.expand((x) => x).every((x) => x.repo == DialogueRepository.fresh), isTrue); // 다른 단계에는 옛 묶음이 없다
-    }
+    expect(all.map(fresh).reduce((a, b) => a + b), 20); // 새 회화 전체가 어느 한 단계에 들어 있다(지금은 L1 20편)
+    expect(fresh(all[0]), 20);
     // 주제는 다섯 개(여행·생활·연애·친구·문화·일·공부)로만 — 채팅 편은 친구·문화에 묶인다
     for (final by in all) {
       expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work'}), isEmpty);
     }
-    expect(all[0]['friends']!.length, greaterThanOrEqualTo(7));
+    expect(all[0]['friends']!.length, greaterThanOrEqualTo(6));
     expect(domainLabel('friends'), '친구·문화');
   });
 
@@ -80,26 +71,29 @@ void main() {
     final old = FlutterError.onError;
     FlutterError.onError = (d) => errs.add(d.toString(minLevel: DiagnosticLevel.info).split('\n').take(14).join('\n'));
     addTearDown(() => FlutterError.onError = old);
+    try {
     await t.pumpWidget(const MaterialApp(home: DialogueHomeScreen()));
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 800)));
     await t.pump();
     await t.pump(const Duration(milliseconds: 300));
     expect(find.text('L1 · 챗으로 갈 수 있는 교두보'), findsOneWidget);
-    expect(find.text('L2 · 친구를 만들 수 있는 교두보'), findsOneWidget);
-    expect(find.text('연애'), findsNothing); // 주제는 레벨에 들어가야 나온다
-    await t.tap(find.byKey(const ValueKey('dlg-level-L2')));
+    expect(find.text('L2 · 친구를 만들 수 있는 교두보'), findsNothing); // 편이 없는 단계는 숨는다(지금은 L1 만)
+    expect(find.text('친구·문화'), findsNothing); // 주제는 레벨에 들어가야 나온다
+    await t.tap(find.byKey(const ValueKey('dlg-level-L1')));
     await t.pump();
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump(const Duration(milliseconds: 500));
-    expect(find.byKey(const ValueKey('dlg-map-L2')), findsOneWidget); // 레벨에 들어오면 도메인 지도가 먼저
-    await t.scrollUntilVisible(find.byKey(const ValueKey('dlg-domain-love')), 300, scrollable: find.byType(Scrollable).first);
-    expect(find.text('연애'), findsOneWidget);
-    await t.tap(find.byKey(const ValueKey('dlg-domain-love')));
+    expect(find.byKey(const ValueKey('dlg-map-L1')), findsOneWidget); // 레벨에 들어오면 도메인 지도가 먼저
+    await t.scrollUntilVisible(find.byKey(const ValueKey('dlg-domain-friends')), 300, scrollable: find.byType(Scrollable).first);
+    expect(find.text('친구·문화'), findsWidgets);
+    await t.tap(find.byKey(const ValueKey('dlg-domain-friends')));
     await t.pump();
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump(const Duration(milliseconds: 500));
     expect(find.textContaining('줄'), findsWidgets);
-    FlutterError.onError = old;
+    } finally {
+      FlutterError.onError = old;
+    }
     expect(errs, isEmpty, reason: errs.join('\n---\n'));
   });
 }

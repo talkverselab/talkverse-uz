@@ -18,7 +18,7 @@ void main() {
     for (final a in s0.areas) {
       expect(a.total, greaterThan(0), reason: a.key);
     }
-    expect(s0.areas.map((a) => a.key), containsAll(['alpha', 'keyboard', 'sense', 'l0', 'dlg_L1', 'dlg_L4', 'cliff']));
+    expect(s0.areas.map((a) => a.key), containsAll(['alpha', 'keyboard', 'sense', 'l0', 'dlg_L1', 'cliff']));
     expect(s0.area('alpha')!.total, 53); // 남부 — ngã 칸 없음
     await Achieve.mark('cliff_unit', '1');
     await Achieve.mark('alpha', 'v_aw');

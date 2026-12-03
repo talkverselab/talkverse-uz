@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_14",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "가게",
+ "domain": [
+  "life"
+ ],
+ "title": "셔츠 치수 바꾸기",
+ "scene": "옷 가게. {name}이 어제 산 셔츠를 들고 온다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zuhra"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "Nima boʻldi?",
+  "Almashtirib beramiz.",
+  "… koʻrsam boʻladimi?"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Nima boʻldi?",
+   "ko": "무슨 일이에요?",
+   "use": "사정을 물을 때"
+  },
+  {
+   "tl": "Almashtirib beramiz.",
+   "ko": "바꿔 드릴게요.",
+   "use": "교환해 줄 때"
+  },
+  {
+   "tl": "… koʻrsam boʻladimi?",
+   "ko": "…해 봐도 돼요?",
+   "use": "허락을 구할 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Kechirasiz, kecha shu koʻylakni olgandim.",
+   "rd": "케치라시즈, 케차 슈 코일라크니 얼간딤.",
+   "ko": "실례합니다, 어제 이 셔츠를 샀는데요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Ha, eslayman. Nima boʻldi, yoqmadimi?",
+   "rd": "하, 에슬라이만. 니마 볼디, 여크마디미?",
+   "ko": "네, 기억나요. 무슨 일이에요, 마음에 안 드셨어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yoqdi, lekin kichiklik qildi.",
+   "rd": "여크디, 레킨 키치클리크 킬디.",
+   "ko": "마음에 들어요, 근데 작았어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Chekingiz bormi? Almashtirib beramiz.",
+   "rd": "체킹기즈 버르미? 알마시티리브 베라미즈.",
+   "ko": "영수증 있어요? 바꿔 드릴게요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Mana. Bir razmer kattarogʻi kerak.",
+   "rd": "마나. 비르 라즈메르 카트타러기 케라크.",
+   "ko": "여기요. 한 치수 큰 게 필요해요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Hozir qarayman... Shu rangdan oxirgisi qolibdi.",
+   "rd": "허지르 카라이만... 슈 랑단 어히르기시 컬리브디.",
+   "ko": "지금 볼게요… 이 색은 마지막 하나 남았네요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Omadim bor ekan! Kiyib koʻrsam boʻladimi?",
+   "rd": "어마딤 버르 에칸! 키이브 코르삼 볼라디미?",
+   "ko": "운이 좋네요! 입어 봐도 돼요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Albatta. Bu safar toʻgʻri kelsa kerak.",
+   "rd": "알바트타. 부 사파르 토그리 켈사 케라크.",
+   "ko": "물론이죠. 이번엔 맞을 거예요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

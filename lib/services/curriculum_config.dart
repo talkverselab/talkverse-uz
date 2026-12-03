@@ -37,7 +37,7 @@ class CurStage {
 class CurriculumConfig {
   CurriculumConfig._();
   static final CurriculumConfig instance = CurriculumConfig._();
-  static const url = 'https://talkverse.uk/api/curriculum/vi';
+  static const url = 'https://talkverse.uk/api/curriculum/uz';
   static const asset = 'assets/data/curriculum_vi.json';
   static String get _cacheKey => pk('curriculum_cfg_v1');
 

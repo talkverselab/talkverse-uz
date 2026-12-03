@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_20",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "학교",
+ "domain": [
+  "work"
+ ],
+ "title": "내일이 시험이라고?",
+ "scene": "학원 복도. {name}이 친구에게 내일 시험을 알려 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Feruza"
+ },
+ "register": "polite",
+ "free": false,
+ "written_by": "cg",
+ "expressions": [
+  "… deb oʻylabman",
+  "Kelishdikmi?",
+  "Voy!"
+ ],
+ "expression_notes": [
+  {
+   "tl": "… deb oʻylabman",
+   "ko": "…인 줄 알았어",
+   "use": "착각했을 때"
+  },
+  {
+   "tl": "Kelishdikmi?",
+   "ko": "약속이지?, 그렇게 하는 거다?",
+   "use": "약속을 다짐받을 때"
+  },
+  {
+   "tl": "Voy!",
+   "ko": "어떡해!, 어머!",
+   "use": "놀라거나 당황할 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Feruza, ertaga imtihon borligini bilasanmi?",
+   "rd": "페루자, 에르타가 임티헌 버를리기니 빌라산미?",
+   "ko": "페루자, 내일 시험 있는 거 알아?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Nima?! Ertagami? Men payshanba deb oʻylabman.",
+   "rd": "니마?! 에르타가미? 멘 파이샨바 데브 오일라브만.",
+   "ko": "뭐?! 내일? 난 목요일인 줄 알았어.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Yoʻq, ertaga. Toʻqqizda boshlanadi.",
+   "rd": "요크, 에르타가. 토크키즈다 버실라나디.",
+   "ko": "아니, 내일. 9시에 시작해.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Voy, hali hech narsa oʻqimadim-ku!",
+   "rd": "버이, 할리 헤치 나르사 오키마딤-쿠!",
+   "ko": "어떡해, 아직 하나도 공부 안 했는데!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Men ham yarmini oʻqidim, xolos. Birga oʻqiymizmi?",
+   "rd": "멘 함 야르미니 오키딤, 헐러스. 비르가 오키이미즈미?",
+   "ko": "나도 반밖에 못 했어. 같이 공부할래?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ha, kutubxonaga boramiz. Kechgacha oʻtirib tayyorlanamiz.",
+   "rd": "하, 쿠투브허나가 버라미즈. 케치가차 오티리브 타이여를라나미즈.",
+   "ko": "응, 도서관 가자. 저녁까지 앉아서 준비하자.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Faqat telefonlarni oʻchirib qoʻyamiz. Kelishdikmi?",
+   "rd": "파카트 텔레펀라르니 오치리브 코야미즈. 켈리시디크미?",
+   "ko": "대신 휴대폰은 끄는 거야. 약속?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Kelishdik... lekin avval bitta rasm joylab qoʻyay.",
+   "rd": "켈리시디크... 레킨 아브발 비트타 라슴 저일라브 코야이.",
+   "ko": "약속… 근데 사진 하나만 먼저 올리고.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

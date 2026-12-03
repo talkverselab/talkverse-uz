@@ -39,12 +39,8 @@ void main() {
     final w1 = await L0Data.wordsOf(all, 1), w2 = await L0Data.wordsOf(all, 2);
     expect(w1, isNotEmpty);
     expect(w1.map((w) => w.word).toSet().intersection(w2.map((w) => w.word).toSet()), isEmpty);
-    final pts = await EpisodeGrammarIntro.points();
-    var none = 0;
-    for (var d = 1; d <= L0Data.dayCount(all); d++) {
-      if (EpisodeGrammarIntro.hitsOf(L0Data.asDialogue(L0Data.newOf(all, d), d), pts).isEmpty) none++;
-    }
-    expect(none, lessThanOrEqualTo(2));
+    // 문법 사항 표는 우즈베크어판을 쓸 때까지 비어 있다(베트남어 것을 비움)
+    expect(await EpisodeGrammarIntro.points(), isEmpty);
   });
 
   test('달성률과 안내 문구', () {

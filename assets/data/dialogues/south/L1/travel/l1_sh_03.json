@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_03",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "길",
+ "domain": [
+  "travel"
+ ],
+ "title": "길 좀 물을게요",
+ "scene": "길거리. {name}이 지나가는 사람에게 지하철역을 묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jasur"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Kechirasiz",
+  "Shoshmang",
+  "Zoʻr-ku!"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Kechirasiz",
+   "ko": "실례합니다",
+   "use": "모르는 사람에게 말을 걸 때"
+  },
+  {
+   "tl": "Shoshmang",
+   "ko": "잠깐만요",
+   "use": "상대를 잠깐 멈춰 세울 때"
+  },
+  {
+   "tl": "Zoʻr-ku!",
+   "ko": "대단한데요!",
+   "use": "감탄할 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Kechirasiz, metro qayerda?",
+   "rd": "케치라시즈, 메트러 카예르다?",
+   "ko": "실례합니다, 지하철역이 어디예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Qaysi biri? Bu yerda ikkita bor.",
+   "rd": "카이시 비리? 부 예르다 이크키타 버르.",
+   "ko": "어느 거요? 여기 두 개 있어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Amir Temur xiyoboniga. Uzoqmi?",
+   "rd": "아미르 테무르 히여버니가. 우저크미?",
+   "ko": "아미르 테무르 공원역으로요. 멀어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Yoʻq, yaqin. Toʻgʻriga yuravering, keyin chapga.",
+   "rd": "요크, 야킨. 토그리가 유라베링, 케인 차프가.",
+   "ko": "아니요, 가까워요. 쭉 가시다가 왼쪽이요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Toʻgʻriga, keyin chapga. Katta rahmat!",
+   "rd": "토그리가, 케인 차프가. 카트타 라흐마트!",
+   "ko": "쭉 가다가 왼쪽. 정말 고맙습니다!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Shoshmang, oʻzbekcha gapiryapsizmi? Zoʻr-ku!",
+   "rd": "셔시망, 오즈베크차 가피랴프시즈미? 조르-쿠!",
+   "ko": "잠깐만요, 우즈베크어 하시네요? 대단한데요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Ozgina. Hali oʻrganyapman.",
+   "rd": "어즈기나. 할리 오르가냐프만.",
+   "ko": "조금요. 아직 배우는 중이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Yuring, men ham oʻsha yoqqa ketyapman. Yoʻlda gaplashib boramiz.",
+   "rd": "유링, 멘 함 오샤 여크카 케탸프만. 욜다 가플라시브 버라미즈.",
+   "ko": "가요, 저도 그쪽으로 가는 길이에요. 가면서 얘기해요.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

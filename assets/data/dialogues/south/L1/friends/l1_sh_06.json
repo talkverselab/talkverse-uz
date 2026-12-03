@@ -1,0 +1,115 @@
+{
+ "id": "l1_sh_06",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "길",
+ "domain": [
+  "friends"
+ ],
+ "title": "오랜만에 만난 학원 친구",
+ "scene": "거리. {name}이 몇 달 만에 학원 친구를 만난다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Malika"
+ },
+ "register": "polite",
+ "free": true,
+ "written_by": "cg",
+ "expressions": [
+  "Koʻrishmaganimizga qancha boʻldi!",
+  "Umuman oʻzgarmabsan!",
+  "Demak, …"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Koʻrishmaganimizga qancha boʻldi!",
+   "ko": "못 본 지 얼마나 됐어!",
+   "use": "오랜만에 만났을 때"
+  },
+  {
+   "tl": "Umuman oʻzgarmabsan!",
+   "ko": "하나도 안 변했네!",
+   "use": "오랜만에 본 사람에게"
+  },
+  {
+   "tl": "Demak, …",
+   "ko": "그럼, 그러니까 …",
+   "use": "앞 말에서 결론을 낼 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Malika? Voy, koʻrishmaganimizga qancha boʻldi!",
+   "rd": "말리카? 버이, 코리시마가니미즈가 칸차 볼디!",
+   "ko": "말리카? 와, 우리 못 본 지 얼마나 된 거야!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "{name}! Rostdan ham senmisan? Umuman oʻzgarmabsan!",
+   "rd": "{name}! 러스트단 함 센미산? 우무만 오즈가르마브산!",
+   "ko": "{name}! 진짜 너야? 하나도 안 변했네!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Sen ham. Hali ham oʻsha kursga boryapsanmi?",
+   "rd": "센 함. 할리 함 오샤 쿠르스가 버랴프산미?",
+   "ko": "너도. 아직 그 학원 다녀?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Yoʻq, endi ishlayapman. Turizm firmasida.",
+   "rd": "요크, 엔디 이실라야프만. 투리즘 피르마시다.",
+   "ko": "아니, 이제 일해. 여행사에서.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Zoʻr-ku! Demak, inglizcha bemalol gaplashasan.",
+   "rd": "조르-쿠! 데마크, 잉리즈차 베말럴 가플라샤산.",
+   "ko": "대박! 그럼 영어로 술술 말하겠네.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Ha, lekin mijozlar koʻpincha yaponlar.",
+   "rd": "하, 레킨 미저즐라르 코핀차 야펀라르.",
+   "ko": "응, 근데 손님이 대부분 일본 사람이야.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Yaponchani ham oʻrgandingmi?",
+   "rd": "야펀차니 함 오르간딩미?",
+   "ko": "일본어도 배웠어?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Faqat \"arigato\"ni. Qolganini qoʻl bilan tushuntiraman.",
+   "rd": "파카트 \"아리가터\"니. 컬가니니 콜 빌란 투슌티라만.",
+   "ko": "\"아리가토\"만. 나머지는 손짓으로 설명해.",
+   "twist": false,
+   "lemmas": []
+  }
+ ]
+}

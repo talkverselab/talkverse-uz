@@ -21,7 +21,7 @@ LOCK = ROOT / 'data/review/turn_lock_vi.json'
 
 def current():
     eps = {}
-    for p in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/*/R*/**/*.json'), recursive=True)):
+    for p in sorted(glob.glob(str(ROOT / 'assets/data/dialogues/*/[RL]*/**/*.json'), recursive=True)):
         ep = json.load(open(p, encoding='utf-8'))
         eps[Path(p).relative_to(ROOT / 'assets/data/dialogues').parts[0] + '/' + ep['id']] = [(t.get('num'), t.get('tl', '')) for t in ep.get('turns', [])]
     return eps
