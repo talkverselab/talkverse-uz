@@ -68,4 +68,4 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
   3. 확정되면 `tools/newconv/to_app.py`(META 에 L2 편 줄 추가, pubspec assets 에 `south/L2/<분야>/` 추가) → 테스트 → `tools/script_publish.py --publish` → 화면 목록 다시(`python3 tools/usage_catalog_vi.py <빌드>`) → moss_pending 표 다시 → 빌드 3 → Zealot → `BUILD_DONE.tsv`·진행률 아티팩트(마지막 판 1796296023-6527).
   4. 그 뒤 L3 100편 안팎 밑글. 목표 150편을 다 쓰면 `~/talkverse/CONV_DONE.tsv` 에 한 줄.
   5. 남은 큰 일: L0 문장·낱말(1,000위 목록과 뜻)·글자·언어감각의 우즈베크어 자료, 뜻풀이 추출, 상품 스토어 등록, 아이폰판.
-- **GitHub(2026-12-04 사용자 「git만들고 푸쉬」)**: `talkverselab/talkverse-uz` **비공개**(바꿔쓰기 학습셋·절벽 자료가 들어 있어 공개로 만들지 않음). GitHub Actions 는 저장소 설정에서 꺼 둠 — `.github/workflows/release.yml` 은 vi 에서 옮긴 것이라 서명 키 secret 없이는 실패한다. 켜려면 secret `ANDROID_DEBUG_KEYSTORE_BASE64` 등록 뒤.
+- **GitHub(2026-12-04 사용자 「git만들고 푸쉬」)**: `talkverselab/talkverse-uz` — 처음 비공개로 만들었다가 **2026-12-04 사용자 「공개로 해」로 공개**. 공개 저장소이므로 앞으로 비밀·개인 정보·전자책 본문·written_by 목록(`~/talkverse/train/`)은 커밋하지 않는다. GitHub Actions 는 저장소 설정에서 꺼 둠 — `.github/workflows/release.yml` 은 vi 에서 옮긴 것이라 서명 키 secret 없이는 실패한다. 켜려면 secret `ANDROID_DEBUG_KEYSTORE_BASE64` 등록 뒤.
