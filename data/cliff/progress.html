@@ -42,7 +42,7 @@ tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
 
 <header>
 <h1>우즈베크어 절벽구간과 진행률</h1>
-<p>낱말 92개가 글의 60%를, 690개가 80%를, 1,000개가 83%를 덮습니다. 가르치는 낱말은 상위 1,000위까지(어미 40개를 빼면 낱말 960개)이고 회화는 150편이 목표입니다. 1,000위 밖 낱말은 목표에 넣지 않되, 회화에 나오면 그때 단어 목록에 더합니다. L1 회화 20편이 젬마 다듬기와 Gemini 검수까지 모두 끝났습니다.</p>
+<p>낱말 92개가 글의 60%를, 690개가 80%를, 1,000개가 83%를 덮습니다. 가르치는 낱말은 상위 1,000위까지(어미 40개를 빼면 낱말 960개)이고 회화는 150편이 목표입니다. 1,000위 밖 낱말은 목표에 넣지 않되, 회화에 나오면 그때 단어 목록에 더합니다. L1 회화 20편이 바꿔쓰기와 검수까지 끝났고, 화면 언어 20개 번역이 들어갔습니다. 앱 화면의 회화·단어는 아직 우즈베크어로 바뀌지 않았습니다.</p>
 <p class="mut sm" style="margin-top:8px">2026년 12월 3일 기준. 가르치는 범위 1,000개와 구간 끝(L0 92 · L1 232 · L2 690 · L3 1,000위), 섞는 비율(반반)은 12월 3일에 확정했습니다.</p>
 </header>
 
@@ -50,7 +50,7 @@ tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
 <div><b>92 · 232 · 690 · 1,000</b><span>L0 · L1 · L2 · L3 끝 순위</span></div>
 <div><b>83.2%</b><span>가르치는 1,000개가 덮는 몫</span></div>
 <div><b>20편</b><span>L1 회화 초안 (목표 20)</span></div>
-<div><b>20편</b><span>Gemini 검수까지 끝남</span></div>
+<div><b>20편</b><span>검수 모델 검수까지 끝남</span></div>
 </section>
 
 <section>
@@ -79,9 +79,23 @@ tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
 
 <section>
 <h2>회화 진행</h2>
-<div class="scroll"><table class="stack"><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>목표</th><th>초안</th><th>젬마 다듬기</th><th>Gemini 검수</th><th style="text-align:left">음성</th></tr></thead><tbody id="pt"></tbody></table></div>
-<p class="mut sm" style="margin-top:10px">순서: Claude 밑글(섀도잉 방식, 8턴 + 표현 3개) → 젬마로 한 편씩 다듬기 → Claude 검토(줄마다 출처 표시) → Gemini 검수 → 저장소 반영. L1 20편의 줄 출처는 젬마 100 · 젬마+Claude 8 · 밑글 19 · Gemini 고침 33줄입니다. 다음은 L2 30편 밑글입니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
-<div class="note sm" style="margin-top:14px"><b>앱 상태</b> — 베트남어 앱을 그대로 복제해 「우즈베크어 유니버스」 빌드 1 을 만들었습니다. 화면의 회화·단어·연습은 아직 베트남어 그대로이고, 위 회화가 확정되면 차례로 바꿉니다.</div>
+<div class="scroll"><table class="stack"><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>목표</th><th>초안</th><th>바꿔쓰기</th><th>검수</th><th style="text-align:left">음성</th></tr></thead><tbody id="pt"></tbody></table></div>
+<p class="mut sm" style="margin-top:10px">순서: 밑글(섀도잉 방식, 8턴 + 표현 3개) → 바꿔쓰기 모델로 한 편씩 다듬기 → 검토(줄마다 출처 표시) → 검수 모델 검수 → 저장소 반영. L1 160줄의 검수 전 출처는 바꿔쓰기 모델 문장 그대로 57 · 고쳐 씀 27 · 밑글 그대로 76줄이고, 검수에서 32줄을 고쳤습니다. 이 기록은 학습셋으로 남겼습니다. 다음은 L2 30편 밑글입니다.</p>
+</section>
+
+<section>
+<h2>앱에 들어간 것 — 12월 3일</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>항목</th><th style="text-align:left">지금</th><th style="text-align:left">남은 것</th></tr></thead><tbody>
+<tr><th>회화</th><td class="tx">앱에 든 우즈베크어 회화 0편. 새로 써서 검수까지 끝난 것 20편(L1)</td><td class="tx">L1 20편을 앱에 넣기 · L2 30편 · L3 100편 안팎 쓰기</td></tr>
+<tr><th>낱말</th><td class="tx">가르칠 1,000위 목록 확정(낱말 960 + 어미 40). 앱 단어 화면에는 아직 없음</td><td class="tx">목록을 앱에 넣기 · 회화에 나온 1,000위 밖 낱말 183개 더하기</td></tr>
+<tr><th>무료 범위</th><td class="tx">규칙 확정: L0 전부 · L1 절반(10편) · L2 부터 다섯 편씩, 나머지는 이용권</td><td class="tx">회화를 앱에 넣을 때 표시</td></tr>
+<tr><th>화면 목록</th><td class="tx">아직 내지 않음(앱 화면이 복제본 그대로)</td><td class="tx">우즈베크어 회화가 들어가면 실제 화면으로 내기</td></tr>
+<tr><th>화면 언어</th><td class="tx">고르는 화면 들어감. 21개(한국어 + 번역 20개), 화면 문구 695개 중 언어마다 682개 번역(나머지 13개는 화면에 안 나오는 기록 문구)</td><td class="tx">뜻풀이 번역 0 — 우즈베크어 자료가 들어간 뒤 영어부터 · 베트남어앱 문구 25개쯤 고쳐 쓰기</td></tr>
+<tr><th>음성</th><td class="tx">녹음 있는 줄 0. 지금은 기기 음성</td><td class="tx">확정된 160줄 녹음 대기 — 녹음 모델이 우즈베크어를 읽는지 먼저 시험</td></tr>
+<tr><th>낱말 그림</th><td class="tx">우즈베크어 낱말 그림 0</td><td class="tx">낱말 목록이 앱에 들어간 뒤</td></tr>
+<tr><th>빌드</th><td class="tx">빌드 1(복제본, 안드로이드). 그 뒤 바뀐 것(화면 언어 고르기 · 베트남어 전용 화면 삭제)은 아직 빌드하지 않음</td><td class="tx">개발기 디스크 여유가 18GB 라 30GB 가 될 때까지 빌드 보류 · 아이폰판은 우즈베크어 내용이 들어간 뒤</td></tr>
+</tbody></table></div>
+<div class="note sm" style="margin-top:14px"><b>정할 것</b> — ① 앱 내용을 우즈베크어로 바꾸는 작업(L1 20편 · 낱말 1,000개 넣기, 서버 자리 전환)을 지금 시작할지 ② 확정된 160줄을 앱에 넣기 전에 먼저 녹음할지 ③ 아이폰판을 올릴 때 앱 등록(스토어 쪽 앱 레코드) 만들기.</div>
 </section>
 
 </main>
@@ -93,7 +107,7 @@ const B=[
  {k:'L3',c:'c4',a:691,b:1000,cum:83.2,d:'가르치는 범위 끝까지. 혼자·늘·유명한·셋째·세대.',ex:'yolgʻiz · doimo · mashhur · uchinchi · avlod'}];
 const O=[['반반 · 확정',92,232,690,83.2,89.9,1],['그대로 합침',86,221,709,82.9,89.3],['웹 문장만',84,216,695,83.0,89.3],['구어만',93,215,548,85.6,92.3]];
 const C=[["L0", 78, 92, "c0", "ular · -ishi · agar · -yotgan · mumkin · esa · uning · oʻzi"], ["L1", 54, 140, "c2", "turmoq · til · dunyo · soʻz · etmoq · chunki · haq · yosh"], ["L2", 70, 458, "c3", "oʻzgartirmoq · yaʼni · his · vazifa · ikkinchi · foydalanmoq · yomon · biror"], ["L3", 29, 310, "c4", "yolgʻiz · doimo · umumiy · qoʻshimcha · mashhur · namoyish · qandaydir · uchinchi"]];
-const P=[['L1','짧은 채팅(8턴)','20편','20','20','20','기기 음성'],['L2','긴 채팅·대화(12턴)','30편','0','0','0','기기 음성'],['L3','장면 회화(주제별)','100편 안팎','0','0','0','기기 음성']];
+const P=[['L1','짧은 채팅(8턴)','20편','20','20','20','녹음 대기 160줄'],['L2','긴 채팅·대화(12턴)','30편','0','0','0','—'],['L3','장면 회화(주제별)','100편 안팎','0','0','0','—']];
 const f=n=>n.toLocaleString('ko-KR');
 let prev=0;
 document.getElementById('bw').innerHTML=B.map(x=>`<i class="${x.c}" style="flex:${x.b-x.a+1}" title="${x.k}">${x.b-x.a+1>120?x.k:''}</i>`).join('');
