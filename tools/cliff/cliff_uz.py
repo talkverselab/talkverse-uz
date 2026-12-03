@@ -81,23 +81,26 @@ SUF = [
     ('ning', '-ning (속격)', 'N'), ('dagi', '-dagi (처소 형용)', 'N'), ('dan', '-dan (탈격)', 'N'), ('gacha', '-gacha (까지)', 'N'),
     ('ga', '-ga (여격)', 'N'), ('ka', '-ga (여격)', 'N'), ('qa', '-ga (여격)', 'N'), ('da', '-da (처격)', 'N'), ('ni', '-ni (대격)', 'N'),
     ('im', '-im (소유 1)', 'N'), ('ng', '-ing (소유 2)', 'N'), ('si', '-i (소유 3)', 'N'), ('i', '-i (소유 3)', 'N'), ('m', '-im (소유 1)', 'N'),
+    ('ar', '-ar (현재·미래 분사)', 'V'), ('r', '-ar (현재·미래 분사)', 'V'), ('a', '-a (현재 어간)', 'V'), ('y', '-a (현재 어간)', 'V'),
+    ('sh', '-ish (동명사)', 'V'), ('b', '-ib (부동사)', 'V'),
     ('ma', '-ma (부정)', 'V'), ('mi', '-mi (의문)', 'P'), ('chi', '-chi (되묻기)', 'P'), ('ku', '-ku (강조)', 'P'),
 ]
 SUF.sort(key=lambda x: -len(x[0]))
 MIN_STEM = 2
 VOW = set('aeiouʻ')  # oʻ 의 ʻ 도 모음 끝으로 본다
 # 모음 뒤에만 붙는 꼴 / 자음 뒤에만 붙는 꼴
-AFTER_V = {'m', 'ng', 'si', 'miz', 'ngiz', 'ylik', 'ydi', 'ydigan', 'y'}
-AFTER_C = {'im', 'ing', 'i', 'imiz', 'ingiz', 'aylik', 'adi', 'adigan', 'ib', 'ish', 'ishi', 'ayap', 'ayotgan'}
+AFTER_V = {'m', 'ng', 'si', 'miz', 'ngiz', 'ylik', 'ydi', 'ydigan', 'y', 'r', 'sh', 'b'}
+AFTER_C = {'im', 'ing', 'i', 'imiz', 'ingiz', 'aylik', 'adi', 'adigan', 'ib', 'ish', 'ishi', 'ayap', 'ayotgan', 'ar', 'a'}
+VONLY = {'ar', 'r', 'a', 'y', 'sh', 'b'}  # 동사 줄기 뒤에서만 뗀다
 # 접사처럼 끝나지만 통째로 한 낱말인 흔한 말
 PROTECT = {'nima', 'yoki', 'boshqa', 'odam', 'hamma', 'emas', 'kerak', 'bilan', 'uchun', 'balki', 'endi', 'hali', 'yana', 'kimdir',
            'nimadir', 'qanday', 'shunday', 'bunday', 'ammo', 'lekin', 'faqat', 'agar', 'chunki', 'hamda', 'ozgina', 'kecha', 'ertaga',
            'bugun', 'hozir', 'doim', 'yaxshi', 'katta', 'kichik', 'bola', 'ona', 'ota', 'aka', 'opa', 'uka', 'dada', 'oyi', 'mana',
-           'ana', 'xuddi', 'albatta', 'kabi', 'qadar', 'tashqari', 'ichida', 'orqali', 'haqida', 'xursand', 'tayyor', 'mumkin', 'deyarli'}
+           'ana', 'xuddi', 'albatta', 'kabi', 'qadar', 'tashqari', 'ichida', 'orqali', 'haqida', 'xursand', 'tayyor', 'mumkin', 'deyarli', 'tizim', 'qism', 'unga', 'undan', 'uning', 'yordam', 'yomon', 'oʻzi', 'oʻzim'}
 RATIO = 0.1  # 뗀 줄기가 원래 낱말의 1/10 보다 드물면 떼지 않는다(odam → oda+m 같은 오분석 막기)
 
 
-VSIG = ('di', 'gan', 'adi', 'ydi', 'ib', 'ish', 'yap', 'moq', 'sa', 'ma', 'yapti', 'moqchi')
+VSIG = ('di', 'gan', 'adi', 'ydi', 'ib', 'ish', 'yap', 'moq', 'sa', 'ma', 'yapti', 'moqchi', 'sh', 'b', 'gani', 'yotgan')
 
 
 def verb_stems(lex):
@@ -107,7 +110,11 @@ def verb_stems(lex):
         for e in VSIG:
             if w.endswith(e) and len(w) - len(e) >= MIN_STEM:
                 seen.setdefault(w[:-len(e)], set()).add(e)
-    return {st for st, es in seen.items() if len(es) >= 3 and st not in PROTECT}
+    vs = {st for st, es in seen.items() if len(es) >= 3 and st not in PROTECT and (len(st) >= 3 or st in ('de', 'ye'))}
+    # oʻq·oʻqi 처럼 둘 다 잡히면 모음으로 끝나는 쪽(oʻqi)이 진짜 줄기
+    # 단 boʻl·boʻla 처럼 -a 만 붙은 쪽은 현재 어간(boʻla+di)이므로 짧은 쪽(boʻl)이 줄기
+    return {st for st in vs if not (st[-1] == 'a' and st[:-1] in vs)
+            and not any(st + v in vs for v in 'eiou')}
 
 
 def build_seg(lex):
@@ -115,31 +122,53 @@ def build_seg(lex):
     vst = verb_stems(lex)
 
     def seg(w, depth=0):
-        """w → (줄기, [접사…]) — 줄기가 말뭉치에 3번 이상 홀로 나오고 원래 낱말 빈도의 1/10 이상일 때만 뗀다. 못 떼면 (w, [])."""
+        """w → (줄기, [접사…]). 한 겹 떼어 남은 것이 말뭉치 낱말(빈도 3↑, 원래 낱말의 1/10↑)이거나 동사 줄기이면 뗀다.
+        남은 것이 홀로 안 나와도 거듭 떼어 끝 줄기가 사전에 있으면 뗀다(ketyapman → ket+yap+man)."""
         if w in memo:
             return memo[w]
         best = (w, [])
-        if depth < 5 and w not in PROTECT:
+        if depth < 6 and w not in PROTECT:
             for s, lab, kind in SUF:
-                if w.endswith(s) and len(w) - len(s) >= MIN_STEM:
-                    rest = w[:-len(s)]
-                    v = rest[-1] in VOW
-                    if (s in AFTER_V and not v) or (s in AFTER_C and v):
-                        continue
-                    ok_v = kind in 'VP' and rest in vst
-                    if ok_v or (rest in lex and lex[rest] >= RATIO * lex.get(w, 0)):
-                        stem, sufs = seg(rest, depth + 1)
-                        cand = (stem, sufs + [(lab, kind)])
-                        if len(cand[1]) > len(best[1]):
-                            best = cand
-                        break
+                if not w.endswith(s) or len(w) - len(s) < MIN_STEM:
+                    continue
+                rest = w[:-len(s)]
+                v = rest[-1] in VOW
+                if (s in AFTER_V and not v) or (s in AFTER_C and v):
+                    continue
+                ok_v = kind in 'VP' and rest in vst
+                if s in VONLY and not ok_v:
+                    continue
+                direct = ok_v or (rest in lex and lex[rest] >= RATIO * lex.get(w, 0))
+                stem, sufs = seg(rest, depth + 1)
+                chain = bool(sufs) and (stem in vst or lex.get(stem, 0) >= 50) and rest not in lex
+                if direct or chain:
+                    best = (stem, sufs + [(lab, kind)])
+                    break
         memo[w] = best
         return best
     seg.vst = vst
     return seg
 
 
+PARTICLE = {'ni': '-ni (대격)', 'ga': '-ga (여격)', 'da': '-da (처격)', 'dan': '-dan (탈격)', 'mi': '-mi (의문)', 'ku': '-ku (강조)',
+            'chi': '-chi (되묻기)', 'u': None}
+KEEP1 = {'u', 'e'}  # 한 글자 낱말 중 남길 것(u 그·그녀, e 에이)
+NOISE2 = {'ta', 'ya', 'ka', 'so', 'in', 'no', 've', 'un', 'ne', 'ra', 'la', 'ma', 'na', 'sa', 'ay', 'qis', 'tiz', 'un'}
+
+
+# 규칙으로 못 잡은 것 손으로(v1 순위표 위쪽을 보고 고침)
+FIX = {'un': 'u', 'olamoq': 'olmoq', 'oʻzmoq': 'oʻz', 'chimoq': '-chi (되묻기)', 'ola': 'olmoq', 'oʻqmoq': 'oʻqimoq', 'hudmoq': 'xuddi', 'huddi': 'xuddi', 'hayomoq': 'hayot', 'qil': 'qilmoq', 'ber': 'bermoq', 'ermoq': 'emoq'}
+
+
 def lemma_tokens(w, seg):
+    return [FIX.get(t, t) for t in _lemma_tokens(w, seg)]
+
+
+def _lemma_tokens(w, seg):
+    if w in PARTICLE and PARTICLE[w]:
+        return [PARTICLE[w]]
+    if (len(w) == 1 and w not in KEEP1) or w in NOISE2:
+        return []
     if w.endswith('moq') and w[:-3] in seg.vst:
         return [w]
     stem, sufs = seg(w)
