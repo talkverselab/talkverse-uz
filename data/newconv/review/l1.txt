@@ -1,0 +1,38 @@
+# L1 확정본 — l1_sh_01~03 Gemini 검수 반영(2026-12-03, data/newconv/gemini/raw/l1_01-03.md), 04~ 는 젬마 차례 대기. 줄: 화자|우즈베크어|한국어|출처(gemma = 젬마 그대로 · gemma+claude = 젬마를 Claude 가 고침 · draft = 밑글 · gemini = Gemini 검수로 바뀐 줄)
+# 편 머리·표현 줄은 밑글(draft/l1.txt)과 같다. 절벽 구간(레벨) 확인은 목록이 나온 뒤 소급.
+@l1_sh_01|Dilnoza|옆집 이웃과 아침 인사|아파트 마당. {name}이 옆집 사람과 아침에 마주친다.
+A|Assalomu alaykum! Yaxshimisiz?|안녕하세요! 잘 지내세요?|gemini
+B|Vaalaykum assalom! Rahmat, yaxshi. Oʻzingiz yaxshi uxladingizmi?|안녕하세요! 고마워요, 잘 지내요. 그쪽은 잘 잤어요?|gemini
+A|Rahmat, yaxshi. Faqat kechasi bir it rosa hurdi.|고마워요, 잘 잤어요. 근데 밤에 개 한 마리가 엄청 짖더라고요.|gemini
+B|Voy, sizni ham bezovta qildimi? Boboy edi u.|어머, 그쪽도 깨웠어요? 그거 보보이였어요.|gemma
+A|Sizniki ekan-da? Oʻsha kichkina oq itmi?|그쪽 개였구나? 그 작은 하얀 개요?|gemma
+B|Ha, oʻshasi. Kechiring, endi uyga olib kiraman.|네, 걔예요. 미안해요, 이제 집 안에 들일게요.|gemma
+A|Hechqisi yoʻq. Lekin juda shirin ekan-ku!|괜찮아요. 근데 걔 진짜 귀엽던데요!|gemma
+B|Unda payshanba kuni oshga keling, Boboy bilan tanishasiz.|그럼 목요일에 플롭 드시러 오세요, 보보이랑 인사도 하고요.|gemma
++|Yaxshimisiz?|잘 지내세요?|만나자마자 안부를 물을 때
++|Hechqisi yoʻq.|괜찮아요.|상대가 사과하거나 걱정할 때
++|oshga keling|플롭 먹으러 오세요|집으로 초대할 때(목요일 플롭은 흔한 풍습)
+@l1_sh_02|Sardor|어, 여기서 다 만나네|초르수 시장 빵 가게 앞. {name}이 친구를 뜻밖에 만난다.
+A|Sardor! Sen bu yerda nima qilib yuribsan?|사르도르! 너 여기서 뭐 하고 다녀?|gemma
+B|Ie, {name}! Qara-ya, qayerda uchrashdik!|어, {name}! 이야, 이런 데서 다 만나네!|gemma+claude
+A|Non olgani keldim. Sen-chi?|빵 사러 왔어. 너는?|gemma
+B|Men ham! Chorsuning noni boshqacha-da.|나도! 초르수 빵은 다르잖아.|gemma
+A|Rostdan ham. Qaysi rastadan olasan?|그러게. 어느 줄에서 사?|gemini
+B|Anavi burchakdagi xoladan. Eng issigʻi oʻsha.|저기 모퉁이 아주머니한테서. 거기가 제일 따끈해.|gemma
+A|Ie, men ham doim oʻsha xoladan olaman-ku!|어, 나도 맨날 그 아주머니한테서 사는데!|gemini
+B|Unda ikkita olamiz, bittasini yoʻlda yeymiz.|그럼 두 개 사서 하나는 가면서 먹자.|gemma
++|Qara-ya!|이야, 이것 봐!|뜻밖의 일에 놀랄 때
++|Sen-chi?|너는?|같은 질문을 되돌려 물을 때
++|boshqacha-da|다르잖아, 뭔가 달라|어떤 것이 특별히 낫다고 할 때
+@l1_sh_03|Jasur|길 좀 물을게요|길거리. {name}이 지나가는 사람에게 지하철역을 묻는다.
+A|Kechirasiz, metro qayerda?|실례합니다, 지하철역이 어디예요?|gemma
+B|Qaysi biri? Bu yerda ikkita bor.|어느 거요? 여기 두 개 있어요.|gemma
+A|Amir Temur xiyoboniga. Uzoqmi?|아미르 테무르 공원역으로요. 멀어요?|gemini
+B|Yoʻq, yaqin. Toʻgʻriga yuravering, keyin chapga.|아니요, 가까워요. 쭉 가시다가 왼쪽이요.|gemma
+A|Toʻgʻriga, keyin chapga. Katta rahmat!|쭉 가다가 왼쪽. 정말 고맙습니다!|gemini
+B|Shoshmang, oʻzbekcha gapiryapsizmi? Zoʻr-ku!|잠깐만요, 우즈베크어 하시네요? 대단한데요!|gemma
+A|Ozgina. Hali oʻrganyapman.|조금요. 아직 배우는 중이에요.|gemma
+B|Yuring, men ham oʻsha yoqqa ketyapman. Yoʻlda gaplashib boramiz.|가요, 저도 그쪽으로 가는 길이에요. 가면서 얘기해요.|gemma
++|Kechirasiz|실례합니다|모르는 사람에게 말을 걸 때
++|Shoshmang|잠깐만요|상대를 잠깐 멈춰 세울 때
++|Zoʻr-ku!|대단한데요!|감탄할 때
