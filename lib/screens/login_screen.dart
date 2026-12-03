@@ -45,7 +45,7 @@ class LoginScreen extends StatelessWidget {
               ),
               const SizedBox(height: 18),
               const Text(
-                '베트남어\n유니버스',
+                '우즈베크어\n유니버스',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppTheme.ink,
