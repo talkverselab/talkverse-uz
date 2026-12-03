@@ -7,7 +7,7 @@ class Embed {
   static bool embedded = false;
   static VoidCallback? onSwitchLanguage; // 있으면 프로필 설정 맨 위에 「다른 언어 배우기」
   static const package = 'uz_app';
-  static const code = 'vi';
+  static const code = 'uz'; // 저장 키·열람 기록·이용권 언어. 서버 원고·그림·음성 주소는 아직 vi 자리를 읽는다(HANDOFF)
 }
 
 /// 에셋 경로 — 통합 앱이 패키지로 부르면 `packages/uz_app/assets/…`.
