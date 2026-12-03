@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_03",
+ "b": "Jasur",
+ "title": "길 좀 물을게요",
+ "scene": "길거리. {name}이 지나가는 사람에게 지하철역을 묻는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Kechirasiz, metro qayerda ekan?",
+   "ko": "실례합니다, 지하철역이 어디예요?",
+   "v": [
+    "Kechirasiz, metro qayerda?",
+    "Uzr, metro qayerda ekan?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Qaysi metro? Bu yerda ikkitasi bor.",
+   "ko": "어느 역요? 여기 두 개 있어요.",
+   "v": [
+    "Qaysi biri? Bu yerda ikkita bor.",
+    "Qaysi metro? Shu yerda ikkita bor."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Amir Temur xiyoboni. Uzoqmi?",
+   "ko": "아미르 테무르 공원역이요. 멀어요?",
+   "v": [
+    "Amir Temur xiyoboni. Uzoqmi?",
+    "Amir Temur xiyoboni. Uzoqmi yoʻqmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yoʻq, yaqin. Toʻgʻriga yuring, keyin chapga.",
+   "ko": "아니요, 가까워요. 쭉 가다가 왼쪽이요.",
+   "v": [
+    "Yoʻq, yaqin. Toʻgʻriga yuravering, keyin chapga.",
+    "Yoʻq, yaqin. Toʻgʻriga yurasiz, keyin chapga."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Toʻgʻriga, keyin chapga. Rahmat!",
+   "ko": "쭉 가다가 왼쪽. 고맙습니다!",
+   "v": [
+    "Toʻgʻriga, keyin chapga. Rahmat!",
+    "Toʻgʻriga, keyin chapga. Rahmat sizga!"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Shoshmang, oʻzbekcha gapiryapsizmi? Zoʻr-ku!",
+   "ko": "잠깐만요, 우즈베크어 하시네요? 대단한데요!",
+   "v": [
+    "Shoshmang, oʻzbekcha gapiryapsizmi? Zoʻr-ku!",
+    "Shoshilmang, oʻzbekcha gapiryapsizmi? Zoʻr ekan-ku!"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ozgina. Hali oʻrganyapman.",
+   "ko": "조금요. 아직 배우는 중이에요.",
+   "v": [
+    "Ozgina. Hali oʻrganyapman.",
+    "Ozgina. Hali oʻrganyapman shunaqa."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yuring, men ham oʻsha tomonga ketyapman. Yoʻlda gaplashamiz.",
+   "ko": "가요, 저도 그쪽으로 가는 길이에요. 가면서 얘기해요.",
+   "v": [
+    "Yuring, men ham oʻsha tomonga ketyapman. Yoʻlda gaplashamiz.",
+    "Yuring, men ham oʻsha yoqqa ketyapman. Yoʻlda gaplashib boramiz."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Kechirasiz",
+   "ko": "실례합니다",
+   "use": "모르는 사람에게 말을 걸 때"
+  },
+  {
+   "uz": "Shoshmang",
+   "ko": "잠깐만요",
+   "use": "상대를 잠깐 멈춰 세울 때"
+  },
+  {
+   "uz": "Zoʻr-ku!",
+   "ko": "대단한데요!",
+   "use": "감탄할 때"
+  }
+ ]
+}

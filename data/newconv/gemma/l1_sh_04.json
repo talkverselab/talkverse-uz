@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_04",
+ "b": "Oydin",
+ "title": "이름이 뭐예요",
+ "scene": "친구네 모임. {name}이 처음 본 사람과 이름을 주고받는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Salom! Tanishaylik. Ismingiz nima?",
+   "ko": "안녕하세요! 인사해요. 이름이 뭐예요?",
+   "v": [
+    "Salom! Tanishsak bo'ladimi? Ismingiz nima?",
+    "Salom! Tanishaylik, ismingiz nima?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Salom! Mening ismim Oydin. Sizniki-chi?",
+   "ko": "안녕하세요! 저는 오이딘이에요. 그쪽은요?",
+   "v": [
+    "Salom! Ismim Oydin. Sizniki-chi?",
+    "Salom! Men Oydinman. Sizniki-chi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Men {name}. Oydin degani nima degani?",
+   "ko": "저는 {name}이에요. 오이딘이 무슨 뜻이에요?",
+   "v": [
+    "Men {name}. Oydin nima degani?",
+    "Men {name}. Oydin nima ma'noni bildiradi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "\"Oy nuri\" degani. Oydek yorugʻ.",
+   "ko": "\"달빛\"이라는 뜻이에요. 달처럼 환하다는.",
+   "v": [
+    "Oy nuri degani. Oydek yorug'.",
+    "Oy nuri degani. Xuddi oydek yorug'."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Juda chiroyli ism ekan! Meniki hech narsa anglatmaydi.",
+   "ko": "정말 예쁜 이름이네요! 제 이름은 아무 뜻도 없어요.",
+   "v": [
+    "Juda chiroyli ism! Menikining ma'nosi yo'q.",
+    "Zo'r ism ekan! Menikining hech qanday ma'nosi yo'q."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda sizga oʻzbekcha ism qoʻyamiz.",
+   "ko": "그럼 우즈베크 이름을 지어 드릴게요.",
+   "v": [
+    "Unda sizga o'zbekcha ism qo'yamiz.",
+    "Unda sizga o'zbekcha ism tanlaymiz."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Rostdanmi? Qanaqa ism?",
+   "ko": "정말요? 어떤 이름이요?",
+   "v": [
+    "Rostdanmi? Qanaqa ism?",
+    "Chindanmi? Qanaqa ism bo'ladi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "\"Quvonch\" boʻlsin. Doim kulib turasiz-ku.",
+   "ko": "\"쿠본치(기쁨)\"로 해요. 늘 웃고 계시잖아요.",
+   "v": [
+    "Quvonch bo'lsin. Doim kulib turasiz-ku.",
+    "Quvonch bo'lsin. Doim kulib yuribsiz-ku."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Tanishaylik.",
+   "ko": "인사해요(서로 알고 지내요).",
+   "use": "처음 만나 이름을 주고받을 때"
+  },
+  {
+   "uz": "… degani nima degani?",
+   "ko": "…이 무슨 뜻이에요?",
+   "use": "낱말 뜻을 물을 때"
+  },
+  {
+   "uz": "Rostdanmi?",
+   "ko": "정말요?",
+   "use": "놀라서 되물을 때"
+  }
+ ]
+}

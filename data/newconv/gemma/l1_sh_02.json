@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_02",
+ "b": "Sardor",
+ "title": "어, 여기서 다 만나네",
+ "scene": "초르수 시장 빵 가게 앞. {name}이 친구를 뜻밖에 만난다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Sardor! Sen bu yerda nima qilyapsan?",
+   "ko": "사르도르! 너 여기서 뭐 해?",
+   "v": [
+    "Sardor! Sen bu yerda nima qilib yuribsan?",
+    "Sardor! Sen bu yerda nima qilyapsan?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ie, {name}! Qara-ya, qayerda uchrashib qoldik!",
+   "ko": "어, {name}! 이야, 이런 데서 다 만나네!",
+   "v": [
+    "Ie, {name}! Qara, qayerda uchrashtik!",
+    "Voy, {name}! Qara, qayerdan chiqding!"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Men non olgani keldim. Sen-chi?",
+   "ko": "나 빵 사러 왔어. 너는?",
+   "v": [
+    "Non olgani keldim. Oʻzing-chi?",
+    "Non olgani keldim. Sen-chi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Men ham! Chorsuning noni boshqacha-da.",
+   "ko": "나도! 초르수 빵은 다르잖아.",
+   "v": [
+    "Men ham! Chorsuning noni boshqacha-da.",
+    "Men ham! Chorsuning noni alohida-da."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Toʻgʻri. Qaysi rastadan olasan?",
+   "ko": "맞아. 어느 줄에서 사?",
+   "v": [
+    "Toʻgʻri. Qaysi rastadan olasan?",
+    "Haqiqatan. Qaysi rastaga borasan?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Anavi burchakdagi xoladan. Hammadan issiq oʻsha.",
+   "ko": "저기 모퉁이 아주머니한테서. 거기가 제일 따끈해.",
+   "v": [
+    "Anavi burchakdagi xoladan. Eng issigʻi oʻsha.",
+    "Anavi burchakdagi xoladan. Oʻshani issigʻi boshqa."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Voy, men ham doim oʻshandan olaman-ku!",
+   "ko": "어, 나도 맨날 거기서 사는데!",
+   "v": [
+    "Voy, men ham doim oʻshadan olaman-ku!",
+    "Ie, men ham doim oʻshadan olaman-ku!"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda bugun ikkita olamiz, bittasini yoʻlda yeymiz.",
+   "ko": "그럼 오늘은 두 개 사서 하나는 가면서 먹자.",
+   "v": [
+    "Unda ikkita olamiz, bittasini yoʻlda yeymiz.",
+    "Unda ikkita olamiz, bittasini yoʻlda uramiz."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Qara-ya!",
+   "ko": "이야, 이것 봐!",
+   "use": "뜻밖의 일에 놀랄 때"
+  },
+  {
+   "uz": "Sen-chi?",
+   "ko": "너는?",
+   "use": "같은 질문을 되돌려 물을 때"
+  },
+  {
+   "uz": "boshqacha-da",
+   "ko": "다르잖아, 뭔가 달라",
+   "use": "어떤 것이 특별히 낫다고 할 때"
+  }
+ ]
+}

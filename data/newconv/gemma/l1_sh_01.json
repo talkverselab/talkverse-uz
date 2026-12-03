@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_01",
+ "b": "Dilnoza",
+ "title": "옆집 이웃과 아침 인사",
+ "scene": "아파트 마당. {name}이 옆집 사람과 아침에 마주친다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Assalomu alaykum! Xayrli tong.",
+   "ko": "안녕하세요! 좋은 아침이에요.",
+   "v": [
+    "Assalomu alaykum! Xayrli tong.",
+    "Salom! Xayrli tong."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Vaalaykum assalom! Yaxshimisiz? Yaxshi uxladingizmi?",
+   "ko": "안녕하세요! 잘 지내죠? 잘 잤어요?",
+   "v": [
+    "Vaalaykum assalom! Yaxshimisiz? Yaxshi uxladingizmi?",
+    "Vaalaykum assalom! Yaxshimisiz? Yaxshi dam oldingizmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Rahmat, yaxshi. Faqat kechasi bir it rosa vovulladi.",
+   "ko": "고마워요, 좋아요. 근데 밤에 개 한 마리가 엄청 짖더라고요.",
+   "v": [
+    "Rahmat, yaxshi. Faqat kechasi bir it rosa vovulladi.",
+    "Rahmat, yaxshi. Faqat kechasi itlar rosa shovqin qildi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Voy, sizni ham uxlatmadimi? Bu bizning Boboy edi.",
+   "ko": "어머, 그쪽도 못 자게 했어요? 그거 우리 보보이였어요.",
+   "v": [
+    "Voy, sizni ham uxlatmadimi? Bu bizning Boboy edi.",
+    "Voy, sizni ham bezovta qildimi? Boboy edi u."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Sizning itingizmi? Oʻsha kichkina oq it-mi?",
+   "ko": "그쪽 개예요? 그 작은 하얀 개요?",
+   "v": [
+    "Sizning itingizmi? Oʻsha kichkina oq it-mi?",
+    "Sizniki ekan-da? Oʻsha kichkina oq itmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha, oʻsha. Kechirasiz, endi kechasi uyda yotqizaman.",
+   "ko": "네, 걔요. 미안해요, 이제 밤엔 집 안에서 재울게요.",
+   "v": [
+    "Ha, oʻsha. Kechirasiz, endi kechasi uyda yotqizaman.",
+    "Ha, oʻshasi. Kechiring, endi uyga olib kiraman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Hechqisi yoʻq. Lekin u juda shirin-ku!",
+   "ko": "괜찮아요. 근데 걔 진짜 귀엽던데요!",
+   "v": [
+    "Hechqisi yoʻq. Lekin u juda shirin-ku!",
+    "Hechqisi yoʻq. Lekin juda shirin ekan-ku!"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda payshanba kuni oshga keling, Boboy bilan tanishasiz.",
+   "ko": "그럼 목요일에 플롭 드시러 오세요, 보보이랑 인사도 하고요.",
+   "v": [
+    "Unda payshanba kuni oshga keling, Boboy bilan tanishasiz.",
+    "Unda payshanba kuni oshga keling, Boboy bilan tanishasiz."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Yaxshimisiz?",
+   "ko": "잘 지내세요?",
+   "use": "만나자마자 안부를 물을 때"
+  },
+  {
+   "uz": "Hechqisi yoʻq.",
+   "ko": "괜찮아요.",
+   "use": "상대가 사과하거나 걱정할 때"
+  },
+  {
+   "uz": "oshga keling",
+   "ko": "플롭 먹으러 오세요",
+   "use": "집으로 초대할 때(목요일 플롭은 흔한 풍습)"
+  }
+ ]
+}
