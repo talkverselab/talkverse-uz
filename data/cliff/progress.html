@@ -42,7 +42,7 @@ tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
 
 <header>
 <h1>우즈베크어 절벽구간과 진행률</h1>
-<p>낱말 92개가 글의 60%를, 690개가 80%를, 1,000개가 83%를 덮습니다. 가르치는 낱말은 상위 1,000위까지(어미 40개를 빼면 낱말 960개)이고 회화는 150편이 목표입니다. 1,000위 밖 낱말은 목표에 넣지 않되, 회화에 나오면 그때 단어 목록에 더합니다. 지금은 L1 회화 20편 초안을 끝냈고, 4편이 Gemini 검수까지 마쳤습니다.</p>
+<p>낱말 92개가 글의 60%를, 690개가 80%를, 1,000개가 83%를 덮습니다. 가르치는 낱말은 상위 1,000위까지(어미 40개를 빼면 낱말 960개)이고 회화는 150편이 목표입니다. 1,000위 밖 낱말은 목표에 넣지 않되, 회화에 나오면 그때 단어 목록에 더합니다. L1 회화 20편이 젬마 다듬기와 Gemini 검수까지 모두 끝났습니다.</p>
 <p class="mut sm" style="margin-top:8px">2026년 12월 3일 기준. 가르치는 범위 1,000개와 구간 끝(L0 92 · L1 232 · L2 690 · L3 1,000위), 섞는 비율(반반)은 12월 3일에 확정했습니다.</p>
 </header>
 
@@ -50,7 +50,7 @@ tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
 <div><b>92 · 232 · 690 · 1,000</b><span>L0 · L1 · L2 · L3 끝 순위</span></div>
 <div><b>83.2%</b><span>가르치는 1,000개가 덮는 몫</span></div>
 <div><b>20편</b><span>L1 회화 초안 (목표 20)</span></div>
-<div><b>4편</b><span>Gemini 검수까지 끝남</span></div>
+<div><b>20편</b><span>Gemini 검수까지 끝남</span></div>
 </section>
 
 <section>
@@ -72,15 +72,15 @@ tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
 </section>
 
 <section>
-<h2>새 회화가 구간 낱말을 얼마나 덮나 — L1 20편 초안</h2>
+<h2>새 회화가 구간 낱말을 얼마나 덮나 — L1 20편 확정본</h2>
 <div class="scroll"><table class="stack"><thead><tr><th>구간</th><th>회화에 나온 낱말</th><th style="text-align:left">덮은 몫</th><th style="text-align:left">아직 안 나온 낱말(빈도순 앞부분)</th></tr></thead><tbody id="ct"></tbody></table></div>
-<p class="mut sm" style="margin-top:10px">검수가 끝난 편은 검수본으로, 나머지는 초안으로 셌습니다. 1,000위 밖 낱말은 180개가 쓰였고(이름·장소·음식 등), 이 낱말들은 회화가 확정될 때 단어 목록에 더합니다. 1,000위 안에서는 225개(22%)를 덮었습니다. 다음 회화(L1 나머지 다듬기, L2)는 비어 있는 L0·L1 낱말을 먼저 넣도록 씁니다 — va 「그리고」, odam 「사람」, agar 「만약」, mumkin 「~할 수 있다」 처럼 아주 흔한데 아직 빠진 것부터.</p>
+<p class="mut sm" style="margin-top:10px">20편 모두 검수본으로 셌습니다. 1,000위 밖 낱말은 183개가 쓰였고(이름·장소·음식 등), 이 낱말들은 회화가 확정될 때 단어 목록에 더합니다. 1,000위 안에서는 231개(23%)를 덮었습니다. 다음 회화(L2 30편)는 비어 있는 L0·L1 낱말을 먼저 넣도록 씁니다 — va 「그리고」, odam 「사람」, agar 「만약」, mumkin 「~할 수 있다」 처럼 아주 흔한데 아직 빠진 것부터.</p>
 </section>
 
 <section>
 <h2>회화 진행</h2>
 <div class="scroll"><table class="stack"><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>목표</th><th>초안</th><th>젬마 다듬기</th><th>Gemini 검수</th><th style="text-align:left">음성</th></tr></thead><tbody id="pt"></tbody></table></div>
-<p class="mut sm" style="margin-top:10px">순서: Claude 밑글(섀도잉 방식, 8턴 + 표현 3개) → 젬마로 한 편씩 다듬기 → Claude 검토(줄마다 출처 표시) → Gemini 검수 → 저장소 반영. 젬마는 언어 세션들이 차례로 나눠 써서, 5편부터는 우즈베크어 차례가 오면 이어 갑니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
+<p class="mut sm" style="margin-top:10px">순서: Claude 밑글(섀도잉 방식, 8턴 + 표현 3개) → 젬마로 한 편씩 다듬기 → Claude 검토(줄마다 출처 표시) → Gemini 검수 → 저장소 반영. L1 20편의 줄 출처는 젬마 100 · 젬마+Claude 8 · 밑글 19 · Gemini 고침 33줄입니다. 다음은 L2 30편 밑글입니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
 <div class="note sm" style="margin-top:14px"><b>앱 상태</b> — 베트남어 앱을 그대로 복제해 「우즈베크어 유니버스」 빌드 1 을 만들었습니다. 화면의 회화·단어·연습은 아직 베트남어 그대로이고, 위 회화가 확정되면 차례로 바꿉니다.</div>
 </section>
 
@@ -92,8 +92,8 @@ const B=[
  {k:'L2',c:'c3',a:233,b:690,cum:80.0,d:'장면 낱말. 바꾸다·쓰다(이용)·나쁘다·몇 — 웹 문장 영향으로 의회·정부 같은 낱말이 섞여 있어 단어 목록을 만들 때 걸러 봅니다.',ex:'oʻzgartirmoq · foydalanmoq · yomon · necha'},
  {k:'L3',c:'c4',a:691,b:1000,cum:83.2,d:'가르치는 범위 끝까지. 혼자·늘·유명한·셋째·세대.',ex:'yolgʻiz · doimo · mashhur · uchinchi · avlod'}];
 const O=[['반반 · 확정',92,232,690,83.2,89.9,1],['그대로 합침',86,221,709,82.9,89.3],['웹 문장만',84,216,695,83.0,89.3],['구어만',93,215,548,85.6,92.3]];
-const C=[["L0", 73, 92, "c0", "va · ular · -ishi · -adigan · odam · agar · yoki · -yotgan"], ["L1", 53, 140, "c2", "turmoq · til · dunyo · etmoq · chunki · haq · yosh · hozir"], ["L2", 72, 458, "c3", "oʻzgartirmoq · yaʼni · his · vazifa · ikkinchi · foydalanmoq · yomon · mavjud"], ["L3", 27, 310, "c4", "yolgʻiz · doimo · umumiy · qoʻshimcha · mashhur · namoyish · qandaydir · uchinchi"]];
-const P=[['L1','짧은 채팅(8턴)','20편','20','4','4','기기 음성'],['L2','긴 채팅·대화(12턴)','30편','0','0','0','기기 음성'],['L3','장면 회화(주제별)','100편 안팎','0','0','0','기기 음성']];
+const C=[["L0", 78, 92, "c0", "ular · -ishi · agar · -yotgan · mumkin · esa · uning · oʻzi"], ["L1", 54, 140, "c2", "turmoq · til · dunyo · soʻz · etmoq · chunki · haq · yosh"], ["L2", 70, 458, "c3", "oʻzgartirmoq · yaʼni · his · vazifa · ikkinchi · foydalanmoq · yomon · biror"], ["L3", 29, 310, "c4", "yolgʻiz · doimo · umumiy · qoʻshimcha · mashhur · namoyish · qandaydir · uchinchi"]];
+const P=[['L1','짧은 채팅(8턴)','20편','20','20','20','기기 음성'],['L2','긴 채팅·대화(12턴)','30편','0','0','0','기기 음성'],['L3','장면 회화(주제별)','100편 안팎','0','0','0','기기 음성']];
 const f=n=>n.toLocaleString('ko-KR');
 let prev=0;
 document.getElementById('bw').innerHTML=B.map(x=>`<i class="${x.c}" style="flex:${x.b-x.a+1}" title="${x.k}">${x.b-x.a+1>120?x.k:''}</i>`).join('');
