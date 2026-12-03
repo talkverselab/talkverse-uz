@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """회화 커버률 — 절벽 구간별로 「구간 낱말 중 회화에 나온 수 ÷ 구간 낱말 수」(기본형·접사 토큰, uk 전달 12-03 NOTICES 3f9a82f5).
   python3 tools/cliff/coverage_uz.py <말뭉치 폴더> [회화 파일 …]     (기본: data/newconv/review/l1.txt, 없는 편은 draft/l1.txt)
-구간 = 구어·웹 반반(balanced) 순위의 R1~R4 끝 + 1,500위(소수언어 범위). 결과는 data/cliff/coverage.json, 안 나온 낱말은 구간별 missing.
+구간 = 구어·웹 반반(balanced) 순위의 R1~R4 끝 + 1,000위(사용자 결정 2026-12-03: 가르치는 낱말 = 상위 1,000위, 밖의 낱말은 회화에 나오면 추가). 결과는 data/cliff/coverage.json, 안 나온 낱말은 구간별 missing.
 """
 import json, re, sys
 from collections import Counter
@@ -44,7 +44,7 @@ def main(src, paths):
     rows, ends, _, _ = C.cliff(bal)
     rank = {t: r for r, t, _, _ in rows}
     cuts = [('L0·R1', 1, ends['R1']), ('R2', ends['R1'] + 1, ends['R2']), ('R3', ends['R2'] + 1, ends['R3']),
-            ('R4', ends['R3'] + 1, ends['R4']), ('~1500', ends['R4'] + 1, 1500)]
+            ('R4', ends['R3'] + 1, ends['R4']), ('~1000', ends['R4'] + 1, 1000)]
     eps = dialogue_lines(paths)
     seen, per_ep = set(), {}
     for e, lines in eps.items():
@@ -62,12 +62,12 @@ def main(src, paths):
                       'pct': round(100 * len(hit) / len(words), 1) if words else 0,
                       'missing': [t for t in words if t not in seen]})
     out = {'episodes': len(eps), 'cliff_ends': ends, 'bands': bands,
-           'outside_1500': sorted(t for t in seen if rank.get(t, 10**9) > 1500)}
+           'outside_1000': sorted(t for t in seen if rank.get(t, 10**9) > 1000)}
     (R / 'data/cliff').mkdir(parents=True, exist_ok=True)
     json.dump(out, open(R / 'data/cliff/coverage.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     for b in bands:
         print(f"{b['band']:<7} {b['ranks'][0]:>4}–{b['ranks'][1]:<5} {b['hit']:>4}/{b['size']:<4} {b['pct']}%")
-    print('편', len(eps), '· 1,500위 밖 낱말', len(out['outside_1500']))
+    print('편', len(eps), '· 1,000위 밖 낱말', len(out['outside_1000']))
 
 
 if __name__ == '__main__':

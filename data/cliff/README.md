@@ -8,3 +8,5 @@
 - 한계: 규칙 분석이라 동음 어미·불규칙 줄기 오류가 남는다(순위표 위쪽 300개는 한 번 봄). 구어 자료가 작다.
 - 재현: `python3 tools/cliff/cliff_uz.py ~/corpus/uz/raw ~/corpus/uz/out` (말뭉치는 M6 `~/corpus/uz/raw`, 순위표 CSV 는 저장소 밖 `~/corpus/uz/out`).
 - 회화 커버률: `python3 tools/cliff/coverage_uz.py ~/corpus/uz/raw` → `data/cliff/coverage.json`(구간별 나온 수·안 나온 낱말).
+
+- **가르치는 범위(사용자 결정 2026-12-03)**: 상위 1,000위까지(반반 누적 83.2%). 밖의 낱말은 회화에 나오면 추가. 커버률 도구의 마지막 구간도 691~1,000위.
