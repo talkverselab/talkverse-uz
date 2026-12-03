@@ -1,7 +1,8 @@
 import 'word_flashcard_screen.dart';
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/material.dart' hide Text;
+import '../core/tr_text.dart';
 
 import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
@@ -13,7 +14,7 @@ import '../services/content_sync.dart';
 import '../core/embed_env.dart';
 import '../services/achievements.dart';
 
-/// 절벽 단어 — 자주 쓰는 낱말 1~2,888위를 절벽구간(L0A·L0B·L1~L4, 내부 키 R1~R6)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
+/// 절벽 단어 — 자주 쓰는 낱말 1~2,888위를 절벽구간(L0·L1~L4, 내부 키 R1~R6)별 20어 단원으로, 낱말은 네모 타일로 보여 준다(2026-11-07 공통 개편).
 /// 「회화 단어 포함」이면 회화 레마 중 2,000위 밖이고 단어 DB 에 있는 것이 「회화」 구간으로 뒤에 붙는다.
 /// 빈도표와 회화 레마 목록은 합치지 않고 화면에서만 잇는다. 자료 = `tools/freq/build_word_freq_vi.py`.
 class WordFreqScreen extends StatefulWidget {
@@ -23,9 +24,9 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-/// 절벽구간 끝 순위(2026-12-02 확정, 낱말 단위): L0A 93 · L0B 120 · L1 525 · L2 879 · L3 1,688 · L4 2,888(학습 범위 끝).
+/// 절벽구간 끝 순위(2026-12-02 확정, 낱말 단위): L0 120 · L1 525 · L2 879 · L3 1,688 · L4 2,888(학습 범위 끝).
 /// 자료 = assets/data/cliff/(tools/freq/build_cliff_app_vi.py, 서버 원고로도 받는다).
-const kCliffs = [120, 525, 879, 1688]; // L0 · L1 · L2 · L3 끝 순위(L4 = 2,888까지). L0A·L0B 구분은 화면에서 뺌(사용자 2026-12-03)
+const kCliffs = [120, 525, 879, 1688]; // L0 · L1 · L2 · L3 끝 순위(L4 = 2,888까지).
 const kWordCap = 2888;
 const kCapPct = 95.9;
 const kUnit = 20;
@@ -221,7 +222,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
                 Padding(
                   padding: const EdgeInsets.fromLTRB(12, 6, 12, 8),
                   child: Row(children: [
-                    _ModeButton(label: '절벽구간 단어만', selected: !_withConv, onTap: () => _mode(false)),
+                    _ModeButton(label: UiLang.tr('절벽구간 단어만'), selected: !_withConv, onTap: () => _mode(false)),
                     const SizedBox(width: 8),
                     _ModeButton(label: '회화 단어 포함 (+${_conv.length})', selected: _withConv, onTap: () => _mode(true)),
                   ]),
