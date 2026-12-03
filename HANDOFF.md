@@ -22,6 +22,13 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 - (2026-12-03 전자책 세션 전달, "사용자 지시") 『기적의 영어 섀도잉 [라이언 강]』(N7bfdd8) 섀도잉 구성·방식을 기준으로 대화 프롬프트를 처음부터 새로 작성(에피소드별로 나눠도 됨, 책 본문 옮겨 싣기 금지). uz 에는 기존 대화 프롬프트가 없어 지울 것은 없음. 사용자가 이 세션에 "새 작업은 지시를 기다려"라고 했으므로 사용자 확인 후 시작.
 - (2026-12-03 uk 전달, NOTICES 5821c62c — 65497f6c 「Gemini 에게 맡김」을 대체) 소수언어 회화 순서: ① Claude 가 새 프롬프트 형식(섀도잉 책 기준)으로 밑글 → ② 한 편씩 GB10 젬마로 패러프레이징: `POST http://100.84.94.23:11434/api/chat`, `{"model":"gemma4:31b-it-qat","stream":false,"think":false,"options":{"temperature":0.7,"num_ctx":4096},"messages":[…]}`, 한 번에 한 편·제한 시간 30분 → ③ Claude 검토, 본문은 젬마 문장(조금 수정 가능) → ④ **Gemini 검수 필수** → ⑤ 저장소 커밋까지만. 회화를 시작할 때 이 순서로.
 
+## 절벽·회화 진행 (2026-12-03)
+- **절벽 v1(사용자 확정 전)** — 구어 자막 ~12만 + 웹 문장 ~128만 낱말을 「반반」 가중으로 섞음(사용자 지시 "섞자"). 원형+어미 토큰, 누적 55/60/70/80% → R1 63 · R2 92 · R3 232 · R4 690, 상위 1,500 = 86.4%. 다른 안(그대로 합침·웹만·구어만)은 `data/cliff/uz_cliff_summary.json`. 도구 `tools/cliff/cliff_uz.py`(말뭉치 `~/corpus/uz/raw`, 출력 `~/corpus/uz/out`), 회화 커버 `tools/cliff/coverage_uz.py` → `data/cliff/coverage.json`.
+- 진행률 아티팩트 「우즈베크어 절벽구간과 진행률」 https://claude.ai/artifact/7HrrG6z6Rb6F8qezsYwmoK (원본 `data/cliff/progress.html`, 공개 페이지에 말뭉치·제공처 이름 금지).
+- L1 20편 초안 `data/newconv/draft/l1.txt` · 젬마 1~3편 `data/newconv/gemma/` · 검토·Gemini 검수 확정 1~3편 `data/newconv/review/l1.txt`(줄 끝 출처 gemma/gemma+claude/draft/gemini). 젬마 4편부터는 uk 「젬마 시작」 차례에 이어서, 우즈베크어 차례가 끝나면 uk 에 「젬마 끝」.
+- 커버(L1 20편): R1 88.9% · R2 55.2% · R3 37.9% · R4 15.5% · ~1500 7.3% → 다음 편에 빠진 R2·R3 낱말(va·odam·agar·mumkin·yoki…)을 먼저 넣는다.
+- Gemini 검수 프롬프트 `data/newconv/gemini/prompts/`(표·파이프 금지, 평문 목록으로 받아야 안 잘림), M4 크롬 9262 + `tools/gemini_send.py`(GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_CDP_PORT=9262).
+
 ## 참고 자료
 - 음성학: `~/talkverse/grammar-anim/phon/`(읽기만). 우즈베크어는 인벤토리 표에 없음 → `src/phoible/phoible.csv` Inventory 603(uzn)에서 뽑는다.
 - 기준 문서: `~/talkverse/VI_STANDARD.md` · `~/talkverse/NOTICES.md`.

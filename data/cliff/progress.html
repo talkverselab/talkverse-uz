@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>우즈베크어 절벽구간과 진행률</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<style>
+/* VOICE: 작업 보고 — 신문 그래픽 데스크처럼 결론 먼저, 표는 정확하게
+   IDEA: 빈도 장부 — 낱말을 빈도순으로 쌓은 띠 하나가 절벽을 보여 준다
+   PICTURE: 「낱말 수 대 덮는 몫」 두 줄 띠 + 구간별 회화 커버 막대
+   COLOUR and TYPE: 우즈베키스탄 국기의 하늘색·초록을 구간색으로, 흰 바탕/밤 남색; Noto Sans KR + Inter
+   LAYOUT: 결론과 숫자 줄 → 띠 그림 → 구간 표 → 고를 안 → 회화 진행 */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a22);--card:light-dark(#f3f8fa,#15252f);--ink:light-dark(#10202a,#e8f1f5);--mut:light-dark(#566872,#9db2bc);--line:light-dark(#d5e2e8,#2a3d48);
+--c0:light-dark(#0b7fa0,#3fb6d8);--c1:light-dark(#3aa8c6,#7fd0e6);--c2:light-dark(#1a9a3c,#4fd072);--c3:light-dark(#7cbf5a,#9ad97c);--c4:light-dark(#9aa9b0,#5d7180);--rest:light-dark(#e3ebee,#22343e);--warn:light-dark(#c8102e,#ff6b7f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+main{max-width:980px;margin:0 auto;padding:clamp(24px,4vw,56px) max(4vw,16px) 64px;display:flex;flex-direction:column;gap:36px}
+h1{font-size:clamp(28px,4.6vw,42px);line-height:1.1;font-weight:900;margin:0 0 12px;text-wrap:balance}
+h2{font-size:21px;margin:0 0 12px;line-height:1.3}
+p{margin:0;max-width:68ch}.mut{color:var(--mut)}.sm{font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--warn);border:1px solid currentColor;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:middle;white-space:nowrap}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.figs div{padding:12px 14px 14px 0}.figs b{display:block;font:800 clamp(26px,4vw,34px)/1.1 Inter,sans-serif}.figs span{font-size:14px;color:var(--mut)}
+.ledger{background:var(--card);border-radius:10px;padding:18px clamp(12px,2.5vw,24px)}
+.rowl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;align-items:center;margin:8px 0}
+.rowl>span{font-size:13px;color:var(--mut)}
+.bar{display:flex;height:40px;border-radius:6px;overflow:hidden;gap:2px}
+.bar i{display:flex;align-items:center;justify-content:center;font:700 12px Inter,sans-serif;color:#fff;font-style:normal;overflow:hidden;white-space:nowrap}
+.c0{background:var(--c0)}.c1{background:var(--c1)}.c2{background:var(--c2)}.c3{background:var(--c3)}.c4{background:var(--c4)}.rest{background:var(--rest)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;margin-top:10px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+thead th{font-size:13px;color:var(--mut);font-weight:500;vertical-align:bottom}
+th:first-child,td.tx{text-align:left}tbody th{font-weight:700;white-space:nowrap}
+td.tx{min-width:180px}.ex{font-family:Inter,sans-serif;font-size:14px}
+tr.on th,tr.on td{background:color-mix(in srgb,var(--c2) 12%,transparent)}
+.mt{display:inline-block;width:90px;height:9px;border-radius:5px;background:var(--rest);overflow:hidden;vertical-align:middle;margin-right:8px}.mt i{display:block;height:100%}
+.nw{white-space:nowrap}
+.note{border-left:4px solid var(--warn);padding:10px 14px;background:var(--card);border-radius:0 8px 8px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack th,.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack th{padding-inline-start:0}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.rowl{grid-template-columns:1fr}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body><main>
+
+<header>
+<h1>우즈베크어 절벽구간과 진행률</h1>
+<p>낱말 63개가 글의 55%를, 690개가 80%를, 1,500개가 86%를 덮습니다. 우즈베크어는 소수언어라 학습 낱말 약 1,500개 · 회화 150편 · R3 까지가 목표입니다. 지금은 L1 회화 20편 초안을 끝냈고, 3편이 Gemini 검수까지 마쳤습니다.</p>
+<p class="mut sm" style="margin-top:8px">2026년 12월 3일 기준. <b>절벽구간은 사용자 확정 전</b>입니다 — 아래 「고를 안」에서 섞는 비율을 골라 주세요.</p>
+</header>
+
+<section class="figs" aria-label="핵심 숫자">
+<div><b>63 · 92 · 232 · 690</b><span>R1 · R2 · R3 · R4 끝 순위</span></div>
+<div><b>86.4%</b><span>상위 1,500개가 덮는 몫</span></div>
+<div><b>20편</b><span>L1 회화 초안 (목표 20)</span></div>
+<div><b>3편</b><span>Gemini 검수까지 끝남</span></div>
+</section>
+
+<section>
+<h2>구간 — 낱말 수와 덮는 몫 <span class="tag">사용자 확정 전</span></h2>
+<div class="ledger">
+<div class="rowl"><span>낱말 수<br>(1,500개까지)</span><div class="bar" id="bw"></div></div>
+<div class="rowl"><span>덮는 몫</span><div class="bar" id="bc"></div></div>
+<div class="leg" id="lg"></div>
+</div>
+<p class="mut sm" style="margin-top:10px">왼쪽 몇 칸이 글의 절반 이상을 차지하고, 오른쪽으로 갈수록 낱말을 많이 배워도 덮는 몫이 조금씩만 늡니다. 그 꺾이는 곳이 절벽입니다.</p>
+<div class="scroll" style="margin-top:16px"><table class="stack"><thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>전체 누적</th><th style="text-align:left">어떤 낱말인가 · 보기</th></tr></thead><tbody id="bt"></tbody></table></div>
+<p class="mut sm" style="margin-top:10px">세는 단위는 원형입니다. 동사는 사전형(-moq)으로 묶고, 붙는 어미(복수 -lar, 대격 -ni, 과거 -di 같은 것)는 따로 한 낱말로 셉니다 — 우즈베크어는 어미가 길게 붙는 말이라, 어미를 떼지 않으면 같은 낱말이 수십 꼴로 흩어집니다. 키릴 문자로 쓴 문장은 라틴 문자로 바꿔 셌고, 오ʻ·가ʻ 의 부호는 하나로 맞췄습니다. 어미 떼기는 규칙 기반이라 확정 때 상위 목록을 사람이 한 번 봅니다.</p>
+</section>
+
+<section>
+<h2>고를 안 — 구어와 웹 문장을 어떻게 섞을까 <span class="tag">사용자 확정 전</span></h2>
+<div class="scroll"><table><thead><tr><th>안</th><th>R1 끝</th><th>R2 끝</th><th>R3 끝</th><th>R4 끝</th><th>상위 1,500개</th><th>상위 2,500개</th></tr></thead><tbody id="ot"></tbody></table></div>
+<p class="mut sm" style="margin-top:10px">끊는 곳은 누적 55% · 60% · 70% · 80% 입니다. 자료는 구어(강연·강의 자막, 약 12만 낱말)와 웹 문장(약 128만 낱말)입니다. 구어만으로는 너무 적고, 웹 문장만 쓰면 법령·종교 글 낱말(palata 「의회」, hukumat 「정부」, tavba 「회개」)이 위로 올라옵니다. 「반반」은 구어에 가중치를 줘 두 자료가 같은 무게가 되게 한 것으로, 지금 계산과 회화 커버는 이 안을 씁니다. 구어 자료가 작아 「구어만」은 R4 가 일찍 끝납니다.</p>
+</section>
+
+<section>
+<h2>새 회화가 구간 낱말을 얼마나 덮나 — L1 20편 초안</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>구간</th><th>회화에 나온 낱말</th><th style="text-align:left">덮은 몫</th><th style="text-align:left">아직 안 나온 낱말(빈도순 앞부분)</th></tr></thead><tbody id="ct"></tbody></table></div>
+<p class="mut sm" style="margin-top:10px">검수가 끝난 편은 검수본으로, 나머지는 초안으로 셌습니다. 1,500위 밖 낱말은 149개가 쓰였습니다(이름·장소·음식 등). 다음 회화(L1 나머지 다듬기, L2)는 비어 있는 R2·R3 낱말을 먼저 넣도록 씁니다 — va 「그리고」, odam 「사람」, agar 「만약」, mumkin 「~할 수 있다」 처럼 아주 흔한데 아직 빠진 것부터.</p>
+</section>
+
+<section>
+<h2>회화 진행</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>목표</th><th>초안</th><th>젬마 다듬기</th><th>Gemini 검수</th><th style="text-align:left">음성</th></tr></thead><tbody id="pt"></tbody></table></div>
+<p class="mut sm" style="margin-top:10px">순서: Claude 밑글(섀도잉 방식, 8턴 + 표현 3개) → 젬마로 한 편씩 다듬기 → Claude 검토(줄마다 출처 표시) → Gemini 검수 → 저장소 반영. 젬마는 언어 세션들이 차례로 나눠 써서, 4편부터는 우즈베크어 차례가 오면 이어 갑니다. 녹음이 없어 지금은 기기 음성으로 읽습니다.</p>
+<div class="note sm" style="margin-top:14px"><b>앱 상태</b> — 베트남어 앱을 그대로 복제해 「우즈베크어 유니버스」 빌드 1 을 만들었습니다. 화면의 회화·단어·연습은 아직 베트남어 그대로이고, 위 회화가 확정되면 차례로 바꿉니다.</div>
+</section>
+
+</main>
+<script>{
+const B=[
+ {k:'L0·R1',c:'c0',a:1,b:63,cum:55.1,d:'말의 뼈대. 절반이 어미입니다 — 소유 -i, 복수 -lar, 대격 -ni, 여격 -ga, 처격 -da, 과거 -di. 낱말은 boʻlmoq 「되다·있다」, bu 「이」, men 「나」.',ex:'-i · -lar · -ni · -ga · -da · -di · boʻlmoq · bu'},
+ {k:'R2',c:'c1',a:64,b:92,cum:60.1,d:'뼈대 마무리. 「또는·다른·해야 한다·~할 수 있다·아주·좋다」.',ex:'yoki · boshqa · kerak · mumkin · juda · yaxshi'},
+ {k:'R3',c:'c2',a:93,b:232,cum:70.0,d:'기본 동사와 생활 낱말. 서다·일하다·두다, 날·때·길·말, 진행 어미 -yap.',ex:'turmoq · ishlamoq · kun · vaqt · yoʻl · -yap'},
+ {k:'R4',c:'c3',a:233,b:690,cum:80.0,d:'장면 낱말. 바꾸다·쓰다(이용)·나쁘다·몇 — 웹 문장 영향으로 의회·정부 같은 낱말이 섞여 확정 때 함께 봅니다.',ex:'oʻzgartirmoq · foydalanmoq · yomon · necha'},
+ {k:'~1,500',c:'c4',a:691,b:1500,cum:86.4,d:'학습 목표 끝까지. 혼자·늘·유명한·셋째·세대.',ex:'yolgʻiz · doimo · mashhur · uchinchi · avlod'}];
+const O=[['반반 · 지금 계산',63,92,232,690,86.4,89.9,1],['그대로 합침',58,86,221,709,86.0,89.3],['웹 문장만',57,84,216,695,86.1,89.3],['구어만',64,93,215,548,88.9,92.3]];
+const C=[['L0·R1',56,63,'c0','va · ular · -ishi · -adigan · odam · alloh · agar'],['R2',16,29,'c1','yoki · -yotgan · boshqa · mumkin · esa · uning · qanday · oʻzi'],['R3',53,140,'c2','til · dunyo · etmoq · chunki · yosh · hozir · ammo · kishi'],['R4',71,458,'c3','oʻzgartirmoq · yaʼni · his · vazifa · ikkinchi · foydalanmoq · yomon'],['~1,500',59,810,'c4','yolgʻiz · doimo · umumiy · qoʻshimcha · mashhur · uchinchi']];
+const P=[['L1','짧은 채팅(8턴)','20편','20','3','3','기기 음성'],['L2','긴 채팅·대화(12턴)','30편','0','0','0','기기 음성'],['L3','장면 회화(주제별)','100편 안팎','0','0','0','기기 음성']];
+const f=n=>n.toLocaleString('ko-KR');
+let prev=0;
+document.getElementById('bw').innerHTML=B.map(x=>`<i class="${x.c}" style="flex:${x.b-x.a+1}" title="${x.k}">${x.b-x.a+1>120?x.k:''}</i>`).join('');
+document.getElementById('bc').innerHTML=B.map(x=>{const w=x.cum-prev;prev=x.cum;return `<i class="${x.c}" style="flex:${w.toFixed(1)}" title="${x.k} ${w.toFixed(1)}%p">${w>6?x.k:''}</i>`}).join('')+`<i class="rest" style="flex:${(100-prev).toFixed(1)}"></i>`;
+document.getElementById('lg').innerHTML=B.map(x=>`<span><span class="dot ${x.c}"></span>${x.k}</span>`).join('')+'<span><span class="dot rest"></span>1,500위 밖</span>';
+document.getElementById('bt').innerHTML=B.map(x=>`<tr><th><span class="dot ${x.c}"></span>${x.k}</th><td class="nw">${f(x.a)}~${f(x.b)}위</td><td>${f(x.b-x.a+1)}</td><td>${x.cum.toFixed(1)}%</td><td class="tx">${x.d}<br><span class="ex mut" lang="uz">${x.ex}</span></td></tr>`).join('');
+document.getElementById('ot').innerHTML=O.map(o=>`<tr${o[7]?' class="on"':''}><th>${o[0]}</th><td>${o[1]}</td><td>${o[2]}</td><td>${o[3]}</td><td>${o[4]}</td><td>${o[5].toFixed(1)}%</td><td>${o[6].toFixed(1)}%</td></tr>`).join('');
+document.getElementById('ct').innerHTML=C.map(c=>{const p=c[1]/c[2]*100;return `<tr><th><span class="dot ${c[3]}"></span>${c[0]}</th><td class="nw">${c[1]} / ${c[2]}</td><td class="tx nw"><span class="mt"><i class="${c[3]}" style="width:${p.toFixed(1)}%"></i></span>${p.toFixed(1)}%</td><td class="tx"><span class="ex" lang="uz">${c[4]}</span></td></tr>`}).join('');
+document.getElementById('pt').innerHTML=P.map(r=>`<tr><th>${r[0]}</th><td class="tx">${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td class="tx">${r[6]}</td></tr>`).join('');
+}</script>
+</body></html>
