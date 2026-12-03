@@ -62,3 +62,9 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 - **멈춤(2026-12-03 밤, 사용자 「언어세션에 지금 하던 작업 다 멈추고」 uk 전달)**: 모든 작업을 멈추고 다음 지시를 기다림. 멈춘 자리 — 커밋 55f07ea 까지 끝(새 회화 L1 20편 앱·서버 반영, 메뉴 20개 Fable). 돌고 있는 작업·하위 에이전트·올리기 없음, 커밋 안 된 변경 없음. 시작하지 않은 것: 빌드(디스크 13GB), L2 30편 밑글, 160줄 녹음, 뜻풀이 추출, L0·낱말·언어감각의 우즈베크어 자료.
 - **MOSS 대기 표시(2026-12-03 밤, NOTICES 58b2f1a1)**: 음성은 지금 만들지 않는다. `~/talkverse/train/moss_pending/uz.tsv`(편 id·턴·목소리·본문·까닭) — L1 160줄 new. A(학습자) 줄은 m 로 적음(여성 학습자용 f 판은 따로 안 적음). MOSS 가 우즈베크어를 읽는지는 아직 시험 못 함(nomoss 표시 안 함). 새 회화를 앱에 넣을 때마다 `to_app.py` 뒤에 이 표를 다시 낸다. 그때까지 앱은 기기 음성(uz-UZ).
 - **진행 알림 방식(2026-12-03 밤, NOTICES 53757f4b)**: 사용자 알림은 보내지 않는다. 진행률 아티팩트(`data/cliff/progress.html`, id="now" 두 줄 「회화」「빌드」)를 바뀔 때마다 고쳐 올리고(artifact slug 32f173f8…, 마지막 판 1796295870-929e), 회화를 **목표 편수까지 다 쓰면** `~/talkverse/CONV_DONE.tsv`(lang·편수·커밋·시각), 빌드가 끝나면 `~/talkverse/BUILD_DONE.tsv`(lang·빌드 번호·커밋·설치 주소·시각)에 한 줄. 지금: 회화 20/150(L2 30편 밑글 끝·바꿔쓰기 중 → CONV_DONE 아직 아님), 빌드 2 만드는 중.
+- **세션 닫음(2026-12-03 밤, 사용자 지시·허브 전달) — 다음 할 일**
+  1. L2 바꿔쓰기 이어서: `python3 tools/newconv/gemma_para.py data/newconv/draft/l2.txt`(있는 편은 건너뜀 — 01~08 끝, 09~30 남음). 돌리면서 `data/train/paraphrase/uz.jsonl` 에 바로 쌓고 버리는 변형의 까닭을 적을 것.
+  2. L2 30편 Claude 검토(줄마다 출처) → `data/newconv/review/l2.txt` → Gemini 검수(M4 크롬 `~/chrome-gemini-uz` 포트 9262, 구글 로그인은 사용자) → 확정.
+  3. 확정되면 `tools/newconv/to_app.py`(META 에 L2 편 줄 추가, pubspec assets 에 `south/L2/<분야>/` 추가) → 테스트 → `tools/script_publish.py --publish` → 화면 목록 다시(`python3 tools/usage_catalog_vi.py <빌드>`) → moss_pending 표 다시 → 빌드 3 → Zealot → `BUILD_DONE.tsv`·진행률 아티팩트(마지막 판 1796296023-6527).
+  4. 그 뒤 L3 100편 안팎 밑글. 목표 150편을 다 쓰면 `~/talkverse/CONV_DONE.tsv` 에 한 줄.
+  5. 남은 큰 일: L0 문장·낱말(1,000위 목록과 뜻)·글자·언어감각의 우즈베크어 자료, 뜻풀이 추출, 상품 스토어 등록, 아이폰판.

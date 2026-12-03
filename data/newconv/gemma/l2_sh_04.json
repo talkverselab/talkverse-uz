@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_04",
+ "b": "Nargiza",
+ "title": "이 영화 봤어?",
+ "scene": "메신저 채팅 뒤 전화. 저녁에 볼 영화를 고른다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Nargiza, kechqurun kino koʻramizmi?",
+   "ko": "나르기자, 저녁에 영화 볼까?",
+   "v": [
+    "Nargiza, kechqurun kino ko'ramizmi?",
+    "Nargiza, kechasi kino ko'ramizmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mayli. Qanday kino koʻrmoqchisan?",
+   "ko": "좋아. 어떤 영화 보고 싶어?",
+   "v": [
+    "Bo'pti. Qanaqasini ko'ramiz?",
+    "Mayli. Qanaqa kino ko'rmoqchisan?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Oʻzbek kinosini koʻrmoqchiman. Bittasini ayt.",
+   "ko": "우즈베크 영화 보고 싶어. 하나 말해 줘.",
+   "v": [
+    "O'zbek kinosi ko'ray. Bittasini aytsang.",
+    "O'zbek kinosi ko'ray. Bittasini tavsiya qil."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda «Suyunchi»ni koʻr. Eski, ammo juda kulgili.",
+   "ko": "그럼 〈수윤치〉 봐. 오래됐는데 엄청 웃겨.",
+   "v": [
+    "Unda «Suyunchi»ni ko'r. Eskiroq, lekin zo'r kulgili.",
+    "Unda «Suyunchi»ni ko'r. Eski, lekin juda kulgili."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "U nima haqida?",
+   "ko": "무슨 내용이야?",
+   "v": [
+    "U nima haqida ekan?",
+    "U nima haqida?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bir qishloqdagi katta oila haqida. Buvisi hammani boshqaradi.",
+   "ko": "어느 시골 대가족 이야기야. 할머니가 다 쥐락펴락해.",
+   "v": [
+    "Bir qishloqdagi katta oila haqida. Buvisi hamma narsani boshqaradi.",
+    "Bir qishloqdagi katta oila haqida. Buvisi hamma narsani hal qiladi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Tushunarmikanman? Ular tez gapirsa, hech narsa tushunmayman.",
+   "ko": "내가 알아들을까? 빨리 말하면 하나도 못 알아듣는데.",
+   "v": [
+    "Tushunarmikanman? Tez gapirishsa, hech narsani tushunmayman.",
+    "Tushunarmikanman? Tez gapirishsa, tushunish qiyin bo'ladi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Qoʻrqma, men yoningda oʻtirib tushuntiraman.",
+   "ko": "겁내지 마, 내가 옆에 앉아서 설명해 줄게.",
+   "v": [
+    "Xavotir olma, yoningda o'tirib tushuntiraman.",
+    "Qo'rqma, yoningda o'tirib aytib beraman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda sen ham kino koʻra olmaysan-ku.",
+   "ko": "그럼 너도 영화를 못 보잖아.",
+   "v": [
+    "Unda sen ham kino ko'ra olmaysan-ku.",
+    "Unda sen ham kinoni ko'ra olmay qolasan-ku."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Men uni oʻn marta koʻrganman. Har bir soʻzini bilaman.",
+   "ko": "난 그거 열 번 봤어. 대사 하나하나 다 알아.",
+   "v": [
+    "Men uni o'n marta ko'rganman. Har bir gapini bilaman.",
+    "Men uni o'n marta ko'rganman. Hamma gapini yodladim."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Oʻn marta? Demak, rostdan ham yaxshi ekan.",
+   "ko": "열 번? 그럼 진짜 괜찮은 거네.",
+   "v": [
+    "O'n marta? Demak, rostdan ham zo'r ekan.",
+    "O'n marta? Demak, haqiqatdan yaxshi ekan."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Koʻrasan, oxirida sen ham «Suyunchi!» deb yurasan.",
+   "ko": "두고 봐, 끝나면 너도 \"수윤치!\" 하고 다닐걸.",
+   "v": [
+    "Ko'rasan, oxirida sen ham «Suyunchi!» deb yurasan.",
+    "Ko'rasan, oxiri sen ham «Suyunchi!» deb yurasan."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "U nima haqida?",
+   "ko": "무슨 내용이야?",
+   "use": "영화·책 내용을 물을 때"
+  },
+  {
+   "uz": "Qoʻrqma.",
+   "ko": "겁내지 마.",
+   "use": "걱정하는 친구를 안심시킬 때"
+  },
+  {
+   "uz": "Koʻrasan.",
+   "ko": "두고 봐.",
+   "use": "결과를 자신할 때"
+  }
+ ]
+}

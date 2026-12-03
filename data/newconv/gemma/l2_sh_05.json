@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_05",
+ "b": "Bekzod",
+ "title": "라그몬 같이 만들자",
+ "scene": "친구네 부엌. 둘이 라그몬을 만들어 보기로 한다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Bekzod, bugun nima pishiramiz?",
+   "ko": "벡조드, 오늘 뭐 만들어?",
+   "v": [
+    "Bekzod, bugun nima pishiramiz?",
+    "Bekzod, bugun nima ovqat qilamiz?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Lagʻmon. Sen hech pishirib koʻrganmisan?",
+   "ko": "라그몬. 너 만들어 본 적 있어?",
+   "v": [
+    "Lagʻmon. Sen pishirib koʻrganmisan?",
+    "Lagʻmon. Hech pishirib koʻrganmisan?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yoʻq, faqat yeganman. Qiyin emasmi?",
+   "ko": "아니, 먹어만 봤어. 어렵지 않아?",
+   "v": [
+    "Yoʻq, faqat yeganman. Qiyin emasmi?",
+    "Yoʻq, faqat yeganman. Qiyin boʻlmaydimi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Qiyin joyi — xamirni choʻzish. Qolgani oson.",
+   "ko": "어려운 건 반죽 늘리는 거야. 나머진 쉬워.",
+   "v": [
+    "Xamirni choʻzishi qiyin, qolgani oson.",
+    "Faqat xamirni choʻzish qiyin, qolgani oddiy."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Menga nima ish berasan?",
+   "ko": "난 뭐 하면 돼?",
+   "v": [
+    "Menga nima ish berasan?",
+    "Men nima qilay?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Sen sabzavotlarni toʻgʻra. Piyoz, sabzi, qalampir.",
+   "ko": "넌 채소 썰어. 양파, 당근, 고추.",
+   "v": [
+    "Sabzavotlarni toʻgʻra: piyoz, sabzi, qalampir.",
+    "Sabzavotlarni toʻgʻra: piyoz, sabzi, qalampir."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Piyozdan koʻzim yoshlanadi. Boshqa ish yoʻqmi?",
+   "ko": "양파 썰면 눈물 나는데. 다른 일 없어?",
+   "v": [
+    "Piyozdan koʻzim yoshlanadi. Boshqa ish yoʻqmi?",
+    "Piyozdan koʻzim chiqadi. Boshqa ish yoʻqmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda xamirni sen choʻz. Qani, koʻrsat-chi!",
+   "ko": "그럼 반죽은 네가 늘려. 자, 어디 해 봐!",
+   "v": [
+    "Unda xamirni choʻz. Qani, koʻrsat-chi!",
+    "Unda xamirni choʻzib koʻr. Qani, koʻrsat-chi!"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Voy, uzilib ketdi! Yana bir marta koʻrsat.",
+   "ko": "어, 끊어졌어! 한 번만 더 보여 줘.",
+   "v": [
+    "Voy, uzilib ketdi! Yana bir marta koʻrsat.",
+    "Voy, uzilib ketdi! Yana bir marta koʻrsat-chi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mana bunday: sekin tort, keyin stolga ur.",
+   "ko": "이렇게. 천천히 당기고, 그다음에 상에 쳐.",
+   "v": [
+    "Mana bunday: sekin tort, keyin stolga ur.",
+    "Mana bunday: sekin tortib, stolga ur."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Boʻldi! Qara, uzun chiqdi!",
+   "ko": "됐다! 봐, 길게 나왔어!",
+   "v": [
+    "Boʻldi! Qara, uzun chiqdi!",
+    "Boʻldi! Qara, uzun boʻldi!"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yomon emas. Lekin piyozni baribir sen toʻgʻraysan.",
+   "ko": "나쁘지 않네. 근데 양파는 어쨌든 네가 썰어.",
+   "v": [
+    "Yomon emas. Lekin piyozni baribir sen toʻgʻraysan.",
+    "Yomon emas. Lekin piyozni baribir sen toʻgʻraysan."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Qani, koʻrsat-chi!",
+   "ko": "자, 어디 해 봐!",
+   "use": "상대에게 한번 해 보라고 할 때"
+  },
+  {
+   "uz": "Yana bir marta",
+   "ko": "한 번만 더",
+   "use": "다시 해 달라고 할 때"
+  },
+  {
+   "uz": "Yomon emas.",
+   "ko": "나쁘지 않네.",
+   "use": "가볍게 칭찬할 때"
+  }
+ ]
+}

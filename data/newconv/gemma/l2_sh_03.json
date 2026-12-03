@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_03",
+ "b": "Jasur",
+ "title": "가족이 몇 명이야",
+ "scene": "공원 벤치. 친구가 휴대폰으로 가족 사진을 보여 준다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Bu rasmdagi odamlar kim? Oilangmi?",
+   "ko": "이 사진 속 사람들 누구야? 가족이야?",
+   "v": [
+    "Bular kimlar? Oilangmi?",
+    "Kimlar ekan bular? Oilangmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha, bizning oila. Bu otam, bu onam.",
+   "ko": "응, 우리 가족. 이분이 아버지, 이분이 어머니.",
+   "v": [
+    "Ha, oilamiz. Bu dadam, bu oyim.",
+    "Ha, oilam. Mana dadam, mana oyim."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yonidagi qiz-chi? Singlingmi?",
+   "ko": "옆에 있는 여자애는? 여동생이야?",
+   "v": [
+    "Yonidagi qiz kim? Singlingmi?",
+    "Yonidagi qiz-chi? Singlingmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yoʻq, u opam. Mendan ikki yosh katta.",
+   "ko": "아니, 누나야. 나보다 두 살 많아.",
+   "v": [
+    "Yoʻq, u opam. Mendan ikki yosh katta.",
+    "Yoʻq, opam u. Ikkita yosh katta mendan."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Voy, juda yosh koʻrinadi! Sizlar bir-biringizga oʻxshaysizlar.",
+   "ko": "와, 엄청 어려 보여! 너희 서로 닮았다.",
+   "v": [
+    "Voy, juda yosh ekan! Oʻxsharsizlar-ku!",
+    "Voy, rosa yosh koʻrinadi! Bir-biringizga oʻxsharsizlar."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Hamma shunday deydi. Uning oʻzi esa bunga ishonmaydi.",
+   "ko": "다들 그렇게 말해. 정작 누나는 그걸 안 믿어.",
+   "v": [
+    "Hamma shunaqa deydi. Oʻzi esa ishonmaydi.",
+    "Hamma shunday deydi. Oʻzi esa ishonavermaydi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Bu kichkina bola-chi?",
+   "ko": "이 꼬마는?",
+   "v": [
+    "Bu kichkina bola kim?",
+    "Bu kichkina kim ekan?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "U opamning oʻgʻli. Men uning togʻasiman.",
+   "ko": "누나 아들이야. 내가 걔 외삼촌이지.",
+   "v": [
+    "Opamning oʻgʻli. Men unga togʻaman.",
+    "Opamning oʻgʻli. Togʻasiman unga."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Demak, oilangiz katta ekan. Hammangiz birga yashaysizlarmi?",
+   "ko": "그럼 가족이 많네. 다 같이 살아?",
+   "v": [
+    "Oilang katta ekan-da. Hammasi birga yashaysizlarmi?",
+    "Oilangiz katta ekan. Hammasi birga turasizlarmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ota-onam Fargʻonada turadi. Men esa Toshkentda bir oʻzim.",
+   "ko": "부모님은 페르가나에 사셔. 난 타슈켄트에 혼자고.",
+   "v": [
+    "Ota-onam Fargʻonada. Men Toshkentda yolgʻizman.",
+    "Ota-onam Fargʻonada turishadi. Men Toshkentda bir oʻzimman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ularni sogʻinmaysanmi?",
+   "ko": "안 보고 싶어?",
+   "v": [
+    "Sogʻinmaysanmi ularni?",
+    "Ularni sogʻinmaysanmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Sogʻinaman, albatta. Shuning uchun har oyda bir marta boraman.",
+   "ko": "보고 싶지, 당연히. 그래서 한 달에 한 번은 가.",
+   "v": [
+    "Sogʻinaman, albatta. Shunga har oy boraman.",
+    "Sogʻinaman-da. Shuning uchun har oy borib kelaman."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Mendan ikki yosh katta.",
+   "ko": "나보다 두 살 많아.",
+   "use": "나이 차이를 말할 때"
+  },
+  {
+   "uz": "Hamma shunday deydi.",
+   "ko": "다들 그렇게 말해.",
+   "use": "자주 듣는 말이라고 받을 때"
+  },
+  {
+   "uz": "bir oʻzim",
+   "ko": "나 혼자",
+   "use": "혼자 지낸다고 말할 때"
+  }
+ ]
+}

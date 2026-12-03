@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_02",
+ "b": "Malika",
+ "title": "우즈베크어를 왜 배워?",
+ "scene": "카페. 친구가 {name}에게 우즈베크어를 배우는 이유를 묻는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Malika, senga bir narsa aytsam maylimi?",
+   "ko": "말리카, 뭐 하나 말해도 돼?",
+   "v": [
+    "Malika, senga bir gap aytsam maylimi?",
+    "Malika, bir narsa demoqchi edim, bo'ladimi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Albatta, ayt. Nima gap?",
+   "ko": "당연하지, 말해. 무슨 일이야?",
+   "v": [
+    "Albatta, ayt. Nima bo'ldi?",
+    "Hali, ayt. Nima gaplar?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Oʻzbek tilida gapirsam, odamlar kuladi. Nega?",
+   "ko": "내가 우즈베크어로 말하면 사람들이 웃어. 왜 그래?",
+   "v": [
+    "O'zbekcha gapirsam, hamma kuladi. Nega ekan?",
+    "O'zbekcha gapirsam, odamlar kulishadi. Nega shunday?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yoʻq, ular xursand boʻladi. Chet ellik oʻzbekcha gapirsa, bizga yoqadi.",
+   "ko": "아니야, 그 사람들은 기뻐서 그래. 외국인이 우즈베크어로 말하면 우린 좋거든.",
+   "v": [
+    "Yo'q, ular xursand bo'lishadi. Chet ellik gapirsa, bizga yoqadi.",
+    "Yo'q, aslida xursand bo'lishadi. Chet ellik gapirsa, yoqimli bo'ladi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Rostdanmi? Men xato gapiryapman deb oʻylagan edim.",
+   "ko": "진짜? 난 내가 틀리게 말하는 줄 알았어.",
+   "v": [
+    "Rostdanmi? Men xato gapiryapman deb o'ylagandim.",
+    "Chindanmi? Xato gapiryapman deb qo'rqib yurgan edim."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Xato ham bor, ammo bu muhim emas. Seni hamma tushunadi.",
+   "ko": "틀린 것도 있지, 근데 그건 중요하지 않아. 다들 네 말 알아들어.",
+   "v": [
+    "Xato bor, lekin ahamiyati yo'q. Seni hamma tushunadi.",
+    "Xato bo'lishi mumkin, lekin qarab nima qila olamiz? Hamman tushunadi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Rahmat. Sen bilan gaplashsam, tilim tez ochiladi.",
+   "ko": "고마워. 너랑 얘기하면 말이 빨리 트여.",
+   "v": [
+    "Rahmat. Sen bilan gaplashsam, tilim tez ochiladi.",
+    "Rahmat. Sen bilan gaplashib, tezroq o'rganyapman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Aytgancha, nega oʻzbek tilini oʻrganyapsan?",
+   "ko": "그런데 말이야, 우즈베크어는 왜 배우는 거야?",
+   "v": [
+    "Aytgancha, nega o'zbek tilini o'rganyapsan?",
+    "Aytgancha, nega o'zbekchani o'rganyapsan?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Chunki bu yerda yashamoqchiman. Bu yerning odamlari menga yoqadi.",
+   "ko": "여기서 살고 싶어서. 여기 사람들이 좋거든.",
+   "v": [
+    "Chunki shu yerda yashamoqchiman. Odamlari menga yoqadi.",
+    "Chunki shu yerda qolmoqchiman. Odamlari juda yaxshi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Voy, bunday javobni kutmagan edim! Juda yaxshi.",
+   "ko": "어머, 그런 대답은 예상 못 했어! 너무 좋다.",
+   "v": [
+    "Voy, bunaqa javobni kutmagandim! Juda yaxshi.",
+    "Voy, shuni kutmagandim! Zo'r-ku!"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yana bir sabab bor: palovni har kuni yemoqchiman.",
+   "ko": "이유가 하나 더 있어. 플롭을 매일 먹고 싶어.",
+   "v": [
+    "Yana bir sabab bor: palovni har kuni yemoqchiman.",
+    "Yana bir narsa: har kuni palov yemoqchiman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ana endi haqiqatni aytding!",
+   "ko": "이제야 진실을 말하네!",
+   "v": [
+    "Ana endi haqiqatni aytding!",
+    "Mana endi rostini aytding!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Nima gap?",
+   "ko": "무슨 일이야?",
+   "use": "친구가 할 말이 있어 보일 때"
+  },
+  {
+   "uz": "Aytgancha",
+   "ko": "그런데 말이야, 참",
+   "use": "화제를 바꿀 때"
+  },
+  {
+   "uz": "Bu muhim emas.",
+   "ko": "그건 중요하지 않아.",
+   "use": "상대의 걱정을 덜어 줄 때"
+  }
+ ]
+}

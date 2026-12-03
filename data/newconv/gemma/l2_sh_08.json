@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_08",
+ "b": "Zarina",
+ "title": "생일 선물 뭐가 좋을까",
+ "scene": "쇼핑몰. 다른 친구의 생일 선물을 같이 고른다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Zarina, ertaga Malikaning tugʻilgan kuni-ku. Nima olamiz?",
+   "ko": "자리나, 내일 말리카 생일이잖아. 뭐 사지?",
+   "v": [
+    "Zarina, ertaga Malikaning tugʻilgan kuni-ku. Nima olamiz?",
+    "Zarina, ertaga Malikaning tugʻilgan kuni. Nima sovgʻa olamiz?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bilmayman. U nimani yaxshi koʻradi?",
+   "ko": "모르겠어. 걔가 뭘 좋아하지?",
+   "v": [
+    "Bilmadim. U nimani yoqtiradi?",
+    "Bilmayman. Unga nima yoqadi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Kitob oʻqishni yaxshi koʻradi. Balki kitob olarmiz?",
+   "ko": "책 읽는 걸 좋아해. 책을 살까?",
+   "v": [
+    "Kitob oʻqishni yaxshi koʻradi. Kitob olsak boʻladimi?",
+    "Kitobni yaxshi koʻradi. Kitob olamizmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Kitobi juda koʻp. Uyida joy qolmagan.",
+   "ko": "책은 엄청 많아. 집에 자리가 없어.",
+   "v": [
+    "Kitobi juda koʻp. Uyida joy yoʻq.",
+    "Kitobi shunchalik koʻpki, joyi qolmagan."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda gul-chi? Ayollarga gul yoqadi.",
+   "ko": "그럼 꽃은? 여자들은 꽃 좋아하잖아.",
+   "v": [
+    "Unda gul-chi? Qizlar gulni yaxshi koʻradi.",
+    "Unda gul olamizmi? Ayollarga gul yoqadi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Gul ikki kunda soʻlib qoladi. Boshqa fikr bormi?",
+   "ko": "꽃은 이틀이면 시들어. 다른 생각 있어?",
+   "v": [
+    "Gul tez soʻlib qoladi. Boshqa narsani oʻylab koʻr.",
+    "Gul ikki kunda qurib qoladi. Boshqa fikring bormi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Sen hamma narsaga «yoʻq» deyapsan. Oʻzing ayt!",
+   "ko": "넌 다 \"아니\"라고 하네. 네가 말해 봐!",
+   "v": [
+    "Hamma narsaga yoʻq deyapsan. Oʻzing ayt unda!",
+    "Hamma narsani rad etyapsan. Oʻzing bir narsa ayt!"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mayli. U anchadan beri chiroyli piyola izlayapti.",
+   "ko": "알았어. 걔가 한참 전부터 예쁜 찻잔을 찾고 있어.",
+   "v": [
+    "Mayli. U anchadan beri chiroyli piyola qidiryapti.",
+    "Xoʻp. U anchadan beri chiroyli piyola izlayapti."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ana, bu yaxshi fikr! Rishton piyolasini olamiz.",
+   "ko": "오, 좋은 생각이다! 리시탄 찻잔을 사자.",
+   "v": [
+    "Mana, shu zoʻr! Rishton piyolasini olamiz.",
+    "Ana, shu yaxshi! Rishton piyolasi olamiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Narxi qimmat emasmi? Pulni teng boʻlamizmi?",
+   "ko": "비싸지 않을까? 돈은 반반 낼까?",
+   "v": [
+    "Qimmat emasmi? Pulini teng boʻlamizmi?",
+    "Narxi qimmatmi? Pulini boʻlishib toʻlaymizmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Albatta, teng boʻlamiz. Yoniga bitta gul ham qoʻshamiz.",
+   "ko": "당연하지, 반반 내자. 거기에 꽃 한 송이도 더하고.",
+   "v": [
+    "Albatta, teng boʻlamiz. Yoniga bitta gul ham olamiz.",
+    "Ha, teng boʻlamiz. Yoniga bitta gul ham qoʻshamiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yana gul deysan! Mayli, bitta boʻlsa, boʻladi.",
+   "ko": "또 꽃이야! 그래, 한 송이면 괜찮아.",
+   "v": [
+    "Yana gulmi! Mayli, bitta boʻlsa boʻladi.",
+    "Yana gul deysan! Mayli, bitta boʻlsin."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Boshqa fikr bormi?",
+   "ko": "다른 생각 있어?",
+   "use": "다른 안을 물을 때"
+  },
+  {
+   "uz": "Oʻzing ayt!",
+   "ko": "네가 말해 봐!",
+   "use": "상대에게 의견을 넘길 때"
+  },
+  {
+   "uz": "teng boʻlamiz",
+   "ko": "반반 내자",
+   "use": "돈을 나눠 낼 때"
+  }
+ ]
+}

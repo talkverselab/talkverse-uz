@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_06",
+ "b": "Oydin",
+ "title": "아픈 친구에게",
+ "scene": "전화. 친구가 감기로 집에 누워 있다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Allo, Oydin? Ovozing boshqacha. Nima boʻldi?",
+   "ko": "여보세요, 오이딘? 목소리가 다르네. 무슨 일이야?",
+   "v": [
+    "Allo, Oydin? Ovozing g'alati-ku. Nima bo'ldi?",
+    "Allo, Oydin? Ovozing boshqacha-ku. Nima gap?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Shamollab qoldim. Kechadan beri uyda yotibman.",
+   "ko": "감기 걸렸어. 어제부터 집에 누워 있어.",
+   "v": [
+    "Shamolladim. Kechadan beri yotibman uyda.",
+    "Gripp bo'libman. Kechadan beri yotibman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Isitmang bormi? Shifokorga bordingmi?",
+   "ko": "열 있어? 병원엔 갔어?",
+   "v": [
+    "Isitmang bormi? Shifokorga bordingmi?",
+    "Isitmang chiqdimi? Shifokorga bordingmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Isitmam bor, ammo shifokorga borgim kelmayapti.",
+   "ko": "열은 있는데 병원 가기가 싫어.",
+   "v": [
+    "Isitmam bor, lekin borgingim kelmayapti.",
+    "Isitmam bor, lekin borgingim yo'q."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Bunday qilma. Agar ertaga ham shunday boʻlsa, albatta bor.",
+   "ko": "그러지 마. 내일도 이러면 꼭 가.",
+   "v": [
+    "Unday qilma. Ertaga ham shunday bo'lsa, bor.",
+    "Unday qilma. Ertaga ham o'tib ketmasa, albatta bor."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mayli, onamga oʻxshab gapiryapsan.",
+   "ko": "알았어, 우리 엄마처럼 말하네.",
+   "v": [
+    "Mayli, onamga o'xshab gapiryapsan.",
+    "Bo'pti, xuddi onamdek gapiryapsan."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Biror narsa kerakmi? Dori, meva?",
+   "ko": "뭐 필요한 거 있어? 약이나 과일?",
+   "v": [
+    "Biror narsa kerakmi? Dori yoki meva?",
+    "Kerakmi biror narsa? Dori-vo, meva?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Rahmat, hech narsa kerak emas. Faqat uxlamoqchiman.",
+   "ko": "고마워, 아무것도 필요 없어. 그냥 자고 싶어.",
+   "v": [
+    "Rahmat, kerak emas. Faqat uxlagim kelyapti.",
+    "Rahmat, hech narsa kerakmas. Faqat uxlamoqchiman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda asalli choy ich. Bizda ham shunday qilishadi.",
+   "ko": "그럼 꿀차 마셔. 우리나라에서도 그렇게 해.",
+   "v": [
+    "Asalli choy ich. Bizda ham shunaqa qilishadi.",
+    "Asalli choy ichib ko'r. Bizda ham shunaqa qilishadi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Asal tugab qolgan. Mayli, oddiy choy ichaman.",
+   "ko": "꿀이 다 떨어졌어. 됐어, 그냥 차 마실게.",
+   "v": [
+    "Asal tugabdi. Mayli, oddiy choy ichaman.",
+    "Asal yo'q ekan. Mayli, oddiy choy ichaman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yarim soatda eshigingda boʻlaman. Asal ham, limon ham olib boraman.",
+   "ko": "삼십 분 뒤에 너희 집 문 앞에 있을게. 꿀도 레몬도 사 갈게.",
+   "v": [
+    "Yarim soatdan eshigingda bo'laman. Asal bilan limon olib kelaman.",
+    "Yarim soatda boraman. Asal ham, limon ham olib kelaman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Kerak emas dedim-ku... Mayli, kel. Rahmat senga.",
+   "ko": "필요 없다고 했잖아... 그래, 와. 고마워.",
+   "v": [
+    "Kerak emas dedim-ku... Mayli, kel. Rahmat.",
+    "Kerak emas dedim-ku... Mayli, kel. Rahmat senga."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Nima boʻldi?",
+   "ko": "무슨 일이야?",
+   "use": "상대가 평소와 달라 보일 때"
+  },
+  {
+   "uz": "Bunday qilma.",
+   "ko": "그러지 마.",
+   "use": "말릴 때"
+  },
+  {
+   "uz": "Biror narsa kerakmi?",
+   "ko": "뭐 필요한 거 있어?",
+   "use": "도움을 주고 싶을 때"
+  }
+ ]
+}

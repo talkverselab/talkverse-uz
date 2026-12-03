@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_01",
+ "b": "Sardor",
+ "title": "주말에 산에 갈까",
+ "scene": "전화. 금요일 저녁, 친구가 주말 계획을 묻는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Sardor, dam olish kuni nima qilasan?",
+   "ko": "사르도르, 쉬는 날에 뭐 해?",
+   "v": [
+    "Sardor, dam olish kuni nima reja?",
+    "Sardor, dam olish kuni nima qilasiz?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Hali bilmayman. Balki uyda yotarman. Nega soʻrayapsan?",
+   "ko": "아직 몰라. 아마 집에 누워 있겠지. 왜 물어?",
+   "v": [
+    "Hali bilmayman. Balki uyda yotaman. Nega?",
+    "Hali aniq emas. Balki uyda boʻlaman. Nega soʻradingiz?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Togʻga chiqmoqchiman. Agar xohlasang, birga boramiz.",
+   "ko": "산에 가려고. 네가 원하면 같이 가자.",
+   "v": [
+    "Togʻga bormoqchiman. Xohlasang, birga ketamiz.",
+    "Togʻga chiqmoqchi edim. Xohlasangiz, birga boramiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Togʻga? Qaysi togʻga, Chimyongami?",
+   "ko": "산? 어느 산, 침간?",
+   "v": [
+    "Togʻgami? Qaysi biriga, Chimyongagami?",
+    "Togʻgami? Qaysi togʻga, Chimyongagami?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ha. Aytishlaricha, u yer juda chiroyli ekan.",
+   "ko": "응. 듣기로는 거기 진짜 예쁘대.",
+   "v": [
+    "Ha. U yer juda chiroyli deyishar ekan.",
+    "Ha. U yer juda goʻzal ekan, aytishar ekan."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Toʻgʻri, lekin yoʻl uzoq. Ertalab erta turish kerak.",
+   "ko": "맞아, 근데 길이 멀어. 아침 일찍 일어나야 해.",
+   "v": [
+    "Toʻgʻri, lekin yoʻl uzoq. Erta turish kerak.",
+    "Ha, lekin yoʻli uzoq. Erta uygʻonish kerak."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Mayli, men erta tura olaman. Sen-chi?",
+   "ko": "괜찮아, 난 일찍 일어날 수 있어. 너는?",
+   "v": [
+    "Mayli, men tura olaman. Sen-chi?",
+    "Mayli, men tura olaman. Siz-chi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Men uchun bu katta muammo. Ammo harakat qilaman.",
+   "ko": "나한텐 그게 큰 문제야. 그래도 노력해 볼게.",
+   "v": [
+    "Men uchun qiyin, lekin harakat qilaman.",
+    "Menga qiyinroq, lekin harakat qilib koʻraman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda soat oltida metro oldida uchrashamiz.",
+   "ko": "그럼 여섯 시에 지하철역 앞에서 만나자.",
+   "v": [
+    "Unda oltida metro oldida koʻrishamiz.",
+    "Unda soat oltida metro oldida uchrashamiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Oltida?! Mayli. Faqat ovqatni sen olasan.",
+   "ko": "여섯 시?! 알았어. 대신 먹을 건 네가 챙겨.",
+   "v": [
+    "Oltidami?! Mayli. Ovqatni sen olasan.",
+    "Oltidami?! Mayli. Faqat ovqatni siz olib keling."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Kelishdik. Non, suv va meva olaman.",
+   "ko": "좋아. 빵이랑 물이랑 과일 챙길게.",
+   "v": [
+    "Kelishdik. Non, suv va meva olaman.",
+    "Kelishdik. Non, suv va meva olib boraman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Agar uxlab qolsam, menga telefon qil!",
+   "ko": "내가 늦잠 자면 전화해 줘!",
+   "v": [
+    "Uxlab qolsam, telefon qil!",
+    "Uxlab qolsam, albatta telefon qiling!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Agar xohlasang",
+   "ko": "네가 원하면",
+   "use": "부담 주지 않고 권할 때"
+  },
+  {
+   "uz": "harakat qilaman",
+   "ko": "노력해 볼게",
+   "use": "확답은 못 하지만 해 보겠다고 할 때"
+  },
+  {
+   "uz": "Kelishdik.",
+   "ko": "좋아, 그렇게 하자.",
+   "use": "약속을 정하고 마무리할 때"
+  }
+ ]
+}

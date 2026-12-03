@@ -1,0 +1,133 @@
+{
+ "id": "l2_sh_07",
+ "b": "Aziz",
+ "title": "이사 좀 도와줘",
+ "scene": "전화. {name}이 새 집으로 이사하는 날을 앞두고 있다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Aziz, senga bir iltimosim bor edi.",
+   "ko": "아지즈, 부탁이 하나 있는데.",
+   "v": [
+    "Aziz, bir iltimosimsiz.",
+    "Aziz, bir narsani soʻramoqchi edim."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ayt, qoʻlimdan kelsa, yordam beraman.",
+   "ko": "말해, 할 수 있으면 도와줄게.",
+   "v": [
+    "Ayt, qoʻlimdan kelsa yordam beraman.",
+    "Ayt, yordam berishga harakat qilaman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Shanba kuni yangi uyga koʻchyapman. Yordam bera olasanmi?",
+   "ko": "토요일에 새 집으로 이사해. 도와줄 수 있어?",
+   "v": [
+    "Shanba kuni koʻchyapman. Yordam berasanmi?",
+    "Shanba kuni yangi uyga koʻchaman. Yordam berasanmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Shanbami? Ertalab ishim bor, tushdan keyin boʻshman.",
+   "ko": "토요일? 오전엔 일이 있고, 오후엔 한가해.",
+   "v": [
+    "Shanbami? Ertalab ishim bor, tushdan keyin boʻshman.",
+    "Shanbami? Ertalab bandman, tushdan keyin boʻlaman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Tushdan keyin ham boʻladi. Narsalarim koʻp emas.",
+   "ko": "오후도 괜찮아. 짐이 많지 않아.",
+   "v": [
+    "Tushdan keyin ham boʻladi. Narsalarim kam.",
+    "Tushdan keyin ham mayli. Narsalarim koʻp emas."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yangi uying qayerda? Uzoqmi?",
+   "ko": "새 집이 어디야? 멀어?",
+   "v": [
+    "Yangi uying qayerda? Uzoqmi?",
+    "Uy qayerda? Uzoq joydami?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yoʻq, Chilonzorda. Metrodan besh daqiqa.",
+   "ko": "아니, 칠란자르야. 지하철에서 오 분.",
+   "v": [
+    "Yoʻq, Chilonzorda. Metrodan besh daqiqa.",
+    "Yoʻq, Chilonzorda. Metrodan yaqin."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Yaxshi joy ekan. Mashina topdingmi?",
+   "ko": "좋은 데네. 차는 구했어?",
+   "v": [
+    "Yaxshi joy ekan. Mashina topdingmi?",
+    "Zoʻr joy ekan. Mashina bor-mi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Hali yoʻq. Bu haqida oʻylamabman.",
+   "ko": "아직. 그건 생각을 못 했네.",
+   "v": [
+    "Hali yoʻq. Oʻylamabman.",
+    "Hali yoʻq. Hali oʻylab koʻrmadim."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Tashvish qilma, akamning mashinasi bor. Undan soʻrayman.",
+   "ko": "걱정 마, 우리 형 차가 있어. 형한테 물어볼게.",
+   "v": [
+    "Xavotir olma, akamning mashinasi bor. Soʻrayman.",
+    "Qoʻrqma, akamning mashinasi bor. Soʻrab koʻraman."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Katta rahmat! Sensiz nima qilardim?",
+   "ko": "정말 고마워! 너 없으면 어쩔 뻔했어?",
+   "v": [
+    "Katta rahmat! Sensiz nima qilardim?",
+    "Rahmat! Sensiz qiyin boʻlardi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Rahmat kerak emas. Yangi uyda birinchi oshni men yeyman.",
+   "ko": "고맙단 말은 됐고. 새 집 첫 플롭은 내가 먹는다.",
+   "v": [
+    "Rahmat shart emas. Yangi uyda birinchi oshni men yeyman.",
+    "Rahmat kerak emas. Birinchi oshni men yeyman."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Bir iltimosim bor edi.",
+   "ko": "부탁이 하나 있는데.",
+   "use": "부탁을 꺼낼 때"
+  },
+  {
+   "uz": "qoʻlimdan kelsa",
+   "ko": "내가 할 수 있으면",
+   "use": "도울 수 있는 만큼 돕겠다고 할 때"
+  },
+  {
+   "uz": "Tashvish qilma.",
+   "ko": "걱정 마.",
+   "use": "상대를 안심시킬 때"
+  }
+ ]
+}
