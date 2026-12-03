@@ -28,6 +28,9 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 - L1 20편 초안 `data/newconv/draft/l1.txt` · 젬마 1~3편 `data/newconv/gemma/` · 검토·Gemini 검수 확정 1~3편 `data/newconv/review/l1.txt`(줄 끝 출처 gemma/gemma+claude/draft/gemini). 젬마 4편부터는 uk 「젬마 시작」 차례에 이어서, 우즈베크어 차례가 끝나면 uk 에 「젬마 끝」.
 - 커버(L1 20편): R1 88.9% · R2 55.2% · R3 37.9% · R4 15.5% · ~1500 7.3% → 다음 편에 빠진 R2·R3 낱말(va·odam·agar·mumkin·yoki…)을 먼저 넣는다.
 - Gemini 검수 프롬프트 `data/newconv/gemini/prompts/`(표·파이프 금지, 평문 목록으로 받아야 안 잘림), M4 크롬 9262 + `tools/gemini_send.py`(GEMINI_RAW=1 GEMINI_AUTO=1 GEMINI_CDP_PORT=9262).
+- **vi 일주일 체크리스트(12-03, `~/talkverse/vi/docs/WEEK_CHECKLIST_20261203.md`)**: uz 는 vi `7690f90` 복제라 [공통] 기능 코드는 다 있음(그 뒤 vi 의 lib 변경 없음, `script_publish.py` opi 한 줄만 옮김). 남은 것 = 서버 주소·자료 이름이 전부 vi(`lib/core/embed_env.dart` code, art·video·curriculum·script 경로, `*_vi.json`, TTS·STT vi-VN, 상품 id). 서버의 uz 자리는 비어 있음(curriculum rev 0).
+  - 사용자 결정(12-03): ① 서버 주소를 우즈베크어로 돌리는 것은 **L1 20편 확정 뒤** ② 베트남어 전용 화면은 **지움**(성조연습·남부/북부 전환·방언 고르기·OPI 실전연습·수능/OPI 어휘 부록 — 12-03 삭제, 키보드 연습은 남김. `packages/talkverse_pitch` 의존은 아직 pubspec 에 남음) ③ **지금은 빌드하지 않음**, iOS 는 우즈베크어 내용이 들어간 뒤(그때 사용자에게 App Store Connect 레코드 요청).
+  - `test/widget_test.dart`(스플래시 타이머)는 복제 때부터 실패 — 화면 삭제와 무관.
 
 ## 참고 자료
 - 음성학: `~/talkverse/grammar-anim/phon/`(읽기만). 우즈베크어는 인벤토리 표에 없음 → `src/phoible/phoible.csv` Inventory 603(uzn)에서 뽑는다.

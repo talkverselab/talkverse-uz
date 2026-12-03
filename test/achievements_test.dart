@@ -8,17 +8,17 @@ import 'package:uz_app/services/achievements.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  test('달성률: 갈래별 전체 수가 잡히고 배지는 20개 넘게, 기록하면 오른다', () async {
+  test('달성률: 갈래별 전체 수가 잡히고 배지는 17개 넘게, 기록하면 오른다', () async {
     SharedPreferences.setMockInitialValues({});
     await AppPrefs.load();
     final s0 = await Achieve.snapshot();
-    expect(s0.badges.length, greaterThanOrEqualTo(20));
+    expect(s0.badges.length, greaterThanOrEqualTo(17));
     expect(s0.earned, 0);
     expect(s0.overall, 0);
     for (final a in s0.areas) {
       expect(a.total, greaterThan(0), reason: a.key);
     }
-    expect(s0.areas.map((a) => a.key), containsAll(['alpha', 'tone', 'keyboard', 'sense', 'l0', 'dlg_L1', 'dlg_L4', 'cliff']));
+    expect(s0.areas.map((a) => a.key), containsAll(['alpha', 'keyboard', 'sense', 'l0', 'dlg_L1', 'dlg_L4', 'cliff']));
     expect(s0.area('alpha')!.total, 53); // 남부 — ngã 칸 없음
     await Achieve.mark('cliff_unit', '1');
     await Achieve.mark('alpha', 'v_aw');

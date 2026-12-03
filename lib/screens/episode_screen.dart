@@ -10,7 +10,6 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
-import '../widgets/dialect_toggle.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/episode_word_intro.dart';
 
@@ -84,8 +83,6 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
                 icon: const Icon(Icons.style_outlined, color: AppTheme.ink),
                 onPressed: _flashcards,
               ),
-              // 방언 전환 — 바꾸면 그 방언의 음성으로 읽는다(회화 DB 는 목록에서 다시 읽음)
-              const DialectToggle(),
             ]),
           ),
           const Divider(height: 1, color: AppTheme.line),

@@ -6,7 +6,6 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../services/dialogue_audio.dart';
-import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 
 /// 다이얼로그 1개를 플래시카드로 연습.
@@ -122,8 +121,6 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
                     fontWeight: FontWeight.w800,
                     letterSpacing: -0.4)),
           ),
-          const DialectToggle(),
-          const SizedBox(width: 6),
           ValueListenableBuilder<bool>(
             valueListenable: AppPrefs.showRead,
             builder: (context, on, _) => GestureDetector(

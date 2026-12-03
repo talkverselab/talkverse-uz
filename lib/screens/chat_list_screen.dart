@@ -5,7 +5,6 @@ import '../core/app_prefs.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
-import '../widgets/dialect_toggle.dart';
 import '../widgets/dream_sky.dart';
 import '../widgets/today_cut.dart';
 import 'episode_screen.dart';
@@ -102,8 +101,6 @@ class _ChatListScreenState extends State<ChatListScreen> {
                   fontSize: 18,
                   fontWeight: FontWeight.w800,
                   letterSpacing: -0.4)),
-          const Spacer(),
-          const DialectToggle(),
         ]),
       );
 

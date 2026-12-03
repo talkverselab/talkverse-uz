@@ -9,7 +9,6 @@ import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../data/repositories/dialogue_repository.dart';
 import '../data/repositories/scene_card_repository.dart';
-import '../widgets/dialect_toggle.dart';
 import '../widgets/home_map.dart';
 import '../widgets/today_cut.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
@@ -164,7 +163,6 @@ AppBar _bar(BuildContext context, String title, {String? sub}) => AppBar(
         Text(title, style: const TextStyle(color: AppTheme.ink, fontSize: 17, fontWeight: FontWeight.w800, letterSpacing: -0.4)),
         if (sub != null) Text(sub, style: const TextStyle(color: AppTheme.muted, fontSize: 11)),
       ]),
-      actions: const [Padding(padding: EdgeInsets.only(right: 14), child: Center(child: DialectToggle()))],
     );
 
 BoxDecoration _card() => BoxDecoration(
