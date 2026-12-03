@@ -5,7 +5,7 @@
 
 · 갈래 차례 = 배우는 차례(L0 문장 → 문법 → … → 회화). 앞 갈래에 나온 문장은 뒤 갈래에서 뺀다.
 · 한글 독음(rd·read·reading 등)·도구 메모(_meta)·낱말 칩(lemmas)·제외 사유(x)는 뽑지 않는다.
-· 항목 = {"ko": 한국어, "vi": 같은 칸의 베트남어(있으면 — 번역할 때 뜻을 잡는 데 쓴다)}.
+· 항목 = {"ko": 한국어, "tl": 같은 칸의 우즈베크어(있으면 — 번역할 때 뜻을 잡는 데 쓴다)}.
 · 번역 원고 data/i18n/content_tr/<코드>/<갈래>.json {한국어: 번역} → tools/i18n/pack_content.py 가 서버 묶음으로.
 """
 import glob
@@ -16,15 +16,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / 'assets/data'
 HAN = re.compile('[가-힣]')
-VI = re.compile('[a-zA-Zà-ỹÀ-Ỹđ]')
+TL = re.compile('[a-zA-Z]')
 SKIP = {'rd', 'rd_n', 'rd_f', 'read', 'reading', '_meta', 'lemmas', 'lemmas_f', 'x', 'south', 'north'}
-CTX = ('vi', 'tl', 'word', 'text', 'tl_f', 'phrase', 'q', 'a')
-AREAS = ['sentences', 'grammar', 'particles', 'functionwords', 'alphabet', 'tone_drill.json', 'cliff', 'words', 'wordsets', 'opi', 'map_places.json', 'curriculum_vi.json', 'dialogues']
+CTX = ('tl', 'word', 'text', 'tl_f', 'phrase', 'q', 'a')
+# 우즈베크어 내용이 든 갈래만 — 나머지(L0 문장·문법·낱말 등)는 아직 베트남어 앱의 것이라 옮기지 않는다
+AREAS = ['curriculum_vi.json', 'dialogues']
 
 
 def walk(o, out, key=''):
     if isinstance(o, dict):
-        ctx = next((o[k] for k in CTX if isinstance(o.get(k), str) and VI.search(o[k]) and not HAN.search(o[k])), '')
+        ctx = next((o[k] for k in CTX if isinstance(o.get(k), str) and TL.search(o[k]) and not HAN.search(o[k])), '')
         for k, v in o.items():
             if k in SKIP: continue
             if isinstance(v, str):
@@ -50,10 +51,10 @@ def main():
         rows = []
         for ko, vi in out:
             if ko in seen: continue
-            seen.add(ko); rows.append({'ko': ko, 'vi': vi} if vi else {'ko': ko})
+            seen.add(ko); rows.append({'ko': ko, 'tl': vi} if vi else {'ko': ko})
         name = a.replace('.json', '')
         (dst / f'{name}.json').write_text(json.dumps(rows, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
-        print(f'{name}: {len(rows)}문장 · {sum(len(r["ko"]) for r in rows):,}글자 · 베트남어 짝 {sum("vi" in r for r in rows)}')
+        print(f'{name}: {len(rows)}문장 · {sum(len(r["ko"]) for r in rows):,}글자 · 우즈베크어 짝 {sum("tl" in r for r in rows)}')
 
 
 if __name__ == '__main__':
