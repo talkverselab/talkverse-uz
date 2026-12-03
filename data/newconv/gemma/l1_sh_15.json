@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_15",
+ "b": "Dilshod",
+ "title": "점심 뭐 먹지",
+ "scene": "사무실. {name}이 동료와 점심 메뉴를 고른다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Dilshod, tushlikka nima yeymiz?",
+   "ko": "딜쇼드, 점심 뭐 먹을까?",
+   "v": [
+    "Dilshod, tushlikka nima yeymiz?",
+    "Dilshod, nima yeymiz tushlikka?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bilmadim. Somsa-chi?",
+   "ko": "모르겠어. 삼사 어때?",
+   "v": [
+    "Bilmadim. Somsa yeymizmi?",
+    "Bilmayman. Somsa qalay?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Kecha ham somsa yedik-ku.",
+   "ko": "어제도 삼사 먹었잖아.",
+   "v": [
+    "Kecha ham somsa yedik-ku.",
+    "Kecha ham somsa yedik-ku, axir."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Unda lagʻmon. Yangi joy ochilibdi.",
+   "ko": "그럼 라그몬. 새로 생긴 데가 있대.",
+   "v": [
+    "Unda lagʻmon. Yangi joy ochilibdi.",
+    "Lagʻmon yeylik. Yangi joy ochilibdi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Qayerda? Uzoq boʻlsa, vaqt yetmaydi.",
+   "ko": "어디? 멀면 시간 안 돼.",
+   "v": [
+    "Qayerda? Uzoq boʻlsa, vaqt yetmaydi.",
+    "Qayerda? Uzoq boʻlsa, ulgurmaymiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ikki qadam. Ofisning orqasida.",
+   "ko": "코앞이야. 사무실 뒤에.",
+   "v": [
+    "Ikki qadam. Ofisning orqasida.",
+    "Yoningdagi joy. Ofisning orqasida."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda ketdik. Bugun men toʻlayman.",
+   "ko": "그럼 가자. 오늘은 내가 낼게.",
+   "v": [
+    "Unda ketdik. Bugun men toʻlayman.",
+    "Ketdik unda. Bugun men toʻlayman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha? Bugun bayrammi? Unda ikki porsiya olaman!",
+   "ko": "응? 오늘 무슨 날이야? 그럼 두 그릇 먹어야지!",
+   "v": [
+    "Ha? Bugun bayrammi? Unda ikki porsiya olaman!",
+    "Iye, bayrammi? Unda ikki porsiya yeyman!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "… -chi?",
+   "ko": "…은 어때?",
+   "use": "가볍게 제안할 때"
+  },
+  {
+   "uz": "Ikki qadam.",
+   "ko": "코앞이야.",
+   "use": "아주 가깝다고 할 때"
+  },
+  {
+   "uz": "Ketdik!",
+   "ko": "가자!",
+   "use": "바로 출발하자고 할 때"
+  }
+ ]
+}

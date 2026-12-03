@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_14",
+ "b": "Zuhra",
+ "title": "셔츠 치수 바꾸기",
+ "scene": "옷 가게. {name}이 어제 산 셔츠를 들고 온다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Kechirasiz, kecha shu koʻylakni oldim.",
+   "ko": "실례합니다, 어제 이 셔츠를 샀는데요.",
+   "v": [
+    "Kechirasiz, kecha shu koʻylakni olgandim.",
+    "Uzr, kecha shu koʻylakni oldim."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha, eslayman. Nima boʻldi, yoqmadimi?",
+   "ko": "네, 기억나요. 무슨 일이에요, 마음에 안 드셨어요?",
+   "v": [
+    "Ha, eslayman. Nima boʻldi, yoqmadimi?",
+    "Ha, esladim. Yoqmadimi nima?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yoqdi, lekin kichkina ekan.",
+   "ko": "마음에 들어요, 근데 작더라고요.",
+   "v": [
+    "Yoqdi, lekin kichiklik qildi.",
+    "Yoqdi, faqat kichkina ekan."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Chekingiz bormi? Almashtirib beramiz.",
+   "ko": "영수증 있어요? 바꿔 드릴게요.",
+   "v": [
+    "Chekingiz bormi? Almashtirib beramiz.",
+    "Chek bormi? Almashtirib beramiz."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Mana. Bir oʻlcham kattarogʻi kerak.",
+   "ko": "여기요. 한 치수 큰 게 필요해요.",
+   "v": [
+    "Mana. Bir oʻlcham kattarogʻi kerak.",
+    "Mana. Bir razmer kattarogʻi kerak."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Shoshmang, qarayman... Bu rangdan oxirgisi qolibdi.",
+   "ko": "잠깐만요, 볼게요… 이 색은 마지막 하나 남았네요.",
+   "v": [
+    "Hozir qarayman... Shu rangdan oxirgisi qolibdi.",
+    "Togʻri qarayman... Shu rangdan oxirgisi ekan."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Omadim bor ekan! Kiyib koʻrsam boʻladimi?",
+   "ko": "운이 좋네요! 입어 봐도 돼요?",
+   "v": [
+    "Omadim bor ekan! Kiyib koʻrsam boʻladimi?",
+    "Omadim keldi! Kiyib koʻrsam boʻladimi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Albatta. Bu safar toʻgʻri kelsa kerak.",
+   "ko": "물론이죠. 이번엔 맞을 거예요.",
+   "v": [
+    "Albatta. Bu safar toʻgʻri keladi.",
+    "Albatta. Endi tushadi kerak."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Nima boʻldi?",
+   "ko": "무슨 일이에요?",
+   "use": "사정을 물을 때"
+  },
+  {
+   "uz": "Almashtirib beramiz.",
+   "ko": "바꿔 드릴게요.",
+   "use": "교환해 줄 때"
+  },
+  {
+   "uz": "… koʻrsam boʻladimi?",
+   "ko": "…해 봐도 돼요?",
+   "use": "허락을 구할 때"
+  }
+ ]
+}

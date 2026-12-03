@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_19",
+ "b": "Akmal",
+ "title": "아르바이트 문의",
+ "scene": "카페. {name}이 문에 붙은 공고를 보고 들어간다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Salom, eʼlonni koʻrdim. Sizlarga ofitsiant kerakmi?",
+   "ko": "안녕하세요, 공고 봤어요. 서빙할 사람 필요하세요?",
+   "v": [
+    "Salom, e'lonni ko'rib qoldim. Ofitsiant kerakmi?",
+    "Salom, e'lonni ko'rdim. Ofitsiant qidiryapsizlarmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha, kerak. Oʻzbekcha yaxshi bilasizmi?",
+   "ko": "네, 필요해요. 우즈베크어 잘하세요?",
+   "v": [
+    "Ha, kerak. O'zbekcha yaxshi gapirasizmi?",
+    "Ha, kerak. O'zbekcha bilasizmi yaxshi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ozgina. Lekin menyuni yod oldim.",
+   "ko": "조금요. 근데 메뉴는 다 외웠어요.",
+   "v": [
+    "Shunaqa. Lekin menyuni yodlab oldim.",
+    "Ozgina. Lekin menyuni yodladim."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Rostdanmi? Unda ayting-chi, \"manti\" nima?",
+   "ko": "진짜요? 그럼 말해 봐요, \"만티\"가 뭐예요?",
+   "v": [
+    "Rostdanmi? Unda ayting-chi, manti nima?",
+    "Shunaqami? Unda ayting-chi, manti nima ekan?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Bugʻda pishgan goʻshtli chuchvara. Qatiq bilan beriladi.",
+   "ko": "김으로 찐 고기만두요. 카틱이랑 같이 나와요.",
+   "v": [
+    "Bug'da pishgan go'shtli chuchvara. Qatiq bilan yeyiladi.",
+    "Bug'da pishgan go'shtli chuchvara. Qatiq bilan beriladi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Barakalla! Yana bitta savol: osh damlay olasizmi?",
+   "ko": "훌륭해요! 하나 더요, 플롭 뜸 들일 줄 알아요?",
+   "v": [
+    "Barakalla! Yana bitta savol: osh damlay olasizmi?",
+    "Qoyil! Yana bitta savol: osh damlay olasizmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Yoʻq. Lekin yeyishni juda yaxshi bilaman.",
+   "ko": "아니요. 근데 먹는 건 정말 잘해요.",
+   "v": [
+    "Yo'q. Lekin yeyishni juda yaxshi bilaman.",
+    "Yo'q. Lekin yeyishni zo'r bilaman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha-ha! Mayli, ertaga keling. Sinab koʻramiz.",
+   "ko": "하하! 좋아요, 내일 오세요. 한번 해 봐요.",
+   "v": [
+    "Ha-ha! Mayli, ertaga keling. Sinab ko'ramiz.",
+    "Ha-ha! Bo'pti, ertaga keling. Ko'ramiz."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "eʼlonni koʻrdim",
+   "ko": "공고 봤어요",
+   "use": "구인 공고를 보고 찾아갈 때"
+  },
+  {
+   "uz": "yod oldim",
+   "ko": "외웠어요",
+   "use": "무언가를 외웠다고 할 때"
+  },
+  {
+   "uz": "Sinab koʻramiz.",
+   "ko": "한번 해 봐요.",
+   "use": "시험 삼아 맡겨 볼 때"
+  }
+ ]
+}

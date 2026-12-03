@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_17",
+ "b": "Zarina",
+ "title": "노래 하나 가르쳐 줘",
+ "scene": "공원 벤치. {name}이 친구에게 우즈베크 노래를 배우려 한다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Zarina, qanaqa musiqa yoqtirasan?",
+   "ko": "자리나, 어떤 음악 좋아해?",
+   "v": [
+    "Zarina, qanaqa musiqalar eshitasan?",
+    "Zarina, qanaqa musiqa yoqadi senga?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Hammasini. Lekin eng koʻpi — eski oʻzbek qoʻshiqlari.",
+   "ko": "다 좋아. 근데 제일은 옛날 우즈베크 노래.",
+   "v": [
+    "Hammasi. Faqat eski qoʻshiqlarni koʻproq yaxshi koʻraman.",
+    "Hamma yoqadi. Lekin eski oʻzbekcha qoʻshiqlar birinchi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Menga ham bittasini oʻrgat. Toʻyda aytaman.",
+   "ko": "나한테도 하나 가르쳐 줘. 결혼식에서 부를래.",
+   "v": [
+    "Menga ham bittasini oʻrgat, toʻyda aytaman.",
+    "Menga ham bittasini oʻrgat, toʻyda aytib beraman."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Toʻyda? Kimning toʻyida?",
+   "ko": "결혼식에서? 누구 결혼식?",
+   "v": [
+    "Toʻyda? Kimning toʻyi ekan?",
+    "Toʻyda? Kimniki ekan toʻy?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Hamkasbimning. Keyingi oy. Hamma meni raqsga tushirmoqchi.",
+   "ko": "직장 동료 거. 다음 달이야. 다들 나를 춤추게 하려고 해.",
+   "v": [
+    "Hamkasbimniki. Kelasi oy. Hamma meni raqsga tushirmoqchi.",
+    "Hamkasbimniki. Keyingi oy. Hamma meni raqsga chaqirmoqchi."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Raqs ham kerak, qoʻshiq ham. Tayyorlanishing kerak!",
+   "ko": "춤도 필요하고 노래도 필요해. 준비해야겠네!",
+   "v": [
+    "Raqs ham kerak, qoʻshiq ham. Tayyorlanish kerak!",
+    "Raqs ham, qoʻshiq ham kerak. Tayyorgarlik koʻrishing kerak!"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda bugundan boshlaymizmi?",
+   "ko": "그럼 오늘부터 시작할까?",
+   "v": [
+    "Unda bugundan boshlaymizmi?",
+    "Unda hozirdan boshlaymizmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Boshladik! Birinchi soʻz: \"Yor-yor\".",
+   "ko": "시작! 첫 소절은 \"요르-요르\".",
+   "v": [
+    "Boshladik! Birinchi soʻz: \"Yor-yor\".",
+    "Qani boshladik! Birinchi soʻz: \"Yor-yor\"."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "eng koʻpi",
+   "ko": "제일, 무엇보다",
+   "use": "가장 좋아하는 것을 말할 때"
+  },
+  {
+   "uz": "raqsga tushmoq",
+   "ko": "춤추다",
+   "use": "잔치에서 춤출 때"
+  },
+  {
+   "uz": "Boshladik!",
+   "ko": "시작!",
+   "use": "바로 시작하자고 할 때"
+  }
+ ]
+}

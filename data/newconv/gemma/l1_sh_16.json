@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_16",
+ "b": "Nilufar",
+ "title": "손으로 그린 접시",
+ "scene": "부하라 공방. {name}이 장인이 그린 접시를 본다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Bu likopcha juda chiroyli ekan. Qoʻlda chizilganmi?",
+   "ko": "이 접시 정말 예쁘네요. 손으로 그린 거예요?",
+   "v": [
+    "Bu likopcha zoʻr ekan. Qoʻlda chizilganmi?",
+    "Voy, juda chiroyli ekan. Qoʻlda chizilganmi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ha, oʻzim chizganman. Rishton naqshi.",
+   "ko": "네, 제가 직접 그렸어요. 리시톤 무늬예요.",
+   "v": [
+    "Ha, oʻzim chizganman. Rishton naqshi.",
+    "Ha, oʻzim chizdim. Rishton uslubida."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Rostdanmi? Qancha vaqt ketadi?",
+   "ko": "정말요? 얼마나 걸려요?",
+   "v": [
+    "Rostdanmi? Qancha vaqt oladi?",
+    "Shunaqami? Qancha vaqt ketadi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bittasiga uch kun. Shuning uchun har biri boshqacha.",
+   "ko": "하나에 사흘요. 그래서 하나하나 다 달라요.",
+   "v": [
+    "Bittasiga uch kun. Shunga har biri har xil.",
+    "Bittasiga uch kun. Shuning uchun hami hammasi boshqacha."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Onamga sovgʻa qilmoqchiman. Qaysi biri yaxshi?",
+   "ko": "어머니께 선물하고 싶은데요. 어느 게 좋아요?",
+   "v": [
+    "Onamga sovgʻa qilaman. Qaysi biri yaxshi?",
+    "Onamga olmoqchi edim. Qaysi biri chiroyliroq?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Mana bu koʻki. Koʻk rang baxt olib keladi deyishadi.",
+   "ko": "이 파란 거요. 파란색은 행복을 가져온대요.",
+   "v": [
+    "Mana bu koʻki. Koʻk rang baxt keltiradi deyishadi.",
+    "Mana bu koʻki. Koʻk rang omad keltiradi deyishadi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda ikkita olaman. Bittasi menga.",
+   "ko": "그럼 두 개 살게요. 하나는 제 거요.",
+   "v": [
+    "Unda ikkita olaman. Bittasi oʻzimga.",
+    "Unda ikkita olaman. Bittasi menga."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Oʻzingizga ham baxt kerak-da. Juda toʻgʻri!",
+   "ko": "본인한테도 행복이 필요하죠. 아주 잘하셨어요!",
+   "v": [
+    "Oʻzingizga ham baxt kerak-ku. Toʻgʻri aytdingiz!",
+    "Sizga ham baxt kerak-da. Juda toʻgʻri!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "Qancha vaqt ketadi?",
+   "ko": "얼마나 걸려요?",
+   "use": "시간을 물을 때"
+  },
+  {
+   "uz": "… deyishadi",
+   "ko": "…래요, …라고들 해요",
+   "use": "들은 말을 전할 때"
+  },
+  {
+   "uz": "sovgʻa qilmoqchiman",
+   "ko": "선물하고 싶어요",
+   "use": "선물을 고를 때"
+  }
+ ]
+}

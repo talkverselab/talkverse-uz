@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_12",
+ "b": "Gulnora",
+ "title": "시장에서 흥정하기",
+ "scene": "초르수 시장 말린 과일 가게. {name}이 살구 값을 묻는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Opa, bu oʻrik necha pul?",
+   "ko": "아주머니, 이 살구 얼마예요?",
+   "v": [
+    "Opa, bu oʻrik qancha?",
+    "Opa, oʻriklar necha pul?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Kilosi oltmish ming. Tatib koʻring, shirin.",
+   "ko": "1킬로에 6만 숨이에요. 맛보세요, 달아요.",
+   "v": [
+    "Oltmish ming. Tatib koʻring, shirin.",
+    "Kilosi oltmish ming. Tatib koʻring, asal."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Voy, rostdan shirin ekan! Lekin biroz qimmat.",
+   "ko": "와, 진짜 다네요! 근데 좀 비싸요.",
+   "v": [
+    "Voy, rostdan shirin ekan! Lekin qimmatroq.",
+    "Ha, shirin ekan! Lekin narxi balandroq."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bu Fargʻonaning oʻrigi-da. Qancha olasiz?",
+   "ko": "이건 페르가나 살구라서요. 얼마나 사실 거예요?",
+   "v": [
+    "Fargʻona oʻrigi-da bu. Qancha olasiz?",
+    "Fargʻonadan kelgan. Qancha olaman-da?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ikki kilo olsam, ellik mingdan berasizmi?",
+   "ko": "2킬로 사면 5만 숨씩 해 주실래요?",
+   "v": [
+    "Ikki kilo olsam, ellik mingdan berasizmi?",
+    "Ikki kilo olsam, ellik mingdan boʻlmaydimi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ellik besh. Oxirgi narx.",
+   "ko": "5만 5천. 마지막 가격이에요.",
+   "v": [
+    "Ellik besh. Oxirgi narxi.",
+    "Ellik besh. Boʻlmaydi, oxirgisi."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Kelishdik! Ustiga bir hovuch mayiz qoʻshing.",
+   "ko": "좋아요! 덤으로 건포도 한 줌만 넣어 주세요.",
+   "v": [
+    "Kelishdik! Bir hovuch mayiz ham qoʻshing.",
+    "Boʻpti! Ustiga ozgina mayiz ham qoʻshing."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Voy, siz oʻzbekdan ham ustasiz-ku!",
+   "ko": "어머, 우즈베크 사람보다 더 고수네!",
+   "v": [
+    "Voy, oʻzbekdan ham ustasiz-ku!",
+    "Voy, oʻzbeklardan ham oʻtib ketibsiz-ku!"
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "necha pul?",
+   "ko": "얼마예요?",
+   "use": "값을 물을 때"
+  },
+  {
+   "uz": "Oxirgi narx.",
+   "ko": "마지막 가격이에요.",
+   "use": "더 못 깎는다고 할 때"
+  },
+  {
+   "uz": "ustiga … qoʻshing",
+   "ko": "덤으로 …을 넣어 주세요",
+   "use": "덤을 달라고 할 때"
+  }
+ ]
+}

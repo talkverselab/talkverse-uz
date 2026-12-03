@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_11",
+ "b": "Shahzod",
+ "title": "요즘 왜 이렇게 웃어",
+ "scene": "카페. 친구가 계속 휴대폰을 보며 웃는다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Shahzod, nega bunaqa jilmayib yuribsan?",
+   "ko": "샤흐조드, 왜 그렇게 실실 웃고 다녀?",
+   "v": [
+    "Shahzod, nega buncha kulib yuribsan?",
+    "Shahzod, nega buncha jilmayapsan?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Menmi? Yoʻq, oddiy-ku.",
+   "ko": "내가? 아니, 평소랑 같은데.",
+   "v": [
+    "Menmi? Yoʻq, shunchaki.",
+    "Menmi? Yoʻq, hech nima yoʻq."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Telefoningga har daqiqa qarayapsan.",
+   "ko": "휴대폰을 1분마다 보고 있잖아.",
+   "v": [
+    "Telefoningga har soniyada qarayapsan.",
+    "Telefoningdan koʻzingni uzmayapsan."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Ish xabarini kutyapman, xolos.",
+   "ko": "업무 연락 기다리는 것뿐이야.",
+   "v": [
+    "Ishdan xabar kutyapman, xolos.",
+    "Ishdan xabar kelyapti, shunga."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ish xabariga yurakcha qoʻyilmaydi-ku.",
+   "ko": "업무 연락에 하트를 보내진 않잖아.",
+   "v": [
+    "Ish xabariga yurakcha yuborishmaydi-ku.",
+    "Ish xabariga yurakcha qoʻyishmaydi-ku."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Qayerdan koʻrding?! Mayli, tan olaman.",
+   "ko": "그걸 어떻게 봤어?! 그래, 인정할게.",
+   "v": [
+    "Qayerdan bilding?! Boʻldi, tan oldim.",
+    "Qayerdan koʻrding?! Mayli, topding."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Kim u? Men taniymanmi?",
+   "ko": "누군데? 내가 아는 사람이야?",
+   "v": [
+    "Kim u? Taniymanmi?",
+    "Kim u? Taniydigan odammi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Taniysan. Kursdagi Malika.",
+   "ko": "알아. 학원의 말리카.",
+   "v": [
+    "Taniysan. Kursdagi Malika.",
+    "Taniysan. Kursdagi Malika-da."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "…, xolos.",
+   "ko": "…일 뿐이야.",
+   "use": "별것 아니라고 둘러댈 때"
+  },
+  {
+   "uz": "Tan olaman.",
+   "ko": "인정할게.",
+   "use": "숨기던 걸 털어놓을 때"
+  },
+  {
+   "uz": "Qayerdan koʻrding?",
+   "ko": "어디서 봤어?",
+   "use": "들켜서 놀랄 때"
+  }
+ ]
+}

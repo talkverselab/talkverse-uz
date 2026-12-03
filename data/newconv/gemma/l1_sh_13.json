@@ -1,0 +1,97 @@
+{
+ "id": "l1_sh_13",
+ "b": "Bobur",
+ "title": "찻집에서 주문",
+ "scene": "동네 찻집. {name}이 젊은 종업원에게 주문한다.",
+ "turns": [
+  {
+   "s": "A",
+   "uz": "Kechirasiz, menyu bormi?",
+   "ko": "저기요, 메뉴 있어요?",
+   "v": [
+    "Kechirasiz, menyu bormi?",
+    "Uzr, menyu bormi?"
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bor, lekin bugun osh juda zoʻr chiqqan.",
+   "ko": "있어요, 근데 오늘 플롭이 정말 잘 됐어요.",
+   "v": [
+    "Bor, lekin bugun osh juda zo'r.",
+    "Bor, lekin bugun osh ajoyib chiqqan."
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Unda bitta osh. Salat ham.",
+   "ko": "그럼 플롭 하나요. 샐러드도요.",
+   "v": [
+    "Unda bitta osh va salat.",
+    "Unda bitta osh, salat ham bersangiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Achchiq-chuchukmi? Pomidor-piyozli.",
+   "ko": "아치크-추추크요? 토마토랑 양파 들어간 거.",
+   "v": [
+    "Achchiq-chuchukmi? Pomidor-piyozli?",
+    "Achchiq-chuchukmi? Pomidor-piyozlimi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Ha, oʻsha. Choy ham bering, koʻk choy.",
+   "ko": "네, 그거요. 차도 주세요, 녹차로요.",
+   "v": [
+    "Ha, o'sha. Ko'k choy ham bering.",
+    "Ha, o'sha. Bitta ko'k choy ham bersangiz."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Bir choynakmi? Non ham olib kelaymi?",
+   "ko": "한 주전자요? 빵도 가져다 드릴까요?",
+   "v": [
+    "Bir choynakmi? Non ham olib kelaymi?",
+    "Choynakmi? Non ham kerakmi?"
+   ]
+  },
+  {
+   "s": "A",
+   "uz": "Albatta, nonsiz ovqat boʻlmaydi-ku.",
+   "ko": "당연하죠, 빵 없이 밥이 되나요.",
+   "v": [
+    "Albatta, nonsiz bo'lmaydi-ku.",
+    "Albatta, nonsiz ovqat bo'lmaydi-ku."
+   ]
+  },
+  {
+   "s": "B",
+   "uz": "Toʻgʻri aytasiz! Siz allaqachon oʻzbek boʻlib qolibsiz.",
+   "ko": "맞는 말씀! 벌써 우즈베크 사람 다 되셨네요.",
+   "v": [
+    "To'g'ri! Siz o'zbek bo'lib qolibsiz.",
+    "To'ppa-to'g'ri! Haqiqiy o'zbek bo'lib qolibsiz."
+   ]
+  }
+ ],
+ "expr": [
+  {
+   "uz": "… zoʻr chiqqan",
+   "ko": "…이 아주 잘 됐어요",
+   "use": "오늘 음식이 특히 맛있다고 권할 때"
+  },
+  {
+   "uz": "… olib kelaymi?",
+   "ko": "…을 가져다 드릴까요?",
+   "use": "손님에게 권할 때"
+  },
+  {
+   "uz": "… boʻlib qolibsiz",
+   "ko": "…이 다 되셨네요",
+   "use": "상대가 어느새 달라졌을 때"
+  }
+ ]
+}
