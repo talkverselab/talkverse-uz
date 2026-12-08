@@ -1,3 +1,4 @@
+import '../account/locks.dart';
 import '../core/scope.dart';
 import '../services/achievements.dart';
 import 'dart:async';
@@ -119,7 +120,8 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
       try {
         final list = repos[rk] ??= await repo.load();
         final d = list.where((x) => x.ref == id).firstOrNull;
-        if (d != null && d.lines.isNotEmpty) items.add(_EpItem(k, d, await SpeakMedals.rates(k)));
+        // 잠긴 편(이용권)은 열어만 봐도 마지막 편으로 남는다 — 말하기 세트에는 넣지 않는다
+        if (d != null && d.lines.isNotEmpty && !Locks.episode(repo, d)) items.add(_EpItem(k, d, await SpeakMedals.rates(k)));
       } catch (_) {}
     }
     items.sort((a, b) => a.ep.cliff != b.ep.cliff ? a.ep.cliff.compareTo(b.ep.cliff) : a.ep.title.compareTo(b.ep.title));

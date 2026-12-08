@@ -62,6 +62,8 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     final d = widget.dialogue;
     return Scaffold(
       backgroundColor: AppTheme.washed,
+      // 이름 창의 키보드가 올라와도 리더를 줄이지 않는다(줄이면 장면 칸·스크립트가 넘쳤다)
+      resizeToAvoidBottomInset: false,
       body: SafeArea(
         bottom: false,
         child: Column(children: [
@@ -78,6 +80,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
                   Text('${widget.repository.label} · ${d.topic} · ${d.id}', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                 ]),
               ),
+              if (!Locks.episode(widget.repository, widget.dialogue))
               IconButton(
                 key: const ValueKey('episode-flashcard'),
                 tooltip: UiLang.tr('플래시카드'),
