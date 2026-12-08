@@ -577,7 +577,8 @@
 "이 기기에는 우즈베크어 음성이 없어 소리를 낼 수 없어요. 글과 뜻으로 익혀 주세요.": "Dit apparaat heeft geen Oezbeekse stem, dus er kan geen geluid worden afgespeeld. Leer met de tekst en de betekenis.",
 "우즈베크어": "Oezbeeks",
 "한국어 → 우즈베크어로 말해보기": "Van betekenis → zeg het in het Oezbeeks",
-"음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Spraakherkenning is niet beschikbaar. Controleer de microfoontoegang en of spraakherkenning (Oezbeeks) op het apparaat is geïnstalleerd."
+"음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Spraakherkenning is niet beschikbaar. Controleer de microfoontoegang en of spraakherkenning (Oezbeeks) op het apparaat is geïnstalleerd.",
+"회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)": "Alle dialogen — ook nieuwe zodra ze verschijnen (gratis: de helft van L1)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

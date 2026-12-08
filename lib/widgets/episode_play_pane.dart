@@ -189,7 +189,7 @@ class _Script extends StatelessWidget {
           const SizedBox(width: 6),
           const Text('대화 스크립트', style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppTheme.ink)),
           const Spacer(),
-          Text('${d.lines.length}줄 · ${AppPrefs.label}', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppTheme.muted)),
+          Text('${d.lines.length}줄', style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppTheme.muted)),
         ]),
       ),
       Expanded(

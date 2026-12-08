@@ -577,7 +577,8 @@
 "이 기기에는 우즈베크어 음성이 없어 소리를 낼 수 없어요. 글과 뜻으로 익혀 주세요.": "Walang boses na Uzbek ang device na ito, kaya hindi makapagpatugtog ng audio. Mag-aral gamit ang teksto at kahulugan.",
 "우즈베크어": "Uzbek",
 "한국어 → 우즈베크어로 말해보기": "Kahulugan → sabihin sa Uzbek",
-"음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Hindi magamit ang speech recognition. Pakisuri ang pahintulot sa mikropono at kung naka-install ang speech recognition (Uzbek) sa device."
+"음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Hindi magamit ang speech recognition. Pakisuri ang pahintulot sa mikropono at kung naka-install ang speech recognition (Uzbek) sa device.",
+"회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)": "Lahat ng diyalogo — pati mga bago kapag dumating (libre: kalahati ng L1)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

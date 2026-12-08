@@ -17,13 +17,14 @@ class LoginScreen extends StatelessWidget {
       ));
       return;
     }
-    Navigator.of(context).pushReplacement(
+    Navigator.of(context).pushAndRemoveUntil(
       PageRouteBuilder<void>(
         transitionDuration: const Duration(milliseconds: 600),
         pageBuilder: (context, a, secondary) => const HomeShellScreen(),
         transitionsBuilder: (context, a, secondary, child) =>
             FadeTransition(opacity: a, child: child),
       ),
+      (_) => false,
     );
   }
 

@@ -24,7 +24,7 @@ Future<void> showLearnerSetupDialog(BuildContext context) async {
       builder: (ctx, setS) => AlertDialog(
         backgroundColor: AppTheme.paper,
         title: const Text('회화 속 「나」 이름', style: TextStyle(fontSize: 17, fontWeight: FontWeight.w900, color: AppTheme.ink)),
-        content: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
+        content: SingleChildScrollView(child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           const Text('대사에서 내 이름이 나오는 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.', style: TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.4)),
           const SizedBox(height: 12),
           TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: UiLang.tr('이름 (예: Alex, Stella)'), counterText: '')),
@@ -37,7 +37,7 @@ Future<void> showLearnerSetupDialog(BuildContext context) async {
           ),
           const SizedBox(height: 4),
           const Text('성별 = 회화 그림 속 「나」', style: TextStyle(fontSize: 11, color: AppTheme.muted)),
-        ]),
+        ])),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('나중에')),
           FilledButton(

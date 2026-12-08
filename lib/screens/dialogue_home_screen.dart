@@ -345,7 +345,7 @@ class DialogueDomainScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppTheme.washed,
-      appBar: _bar(context, '${domainEmoji(domain)} ${domainLabel(domain)}'.trim(), sub: level.title),
+      appBar: _bar(context, '${domainEmoji(domain)} ${UiLang.tr(domainLabel(domain))}'.trim(), sub: level.title),
       body: ValueListenableBuilder<Dialect>(
         valueListenable: AppPrefs.dialectNotifier,
         builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
@@ -376,7 +376,7 @@ class DialogueDomainScreen extends StatelessWidget {
                         onTap: () => openFull(context, (_) => EpisodeScreen(dialogue: d, repository: repo, emoji: TodayCut.emojiOf(repo))),
                         leading: Text(TodayCut.emojiOf(repo), style: const TextStyle(fontSize: 22)),
                         title: Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppTheme.ink)),
-                        subtitle: Text(d.scene.isNotEmpty ? d.scene : d.lines.first.vi,
+                        subtitle: Text(AppPrefs.fill(d.scene.isNotEmpty ? d.scene : d.lines.first.vi),
                             maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted, height: 1.3)),
                         trailing: Locks.episode(repo, d)
                             ? const Icon(Icons.lock_rounded, color: AppTheme.muted)

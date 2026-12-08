@@ -74,9 +74,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const Text('이용권 선택', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppTheme.ink)),
                   const SizedBox(height: 10),
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
-                  _row('L1~L4 회화 전체(무료는 L1 절반·L2~L4 다섯 편씩)'),
-                  _row('언어교류앱 채팅 50편 · 플러팅 팩'),
-                  _row('언어감각 익히기 S6 이상'),
+                  // 우즈베크어는 지금 L1 회화뿐 — 베트남어 앱의 채팅·플러팅 팩·언어감각 줄은 뺐다(심사 준비 12-08)
+                  _row('회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)'),
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),
