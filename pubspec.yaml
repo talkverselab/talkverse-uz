@@ -1,7 +1,7 @@
 name: uz_app
 description: "Talkverse — 언어 학습 앱 (uz 빌드, vi 기반 초기 복제)"
 publish_to: 'none'
-version: 0.1.0+4
+version: 0.1.0+5
 
 environment:
   sdk: ^3.11.5
@@ -87,8 +87,6 @@ flutter:
   assets:
     # 콘텐츠 데이터 (JSON 직접 로딩)
     - assets/data/alphabet/
-    - assets/audio/alpha/south/
-    - assets/audio/alpha/north/
     - assets/images/ipa/
     - assets/images/sagittal/
     - assets/data/sentences/
@@ -112,10 +110,6 @@ flutter:
     - assets/data/opi/
     - assets/data/map_places.json
     # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee. R1=여성, R2 챗=A(anh)남성·B(em)여성.
-    - assets/audio/
-    - assets/audio/north/female/
-    - assets/audio/south/female/
-    - assets/audio/south/male/
     # 브랜딩 이미지 / 아이콘
     - assets/images/
     - assets/icon/
