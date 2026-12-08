@@ -1,3 +1,4 @@
+import '../core/scope.dart';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -169,6 +170,7 @@ class Achieve {
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', '$lv 회화', dn(lv), tt(lv), '편'),
       AchArea('cliff', '⛰️', '절벽 단어', cliffUnits.clamp(0, cliffAll), cliffAll, '묶음'),
     ];
+    areas.removeWhere((a) => !Scope.shows(a.key));
     bool has(String k) => areas.any((a) => a.key == k && a.complete);
     final badges = [
       AchBadge('alpha1', '🔡', '낯선 글자 7개', '글자와 발음 1단계를 모두 듣기', step1.isNotEmpty && alphaSeen.containsAll(step1)),
@@ -198,6 +200,7 @@ class Achieve {
       AchBadge('streak30', '🌟', '30일 연속', '30일 이어서 공부하기', streak >= 30),
       AchBadge('all', '👑', '우즈베크어 유니버스', '모든 갈래를 100% 채우기', areas.every((a) => a.complete)),
     ];
+    badges.removeWhere((b) => !Scope.badgeShows(b.id));
     return AchSnapshot(areas, badges, streak, days.length);
   }
 }

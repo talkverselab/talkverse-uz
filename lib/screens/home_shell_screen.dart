@@ -23,6 +23,7 @@ import 'sense_course_screen.dart';
 import 'word_quiz_screen.dart';
 import 'word_freq_screen.dart';
 import '../core/embed_env.dart';
+import '../core/scope.dart';
 
 /// 메인 — 일본어앱(main_screen)과 같은 구조(사용자 지시 2026-11-25 「일본어 앱처럼 수정」).
 /// 탭 4개: 배우기(정규과정·기초·커리큘럼·회화·단어) · 복습(문장 카드·퀴즈) · 탐색(동네 지도·단어·발음) · 설정 및 프로필.
@@ -42,7 +43,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   static const _tabs = [
     (Icons.menu_book_outlined, Icons.menu_book, '배우기'),
     (Icons.style_outlined, Icons.style, '복습'),
-    (Icons.explore_outlined, Icons.explore, '탐색'),
     (Icons.emoji_events_outlined, Icons.emoji_events, '달성률'),
     (Icons.person_outline, Icons.person, '설정 및 프로필'),
   ];
@@ -106,7 +106,6 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
       children: [
         Builder(builder: _learn),
         Builder(builder: _review),
-        Builder(builder: _explore),
         const AchievementPane(),
         Builder(builder: _me),
       ],
@@ -173,46 +172,50 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                       label: Text(t.$3),
                     ),
                 ],
-                trailing: Expanded(
-                  child: Align(
-                    alignment: Alignment.bottomCenter,
-                    child: Padding(
-                      padding: const EdgeInsets.only(bottom: 16),
-                      child: Builder(
-                        builder: (context) => InkWell(
-                          borderRadius: BorderRadius.circular(8),
-                          onTap: () =>
-                              openPane(context, (_) => const AboutScreen()),
-                          child: const Padding(
-                            padding: EdgeInsets.symmetric(
-                              horizontal: 8,
-                              vertical: 6,
-                            ),
-                            child: Column(
-                              mainAxisSize: MainAxisSize.min,
-                              children: [
-                                Icon(
-                                  Icons.info_outline,
-                                  color: AppTheme.muted,
-                                  size: 22,
+                trailing: !Scope.shows('about')
+                    ? null
+                    : Expanded(
+                        child: Align(
+                          alignment: Alignment.bottomCenter,
+                          child: Padding(
+                            padding: const EdgeInsets.only(bottom: 16),
+                            child: Builder(
+                              builder: (context) => InkWell(
+                                borderRadius: BorderRadius.circular(8),
+                                onTap: () => openPane(
+                                  context,
+                                  (_) => const AboutScreen(),
                                 ),
-                                SizedBox(height: 4),
-                                Text(
-                                  '앱 소개',
-                                  style: TextStyle(
-                                    color: AppTheme.muted,
-                                    fontSize: 11,
-                                    fontWeight: FontWeight.w600,
+                                child: const Padding(
+                                  padding: EdgeInsets.symmetric(
+                                    horizontal: 8,
+                                    vertical: 6,
+                                  ),
+                                  child: Column(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      Icon(
+                                        Icons.info_outline,
+                                        color: AppTheme.muted,
+                                        size: 22,
+                                      ),
+                                      SizedBox(height: 4),
+                                      Text(
+                                        '앱 소개',
+                                        style: TextStyle(
+                                          color: AppTheme.muted,
+                                          fontSize: 11,
+                                          fontWeight: FontWeight.w600,
+                                        ),
+                                      ),
+                                    ],
                                   ),
                                 ),
-                              ],
+                              ),
                             ),
                           ),
                         ),
                       ),
-                    ),
-                  ),
-                ),
               ),
               const VerticalDivider(
                 width: 1,
@@ -329,7 +332,9 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                   ),
                 ),
                 if (ach != null)
-                  AchBuilder(builder: (context, s) => AchRing(s?.area(ach), size: 34))
+                  AchBuilder(
+                    builder: (context, s) => AchRing(s?.area(ach), size: 34),
+                  )
                 else
                   const Icon(
                     Icons.chevron_right,
@@ -369,7 +374,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Xin chào!',
+                    'Salom!',
                     style: TextStyle(
                       color: AppTheme.ink,
                       fontSize: 24,
@@ -389,30 +394,34 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 ],
               ),
             ),
-            AchSummaryCard(onTap: () => setState(() => _tab = 3)),
+            AchSummaryCard(onTap: () => setState(() => _tab = 2)),
             // 정규과정(사용자 2026-12-02): 언어감각 익히기 → L0~L4 를 차례로 → 절벽 단어
             _sec('정규과정'),
-            _row(
-              context,
-              '🧠',
-              AppTheme.sky,
-              '언어감각 익히기',
-              '매일 읽으세요',
-              (_) => const SenseCourseScreen(),
-              key: const ValueKey('home-sense'),
-              ach: 'sense',
-            ),
-            _row(
-              context,
-              '🗣️',
-              AppTheme.green,
-              'L0 · 화자들이 가장 많이 쓰는 문장',
-              '자주 쓰는 문장 · 상황별 묶음 · 누적 복습',
-              (_) => const L0CourseScreen(),
-              key: const ValueKey('home-l0'),
-              ach: 'l0',
-            ),
-            for (final lv in DialogueLevel.all)
+            if (Scope.shows('sense'))
+              _row(
+                context,
+                '🧠',
+                AppTheme.sky,
+                '언어감각 익히기',
+                '매일 읽으세요',
+                (_) => const SenseCourseScreen(),
+                key: const ValueKey('home-sense'),
+                ach: 'sense',
+              ),
+            if (Scope.shows('l0'))
+              _row(
+                context,
+                '🗣️',
+                AppTheme.green,
+                'L0 · 화자들이 가장 많이 쓰는 문장',
+                '자주 쓰는 문장 · 상황별 묶음 · 누적 복습',
+                (_) => const L0CourseScreen(),
+                key: const ValueKey('home-l0'),
+                ach: 'l0',
+              ),
+            for (final lv in DialogueLevel.all.where(
+              (l) => Scope.levels.contains(l.code),
+            ))
               _row(
                 context,
                 lv.emoji,
@@ -423,36 +432,39 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
                 key: ValueKey('home-${lv.code}'),
                 ach: 'dlg_${lv.code}',
               ),
-            _row(
-              context,
-              '⛰️',
-              AppTheme.orange,
-              '절벽 단어 L0~L4',
-              '자주 쓰는 낱말 2,888개 · 20어 단원 · 그림 카드',
-              (_) => const WordFreqScreen(),
-              key: const ValueKey('home-cliff-words'),
-              ach: 'cliff',
-            ),
-            _sec('기초'),
-            _row(
-              context,
-              '🔤',
-              AppTheme.blue,
-              '글자와 발음',
-              '문자와 성조부터',
-              (_) => const AlphabetScreen(),
-              ach: 'alpha',
-            ),
-            _row(
-              context,
-              '⌨️',
-              AppTheme.green2,
-              '키보드 연습',
-              '성조 넣는 법 · L0 문장 따라 쓰기',
-              (_) => const KeyboardPracticeScreen(),
-              key: const ValueKey('home-keyboard'),
-              ach: 'keyboard',
-            ),
+            if (Scope.shows('cliff'))
+              _row(
+                context,
+                '⛰️',
+                AppTheme.orange,
+                '절벽 단어 L0~L4',
+                '자주 쓰는 낱말 2,888개 · 20어 단원 · 그림 카드',
+                (_) => const WordFreqScreen(),
+                key: const ValueKey('home-cliff-words'),
+                ach: 'cliff',
+              ),
+            if (Scope.shows('alpha') || Scope.shows('keyboard')) _sec('기초'),
+            if (Scope.shows('alpha'))
+              _row(
+                context,
+                '🔤',
+                AppTheme.blue,
+                '글자와 발음',
+                '문자와 성조부터',
+                (_) => const AlphabetScreen(),
+                ach: 'alpha',
+              ),
+            if (Scope.shows('keyboard'))
+              _row(
+                context,
+                '⌨️',
+                AppTheme.green2,
+                '키보드 연습',
+                '성조 넣는 법 · L0 문장 따라 쓰기',
+                (_) => const KeyboardPracticeScreen(),
+                key: const ValueKey('home-keyboard'),
+                ach: 'keyboard',
+              ),
           ],
         ),
       ],
@@ -464,8 +476,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
   Widget _review(BuildContext context) => ListView(
     padding: _pad(context),
     children: [
-      _sec('오늘의 한마디'),
-      _hero(),
+      if (Scope.shows('flash')) ...[_sec('오늘의 한마디'), _hero()],
       _sec('복습'),
       _row(
         context,
@@ -477,28 +488,31 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
         full: true,
         key: const ValueKey('home-speaking'),
       ),
-      _row(
-        context,
-        '📝',
-        AppTheme.purple,
-        '단어 퀴즈',
-        '3단계 · 뜻·성조 4지선다 10문제',
-        (_) => const WordQuizHome(),
-      ),
-      _row(
-        context,
-        '🗂️',
-        AppTheme.pink,
-        '문장 카드',
-        '카페·칭찬·약속 문장 · 한글 보고 말하기',
-        (_) => const SceneFlashcardScreen(),
-        full: true,
-      ),
+      if (Scope.shows('quiz'))
+        _row(
+          context,
+          '📝',
+          AppTheme.purple,
+          '단어 퀴즈',
+          '3단계 · 뜻·성조 4지선다 10문제',
+          (_) => const WordQuizHome(),
+        ),
+      if (Scope.shows('scene'))
+        _row(
+          context,
+          '🗂️',
+          AppTheme.pink,
+          '문장 카드',
+          '카페·칭찬·약속 문장 · 한글 보고 말하기',
+          (_) => const SceneFlashcardScreen(),
+          full: true,
+        ),
     ],
   );
 
   // ───────────────────────── 탐색 ─────────────────────────
 
+  // ignore: unused_element
   Widget _explore(BuildContext context) => ListView(
     padding: _pad(context),
     children: [
@@ -641,16 +655,17 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           'Talkverse 언어 목록으로',
           onTap: Embed.onSwitchLanguage!,
         ),
-      ValueListenableBuilder<String>(
-        valueListenable: AppPrefs.selfAddr,
-        builder: (context, _, _) => _listRow(
-          '🙋',
-          AppTheme.green2,
-          '내 호칭',
-          '${selfAddrLabel()} — 탭해서 변경',
-          onTap: () => showSelfAddrDialog(context),
+      if (Scope.shows('addr'))
+        ValueListenableBuilder<String>(
+          valueListenable: AppPrefs.selfAddr,
+          builder: (context, _, _) => _listRow(
+            '🙋',
+            AppTheme.green2,
+            '내 호칭',
+            '${selfAddrLabel()} — 탭해서 변경',
+            onTap: () => showSelfAddrDialog(context),
+          ),
         ),
-      ),
       _listRow(
         '🌐',
         AppTheme.green2,
@@ -670,14 +685,16 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           onTap: AppPrefs.toggleShowRead,
         ),
       ),
-      _sec('정보'),
-      _listRow(
-        'ℹ️',
-        AppTheme.green,
-        '앱 소개',
-        '절벽구간 — 단어를 나누는 기준',
-        onTap: () => openPane(context, (_) => const AboutScreen()),
-      ),
+      if (Scope.shows('about')) ...[
+        _sec('정보'),
+        _listRow(
+          'ℹ️',
+          AppTheme.green,
+          '앱 소개',
+          '절벽구간 — 단어를 나누는 기준',
+          onTap: () => openPane(context, (_) => const AboutScreen()),
+        ),
+      ],
     ],
   );
 

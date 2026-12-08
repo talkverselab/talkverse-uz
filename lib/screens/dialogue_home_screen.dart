@@ -1,3 +1,4 @@
+import '../core/scope.dart';
 import 'dart:convert';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
@@ -281,8 +282,8 @@ class DialogueLevelScreen extends StatelessWidget {
                       child: Text('이 레벨은 남부판만 있어요.', style: TextStyle(color: AppTheme.muted, fontSize: 12)),
                     ),
                   // 레벨에 들어오면 먼저 동네 지도 — 장소 핀 = 주제(사용자 지시 2026-11-25 「레벨에 들어가면 도메인 지도가 나와야 해」)
-                  HomeMap(key: ValueKey('dlg-map-${level.code}'), repoKeys: level.mapRepos),
-                  const Padding(
+                  if (Scope.shows('map')) HomeMap(key: ValueKey('dlg-map-${level.code}'), repoKeys: level.mapRepos),
+                  if (Scope.shows('map')) const Padding(
                     padding: EdgeInsets.fromLTRB(4, 18, 4, 8),
                     child: Text('주제 목록으로 보기', style: TextStyle(color: AppTheme.muted, fontSize: 12.5, fontWeight: FontWeight.w700, letterSpacing: 0.5)),
                   ),

@@ -45,14 +45,14 @@ void main() {
       expect(t.takeException(), isNull);
       expect(find.text('배우기'), findsWidgets);
       expect(find.text('복습'), findsWidgets);
-      expect(find.text('탐색'), findsWidgets);
-      expect(find.byKey(const ValueKey('home-l0')), findsOneWidget);
-      expect(find.text('언어감각 익히기'), findsOneWidget);
-      expect(find.text('매일 읽으세요'), findsOneWidget);
-      // 정규과정 = 언어감각 → L0 → L1~L4 → 절벽 단어(사용자 12-02). 토크버스 커리큘럼·주제별 회화 줄은 없다
-      await t.scrollUntilVisible(find.byKey(const ValueKey('home-cliff-words')), 200, scrollable: find.byType(Scrollable).first);
-      for (final k in ['home-L1', 'home-L2', 'home-L3', 'home-L4']) {
-        expect(find.byKey(ValueKey(k), skipOffstage: false), findsOneWidget);
+      // 우즈베크어 자료가 없는 메뉴(탐색 탭·L0·언어감각·절벽 단어)는 숨기고, 회화는 편이 있는 L1 만(lib/core/scope.dart)
+      expect(find.text('탐색'), findsNothing);
+      expect(find.byKey(const ValueKey('home-l0')), findsNothing);
+      expect(find.text('언어감각 익히기'), findsNothing);
+      expect(find.byKey(const ValueKey('home-cliff-words'), skipOffstage: false), findsNothing);
+      expect(find.byKey(const ValueKey('home-L1'), skipOffstage: false), findsOneWidget);
+      for (final k in ['home-L2', 'home-L3', 'home-L4']) {
+        expect(find.byKey(ValueKey(k), skipOffstage: false), findsNothing);
       }
       expect(find.text('주제별 회화'), findsNothing);
       expect(find.text('토크버스 커리큘럼'), findsNothing);
@@ -83,7 +83,7 @@ void main() {
     await t.pump();
     await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 300)));
     await t.pump(const Duration(milliseconds: 500));
-    expect(find.byKey(const ValueKey('dlg-map-L1')), findsOneWidget); // 레벨에 들어오면 도메인 지도가 먼저
+    expect(find.byKey(const ValueKey('dlg-map-L1')), findsNothing); // 지도는 베트남어 동네라 숨김
     await t.scrollUntilVisible(find.byKey(const ValueKey('dlg-domain-friends')), 300, scrollable: find.byType(Scrollable).first);
     expect(find.text('친구·문화'), findsWidgets);
     await t.tap(find.byKey(const ValueKey('dlg-domain-friends')));
