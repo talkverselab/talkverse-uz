@@ -79,3 +79,7 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 - 화면 찍기: `python3 tools/pane_shots.py <UDID> <폴더> integration_test/review_shots_test.dart` — 이 맥의 simctl 은 `screenshot` 에 `--display=1` 이 있어야 찍힌다(없으면 Invalid argument). 결과는 `~/talkverse/READY/shots/uz/`(커밋 안 함), 찍기 전 `READY/shots/.lock` 을 mkdir 로 잡고 끝나면 rmdir.
 - 딸 수 없는 배지는 편 수에 맞춰 숨김(achievements.dart), 잠긴 편은 말하기 세트에서 뺌.
 - 남은 것: 이용권 화면의 스토어 상품은 실기기·상품 등록 뒤 확인. L2 이상 회화·음성·L0 내용은 지시가 있을 때.
+
+## 12-08 iOS 첫 업로드
+- 번들 ID com.talkverse.uz 포털 등록, App Store Connect 앱 레코드는 사용자가 만듦. 첫 업로드 = 0.1.0 (2612081447), 커밋 92fd288 — `bash tools/ios_release.sh`. `--no-build` 로 올리면 끝줄에 찍히는 빌드 번호는 그때 시각이라 실제 번호(아카이브 것)와 다르다.
+- 남은 것(사용자): TestFlight 내부 테스트 그룹에 본인 추가.
