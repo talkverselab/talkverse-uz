@@ -72,3 +72,10 @@ _2026-12-03 사용자 지시 「베트남어 최신 빌드 가져와서 빌드�
 - **2026-12-04 화면 문구 번역표·뜻풀이 20개 언어(uk NOTICES 12-04)**: ① 번역표 반영 끝(고친 표·vi 채움까지, `MENU_DONE.tsv`). ② L1 회화·단계 이름 뜻풀이 335문장을 20개 언어로 번역(Sonnet 하위 에이전트 2개, 원어민 검수 없음) → `data/i18n/content_tr/` → 서버 `script/uz/i18n_content/` 올림. 서버 원고 rev 4.
 - **중지(2026-12-04 uk 전달, 사용자 「지금 에이전트만 마무리하고 추가 작업은 중지.... 토큰 없음」)** — 다시 시작은 사용자가 말할 때. 남은 것: 빌드 3(번호 올림) → Zealot → `BUILD_DONE.tsv`·`TR_DONE.tsv` 한 줄 → uk 에 알림 → 진행률 페이지 갱신. 낱말 뜻풀이는 우즈베크어 낱말 자료가 아직 없어 대상이 없었다(남은 베트남어 자료는 옮기지 않음).
 - 새 회화 이어 쓸 때: NOTICES 12-03 밤 「젬마 바꿔쓰기를 그만둔다 — 새 본문은 Claude 밑글 그대로」를 먼저 읽는다(위의 L2 바꿔쓰기 09~30 계획보다 이것이 새 지시).
+
+## 12-08 심사 화면·빌드 7
+- 빌드 7(d4f0699) Zealot https://apps.talkverse.uk/op1L2/1017, BUILD_DONE.tsv 기록.
+- 첫 실행 = (내려받기 →) 화면 언어 → 홈. 스플래시·로그인 화면은 없앰(`lib/screens/start_screen.dart`), 로그인은 「설정 및 프로필」에서만.
+- 화면 찍기: `python3 tools/pane_shots.py <UDID> <폴더> integration_test/review_shots_test.dart` — 이 맥의 simctl 은 `screenshot` 에 `--display=1` 이 있어야 찍힌다(없으면 Invalid argument). 결과는 `~/talkverse/READY/shots/uz/`(커밋 안 함), 찍기 전 `READY/shots/.lock` 을 mkdir 로 잡고 끝나면 rmdir.
+- 딸 수 없는 배지는 편 수에 맞춰 숨김(achievements.dart), 잠긴 편은 말하기 세트에서 뺌.
+- 남은 것: 이용권 화면의 스토어 상품은 실기기·상품 등록 뒤 확인. L2 이상 회화·음성·L0 내용은 지시가 있을 때.
