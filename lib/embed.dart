@@ -15,7 +15,7 @@ import 'core/app_prefs.dart';
 import 'core/embed_env.dart';
 import 'core/theme.dart';
 import 'data/repositories/dialogue_repository.dart';
-import 'screens/splash_screen.dart';
+import 'screens/start_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/content_sync.dart';
 import 'services/script_sync.dart';
@@ -83,7 +83,7 @@ class TalkverseApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // 화면 언어가 바뀌면 앱을 처음(스플래시)부터 다시 그린다 — const 화면까지 새 언어로 나오게
+    // 화면 언어가 바뀌면 앱을 처음부터 다시 그린다 — const 화면까지 새 언어로 나오게
     return ValueListenableBuilder<String>(
       valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
@@ -93,8 +93,8 @@ class TalkverseApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         themeMode: ThemeMode.light,
-        // 흐름: 스플래시 → 로그인 → (처음이면 화면 언어) → 홈(daydream 셸)
-        home: syncFirst ? const SyncScreen(next: SplashScreen()) : const SplashScreen(),
+        // 흐름: (처음이면) 내려받기 → 화면 언어 → 홈. 로그인은 프로필에서만(12-08 전 언어 공통)
+        home: syncFirst ? const SyncScreen(next: StartScreen()) : const StartScreen(),
       ),
     );
   }
