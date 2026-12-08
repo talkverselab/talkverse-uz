@@ -1,5 +1,8 @@
 import 'package:audioplayers/audioplayers.dart';
+import 'package:flutter/material.dart' hide Text;
 import 'package:flutter_tts/flutter_tts.dart';
+
+import 'tr_text.dart';
 
 import 'app_prefs.dart';
 import '../core/embed_env.dart';
@@ -33,12 +36,32 @@ class SpeechService {
     return s;
   }
 
-  Future<void> _initTts() async {
-    if (_ttsReady) return;
-    await _tts.setLanguage('uz-UZ');
-    await _tts.setSpeechRate(0.45);
-    await _tts.setPitch(1.0);
-    _ttsReady = true;
+  /// 기기에 우즈베크어 음성이 있는지(없으면 다른 언어 음성으로 엉뚱하게 읽으므로 소리를 내지 않고 알린다).
+  bool _ttsOk = true;
+
+  static const noVoice = '이 기기에는 우즈베크어 음성이 없어 소리를 낼 수 없어요. 글과 뜻으로 익혀 주세요.';
+
+  Future<bool> _initTts() async {
+    if (!_ttsReady) {
+      try {
+        final ok = await _tts.isLanguageAvailable('uz-UZ');
+        _ttsOk = ok == true || ok == 1;
+      } catch (_) {
+        _ttsOk = true;
+      }
+      if (_ttsOk) {
+        await _tts.setLanguage('uz-UZ');
+        await _tts.setSpeechRate(0.45);
+        await _tts.setPitch(1.0);
+      }
+      _ttsReady = true;
+    }
+    if (!_ttsOk) {
+      AppPrefs.messengerKey.currentState
+        ?..hideCurrentSnackBar()
+        ..showSnackBar(const SnackBar(content: Text(noVoice)));
+    }
+    return _ttsOk;
   }
 
   Future<bool> _hasAsset(String fullPath) async {
@@ -68,7 +91,7 @@ class SpeechService {
         return;
       }
     }
-    await _initTts();
+    if (!await _initTts()) return;
     await _tts.stop();
     await _tts.speak(vi);
   }
@@ -95,7 +118,10 @@ class SpeechService {
         return;
       }
     }
-    await _initTts();
+    if (!await _initTts()) {
+      await Future<void>.delayed(const Duration(milliseconds: 600)); // 차례 재생이 몰아치지 않게
+      return;
+    }
     await _tts.stop();
     await _tts.setSpeechRate(0.45 * rate);
     await _tts.awaitSpeakCompletion(true);

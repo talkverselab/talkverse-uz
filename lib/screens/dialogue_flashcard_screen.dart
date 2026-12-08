@@ -215,7 +215,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Text('한국어 → 베트남어로 말해보기',
+              const Text('한국어 → 우즈베크어로 말해보기',
                   style: TextStyle(
                       color: AppTheme.muted,
                       fontSize: 13,

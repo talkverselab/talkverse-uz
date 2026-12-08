@@ -1,3 +1,4 @@
+import '../core/scope.dart';
 import '../services/achievements.dart';
 import 'dart:async';
 
@@ -187,6 +188,7 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                     child: Text('아직 학습한 회화가 없습니다. 회화를 끝까지 들으면 여기에 그 회화의 세트가 생깁니다.',
                         textAlign: TextAlign.center, style: TextStyle(color: AppTheme.muted, height: 1.5)),
                   ),
+                  if (Scope.shows('l0')) // 예시 10문장은 베트남어 문장이라 숨김
                   _tile(
                     key: const ValueKey('speak-sample'),
                     emoji: '🎙',
@@ -337,7 +339,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       if (!mounted) return;
       setState(() {
         _phase = _Phase.error;
-        _error = '음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(베트남어) 설치를 확인해 주세요.';
+        _error = '음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.';
       });
       return;
     }

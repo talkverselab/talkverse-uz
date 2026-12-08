@@ -1,7 +1,7 @@
 name: uz_app
 description: "Talkverse — 언어 학습 앱 (uz 빌드, vi 기반 초기 복제)"
 publish_to: 'none'
-version: 0.1.0+3
+version: 0.1.0+4
 
 environment:
   sdk: ^3.11.5

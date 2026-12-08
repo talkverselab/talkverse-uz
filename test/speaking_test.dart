@@ -28,11 +28,11 @@ void main() {
     expect(SpeakMedals.master(await SpeakMedals.rates('t')), isTrue);
   });
 
-  testWidgets('학습한 회화가 없으면 안내와 예시 10문장', (t) async {
+  testWidgets('학습한 회화가 없으면 안내만(예시 10문장은 베트남어라 숨김)', (t) async {
     SharedPreferences.setMockInitialValues({});
     await t.pumpWidget(const MaterialApp(home: SpeakingPracticeScreen()));
     await t.pumpAndSettle();
-    expect(find.text('예시 10문장'), findsOneWidget);
+    expect(find.text('예시 10문장'), findsNothing);
     expect(find.text('3초'), findsOneWidget);
   });
 }

@@ -573,7 +573,11 @@
 "💬 이 장면 핵심 표현": "💬 Mẫu câu chính của cảnh này",
 "💬 이 편의 핵심 표현": "💬 Mẫu câu chính của tập này",
 "😊 일주일 안에 돌아왔어요. 다시 온 게 제일 잘한 거예요!": "😊 Bạn đã quay lại trong vòng một tuần. Quay lại là điều tuyệt nhất!",
-"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bạn đã quay lại! Chỉ cần quay lại thôi đã giỏi lắm rồi."
+"🤗 다시 돌아왔어요! 돌아온 것만으로 충분히 잘했어요.": "🤗 Bạn đã quay lại! Chỉ cần quay lại thôi đã giỏi lắm rồi.",
+"이 기기에는 우즈베크어 음성이 없어 소리를 낼 수 없어요. 글과 뜻으로 익혀 주세요.": "Thiết bị này không có giọng đọc tiếng Uzbek nên không phát được âm thanh. Hãy học qua chữ và nghĩa nhé.",
+"우즈베크어": "Tiếng Uzbek",
+"한국어 → 우즈베크어로 말해보기": "Nhìn nghĩa → thử nói bằng tiếng Uzbek",
+"음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Không dùng được nhận dạng giọng nói. Vui lòng kiểm tra quyền micrô và việc cài nhận dạng giọng nói (tiếng Uzbek) trên thiết bị."
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
