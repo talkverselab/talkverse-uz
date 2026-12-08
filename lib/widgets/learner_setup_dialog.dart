@@ -29,14 +29,15 @@ Future<void> showLearnerSetupDialog(BuildContext context) async {
           const SizedBox(height: 12),
           TextField(controller: c, maxLength: 20, autofocus: true, decoration: InputDecoration(hintText: UiLang.tr('이름 (예: Alex, Stella)'), counterText: '')),
           const SizedBox(height: 10),
+          // 성별 안내는 남/여 위로(아래에 두면 키보드에 가려졌다 — uk 리뷰 12-08)
+          const Text('성별 = 회화 그림 속 「나」', style: TextStyle(fontSize: 11, color: AppTheme.muted)),
+          const SizedBox(height: 4),
           SegmentedButton<String>(
             segments: const [ButtonSegment(value: 'male', label: Text('남')), ButtonSegment(value: 'female', label: Text('여'))],
             selected: {gender},
             onSelectionChanged: (s) => setS(() => gender = s.first),
             style: SegmentedButton.styleFrom(selectedBackgroundColor: AppTheme.langVi.withValues(alpha: 0.15), selectedForegroundColor: AppTheme.langVi),
           ),
-          const SizedBox(height: 4),
-          const Text('성별 = 회화 그림 속 「나」', style: TextStyle(fontSize: 11, color: AppTheme.muted)),
         ])),
         actions: [
           TextButton(onPressed: () => Navigator.pop(ctx, false), child: const Text('나중에')),

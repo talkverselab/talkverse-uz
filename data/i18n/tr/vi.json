@@ -578,7 +578,8 @@
 "우즈베크어": "Tiếng Uzbek",
 "한국어 → 우즈베크어로 말해보기": "Nhìn nghĩa → thử nói bằng tiếng Uzbek",
 "음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Không dùng được nhận dạng giọng nói. Vui lòng kiểm tra quyền micrô và việc cài nhận dạng giọng nói (tiếng Uzbek) trên thiết bị.",
-"회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)": "Toàn bộ hội thoại — cả bài mới khi được thêm (miễn phí: một nửa L1)"
+"회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)": "Toàn bộ hội thoại — cả bài mới khi được thêm (miễn phí: một nửa L1)",
+"로그인 없이 시작": "Bắt đầu mà không đăng nhập"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",

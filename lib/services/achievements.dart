@@ -201,6 +201,9 @@ class Achieve {
       AchBadge('all', '👑', '우즈베크어 유니버스', '모든 갈래를 100% 채우기', areas.every((a) => a.complete)),
     ];
     badges.removeWhere((b) => !Scope.badgeShows(b.id));
+    // 지금 들어 있는 회화로는 딸 수 없는 배지는 숨긴다(uk 리뷰 12-08 — 회화 20편인데 「회화 50편」). 편이 늘면 저절로 보인다.
+    const dlgNeed = {'dlg10': 10, 'dlg50': 50}, speakNeed = {'speak10': 10, 'speak30': 30};
+    badges.removeWhere((b) => (dlgNeed[b.id] ?? 0) > dlgAll || (speakNeed[b.id] ?? 0) > dlgAll * 3);
     return AchSnapshot(areas, badges, streak, days.length);
   }
 }

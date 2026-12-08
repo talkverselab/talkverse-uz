@@ -7,7 +7,10 @@ import '../account/account.dart';
 
 /// 로그인 — Talkverse 공용 계정. 서버에 설정된 제공자만 버튼으로 보인다(iOS 는 Apple 네이티브 항상).
 class AccountLoginScreen extends StatefulWidget {
-  const AccountLoginScreen({super.key});
+  /// start: 첫 실행 시작 화면(앱 이름 + 같은 로그인 단추 + 「로그인 없이 시작」) — uk 리뷰 12-08, 계정 화면과 단추를 맞춘다.
+  final bool start;
+  final VoidCallback? onEnter;
+  const AccountLoginScreen({super.key, this.start = false, this.onEnter});
   static Future<bool?> open(BuildContext context) =>
       Navigator.of(context, rootNavigator: true).push<bool>(MaterialPageRoute(builder: (_) => const AccountLoginScreen()));
   @override
@@ -38,7 +41,7 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
     setState(() { busy = p; error = null; });
     try {
       final ok = await Account.signIn(p);
-      if (ok && mounted) Navigator.pop(context, true);
+      if (ok && mounted) _done();
     } catch (e) {
       if (mounted) setState(() => error = '로그인하지 못했습니다. 잠시 후 다시 시도해 주세요.');
     } finally {
@@ -51,13 +54,15 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
     setState(() { busy = 'password'; error = null; });
     try {
       final ok = await Account.signInPassword(emailCtl.text, pwCtl.text);
-      if (ok && mounted) Navigator.pop(context, true);
+      if (ok && mounted) _done();
     } catch (e) {
       if (mounted) setState(() => error = '이메일 또는 비밀번호가 맞지 않습니다.');
     } finally {
       if (mounted) setState(() => busy = null);
     }
   }
+
+  void _done() => widget.start ? widget.onEnter?.call() : Navigator.pop(context, true);
 
   @override
   void dispose() {
@@ -68,7 +73,8 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text('로그인')),
+        backgroundColor: widget.start ? AppTheme.washed : null,
+        appBar: widget.start ? null : AppBar(title: Text('로그인')),
         body: SafeArea(
           child: Center(
             child: ConstrainedBox(
@@ -77,6 +83,14 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
                 padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
                 shrinkWrap: true,
                 children: [
+                  if (widget.start) ...[
+                    const Text('우즈베크어\n유니버스', textAlign: TextAlign.center,
+                        style: TextStyle(color: AppTheme.ink, fontSize: 40, height: 1.1, fontWeight: FontWeight.w800, letterSpacing: -1.6)),
+                    const SizedBox(height: 10),
+                    const Text('교과서 말고, 현지 또래의 말로.', textAlign: TextAlign.center,
+                        style: TextStyle(color: AppTheme.muted, fontSize: 15, fontWeight: FontWeight.w500)),
+                    const SizedBox(height: 36),
+                  ],
                   Text('Talkverse 계정',
                       textAlign: TextAlign.center, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800)),
                   const SizedBox(height: 10),
@@ -94,6 +108,15 @@ class _AccountLoginScreenState extends State<AccountLoginScreen> {
                   if (error != null) ...[
                     const SizedBox(height: 8),
                     Text(error!, textAlign: TextAlign.center, style: const TextStyle(color: Colors.redAccent, fontSize: 13)),
+                  ],
+                  if (widget.start) ...[
+                    const SizedBox(height: 6),
+                    FilledButton(
+                      key: const ValueKey('start-skip'),
+                      style: FilledButton.styleFrom(backgroundColor: AppTheme.ink, minimumSize: const Size.fromHeight(50), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10))),
+                      onPressed: busy != null ? null : widget.onEnter,
+                      child: Text('로그인 없이 시작', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700)),
+                    ),
                   ],
                   // 이메일 로그인 — App Store 심사자용 데모 계정 등 서버가 허용한 계정만(사용자 지시 2026-11-02). 항상 작게 둔다.
                   const SizedBox(height: 18),

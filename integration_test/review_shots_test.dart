@@ -55,11 +55,11 @@ void main() {
     await wait(t, 600);
     await shot(t, 'splash', 'ko');
     await wait(t, 2500);
-    await shot(t, 'login', 'ko');
-    await tap(t, find.text('Continue with Google'));
     await shot(t, 'ui_lang_pick', 'ko');
     await tap(t, find.text('한국어'));
     await tap(t, find.textContaining('OK'), ms: 3000);
+    await shot(t, 'login', 'ko');
+    await tap(t, find.byKey(const ValueKey('start-skip')), ms: 3000);
     await shot(t, 'home_learn', 'ko');
 
     // 회화 L1 → 주제 → 편 목록 → 편
@@ -102,7 +102,7 @@ void main() {
     // 영어 화면으로 같은 길
     await UiLang.set('en');
     await wait(t, 3500);
-    await tap(t, find.text('Continue with Google'), ms: 3000);
+    await tap(t, find.byKey(const ValueKey('start-skip')), ms: 3000);
     await shot(t, 'home_learn', 'en');
     await tap(t, find.byKey(const ValueKey('home-L1')));
     await tap(t, find.byKey(const ValueKey('dlg-domain-friends')));

@@ -578,7 +578,8 @@
 "우즈베크어": "Uzbek",
 "한국어 → 우즈베크어로 말해보기": "Kahulugan → sabihin sa Uzbek",
 "음성 인식을 쓸 수 없습니다. 마이크 권한과 기기의 음성 인식(우즈베크어) 설치를 확인해 주세요.": "Hindi magamit ang speech recognition. Pakisuri ang pahintulot sa mikropono at kung naka-install ang speech recognition (Uzbek) sa device.",
-"회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)": "Lahat ng diyalogo — pati mga bago kapag dumating (libre: kalahati ng L1)"
+"회화 전체 — 새 회화도 들어오는 대로(무료는 L1 절반)": "Lahat ng diyalogo — pati mga bago kapag dumating (libre: kalahati ng L1)",
+"로그인 없이 시작": "Magsimula nang hindi nagsa-sign in"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
