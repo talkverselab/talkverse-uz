@@ -162,6 +162,7 @@ class UiLang {
   }
 
   static bool _content = false;
+  static final _enOne = RegExp(r'(^|[^\d.,/])1 (episode|line|day|session|badge|question|word|month|year)s\b');
   static final _readingOnly = RegExp(r'''^[가-힣ㄱ-ㅎㅏ-ㅣ\s\d.,!?~…"'“”‘’()\-·/:]+$''');
 
   /// 화면에 그릴 글 — 번역하고, 번역 언어에서 한글만으로 된 글(한글 독음 등 번역이 없는 것)은 그리지 않는다.
@@ -189,6 +190,7 @@ class UiLang {
         final mm = re.firstMatch(ko);
         if (mm == null) continue;
         out = tpl.replaceAllMapped(RegExp('\u0001(\\d+)\u0002'), (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''));
+        if (code == 'en') out = out.replaceAllMapped(_enOne, (x) => '${x[1]}1 ${x[2]}'); // 「1 episodes」 → 1 episode(EN_SCREEN_CHECK 12-10)
         break;
       }
     }
