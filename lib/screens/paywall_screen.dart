@@ -36,6 +36,19 @@ class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
   bool _retrying = false;
 
+  @override
+  void initState() {
+    super.initState();
+    // 창을 열 때 상품을 아직 못 받았으면 지금 받는다(10초 제한) — 그동안만 돌림표, 실패하면 「다시 시도 / 닫기」
+    if (Purchase.products.value.isEmpty) _load();
+  }
+
+  Future<void> _load() async {
+    setState(() => _retrying = true);
+    await Purchase.reloadProducts();
+    if (mounted) setState(() => _retrying = false);
+  }
+
   static String title(Plan p) => p.exam ? '프로+OPI ${_span(p)} · OPI·OPIc 포함' : _span(p);
 
   static String _span(Plan p) => switch ((p.bundle, p.months)) {
@@ -82,23 +95,21 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const Text('우즈베크어', style: TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppTheme.muted)),
                   const SizedBox(height: 6),
                   // 가격은 스토어에서 받은 상품만(코드에 원화를 두지 않음). 하나도 못 받으면 다시 시도·닫기 — 끝없이 돌지 않는다
-                  if (Purchase.products.value.isEmpty) ...[
+                  if (Purchase.products.value.isEmpty && _retrying)
+                    const Padding(
+                      padding: EdgeInsets.symmetric(vertical: 14),
+                      child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+                        SizedBox(width: 18, height: 18, child: CircularProgressIndicator(strokeWidth: 2)),
+                        SizedBox(width: 10),
+                        Text('불러오는 중…', style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w700)),
+                      ]),
+                    )
+                  else if (Purchase.products.value.isEmpty) ...[
                     const Padding(padding: EdgeInsets.symmetric(vertical: 10), child: Text('상품 정보를 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.', textAlign: TextAlign.center, style: TextStyle(color: AppTheme.muted, fontWeight: FontWeight.w700))),
                     Row(children: [
                       Expanded(child: OutlinedButton(onPressed: () => Navigator.maybePop(context), child: const Text('닫기'))),
                       const SizedBox(width: 10),
-                      Expanded(
-                        child: FilledButton(
-                          onPressed: _retrying
-                              ? null
-                              : () async {
-                                  setState(() => _retrying = true);
-                                  await Purchase.reloadProducts();
-                                  if (mounted) setState(() => _retrying = false);
-                                },
-                          child: Text(_retrying ? '불러오는 중…' : '다시 시도'),
-                        ),
-                      ),
+                      Expanded(child: FilledButton(onPressed: _load, child: const Text('다시 시도'))),
                     ]),
                   ] else ...[
                     for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
