@@ -704,15 +704,34 @@ class _QuizScreenState extends State<_QuizScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppTheme.washed,
-      appBar: AppBar(
+    // 문제를 푸는 중에 뒤로 가면 한 번 묻는다(외부 리뷰 12-13 — 진행 중 화면의 뒤로 가기, lo 와 같은 문구)
+    final inProgress = _score == null && widget.questions.isNotEmpty && (_i > 0 || _chosen != null);
+    return PopScope(
+      canPop: !inProgress,
+      onPopInvokedWithResult: (didPop, _) async {
+        if (didPop) return;
+        final leave = await showDialog<bool>(
+          context: context,
+          builder: (c) => AlertDialog(
+            content: const Text('풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.'),
+            actions: [
+              TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('계속 풀기')),
+              TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('그만두기')),
+            ],
+          ),
+        );
+        if (leave == true && context.mounted) Navigator.pop(context);
+      },
+      child: Scaffold(
         backgroundColor: AppTheme.washed,
-        foregroundColor: AppTheme.ink,
-        elevation: 0,
-        title: Text(widget.title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+        appBar: AppBar(
+          backgroundColor: AppTheme.washed,
+          foregroundColor: AppTheme.ink,
+          elevation: 0,
+          title: Text(widget.title, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 16)),
+        ),
+        body: SafeArea(child: _score != null ? _result() : (widget.questions.isEmpty ? const SizedBox.shrink() : _question())),
       ),
-      body: SafeArea(child: _score != null ? _result() : (widget.questions.isEmpty ? const SizedBox.shrink() : _question())),
     );
   }
 

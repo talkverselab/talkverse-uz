@@ -583,7 +583,19 @@
 "로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.": "By signing in, you agree to the Terms of Use and consent to the collection of information (email · name · account ID) under the Privacy Policy.",
 "매달 자동 갱신 · 언제든 해지": "Renews monthly · Cancel anytime",
 "3개월마다 자동 갱신 · 언제든 해지": "Renews every 3 months · Cancel anytime",
-"매년 자동 갱신 · 언제든 해지": "Renews yearly · Cancel anytime"
+"매년 자동 갱신 · 언제든 해지": "Renews yearly · Cancel anytime",
+"계속 풀기": "Keep going",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancel subscription: Settings → your name (Apple ID) → Subscriptions → Talkverse → Cancel Subscription",
+"구독은 계정을 지워도 해지되지 않아요. 스토어의 구독 설정에서 따로 해지해 주세요.": "Deleting your account does not cancel subscriptions. Please cancel them separately in your store's subscription settings.",
+"그림 내려받기": "Download pictures",
+"그만 받고 앱 열기": "Stop and open the app",
+"그만두기": "Quit",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "We recommend downloading on Wi‑Fi. Choose \"Later\" to open the app without downloading.",
+"지금 받기": "Download now",
+"풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.": "Stop this quiz? Answers so far won't be counted.",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Refunds follow the policy of the store you bought from (App Store · Google Play).",
+"단어 · 플래시카드": "Words · Flashcards",
+"회화 L1 20편 전부(무료는 10편)": "All 20 L1 dialogues (10 free)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -706,6 +718,7 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 Progress hit {0}%! You're past halfway. It's starting to roll off your tongue.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Progress hit {0}%! You said more than last time.",
 "🔥 {0}일 연속": "🔥 {0}-day streak",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 You've been at it every day for {0} days. Awesome!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 You've been at it every day for {0} days. Awesome!",
+"그림 {0}장 · 약 {1}MB": "{0} pictures · about {1} MB"
 }
 }

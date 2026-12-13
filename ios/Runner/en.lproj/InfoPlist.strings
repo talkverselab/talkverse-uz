@@ -1,1 +1,5 @@
 "CFBundleDisplayName" = "Uzbek Universe";
+
+/* 권한 창(외부 리뷰 12-13) */
+"NSMicrophoneUsageDescription" = "Listens to what you say in speaking practice. Recordings are not saved.";
+"NSSpeechRecognitionUsageDescription" = "Recognizes the Uzbek you speak in speaking practice and tells you if it matched.";

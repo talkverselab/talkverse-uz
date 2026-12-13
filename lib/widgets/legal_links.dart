@@ -8,7 +8,7 @@ import '../core/theme.dart';
 class Legal {
   Legal._();
   static const terms = 'https://talkverse.uk/terms/';
-  static const privacy = 'https://talkverse.uk/talkverse/uz/privacy/';
+  static const privacy = 'https://talkverse.uk/privacy/'; // 우즈베크어 전용 방침 페이지가 없어 공용으로(NOTICES 12-13)
   static Future<void> open(String url) => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication);
 }
 

@@ -39,8 +39,10 @@ class SpeakMatch {
     return -1;
   }
 
+  // oʻ·gʻ 의 ʻ(U+02BB)·ʼ(U+02BC) 를 음성 인식은 ' ’ ‘ ` 로 줄 수 있다 → 모두 지우고 비교(낱말이 갈라지지 않게, 외부 리뷰 12-13)
   static List<String> words(String s) => _nfc(s.toLowerCase())
-      .replaceAll(RegExp(r'''[.,!?;:…“”"'`()\[\]{}\-–—~]'''), ' ')
+      .replaceAll(RegExp('[\u02BB\u02BC\u2018\u2019\'`]'), '')
+      .replaceAll(RegExp(r'''[.,!?;:…“”"()\[\]{}\-–—~]'''), ' ')
       .split(RegExp(r'\s+'))
       .where((w) => w.isNotEmpty && !RegExp(r'\d').hasMatch(w))
       .toList();

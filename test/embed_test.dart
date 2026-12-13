@@ -20,7 +20,7 @@ void main() {
     Embed.embedded = true;
     expect(assetPath('assets/x.json'), 'packages/uz_app/assets/x.json');
     expect(audioPrefix, 'packages/uz_app/assets/');
-    expect(fontName('BeVietnamPro'), 'packages/uz_app/BeVietnamPro');
+    expect(fontName('Inter'), 'packages/uz_app/Inter');
     Embed.embedded = false;
     expect(assetPath('assets/x.json'), 'assets/x.json');
   });

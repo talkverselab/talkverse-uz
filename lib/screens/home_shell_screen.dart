@@ -584,7 +584,7 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'VOCAB · FLASHCARD',
+                  '단어 · 플래시카드',
                   style: AppTheme.monoLabel(
                     size: 10.5,
                     color: AppTheme.ink.withValues(alpha: 0.7),

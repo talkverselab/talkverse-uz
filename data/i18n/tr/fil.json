@@ -583,7 +583,19 @@
 "로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.": "Sa pag-log in, sumasang-ayon ka sa Mga Tuntunin ng Paggamit at sa pagkolekta ng impormasyon (email·pangalan·account ID) ayon sa Patakaran sa Privacy.",
 "매달 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew buwan-buwan · Kanselahin anumang oras",
 "3개월마다 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew kada 3 buwan · Kanselahin anumang oras",
-"매년 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew taon-taon · Kanselahin anumang oras"
+"매년 자동 갱신 · 언제든 해지": "Awtomatikong nire-renew taon-taon · Kanselahin anumang oras",
+"계속 풀기": "Ituloy",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Pagkansela ng subscription: Settings → Pangalan mo (Apple ID) → Mga Subscription → Talkverse → Kanselahin ang Subscription",
+"구독은 계정을 지워도 해지되지 않아요. 스토어의 구독 설정에서 따로 해지해 주세요.": "Hindi makakansela ang subscription kapag binura ang account. Pakikansela ito nang hiwalay sa subscription settings ng store.",
+"그림 내려받기": "I-download ang mga larawan",
+"그만 받고 앱 열기": "Itigil at buksan ang app",
+"그만두기": "Huminto",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Inirerekomendang mag-download sa Wi‑Fi. Piliin ang \"Mamaya na\" para buksan ang app nang hindi nagda-download.",
+"지금 받기": "I-download ngayon",
+"풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.": "Ihinto ang quiz na ito? Hindi bibilangin ang mga nasagot mo na.",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Ang refund ay alinsunod sa patakaran ng store kung saan ka bumili (App Store · Google Play).",
+"단어 · 플래시카드": "Mga salita · Flashcard",
+"회화 L1 20편 전부(무료는 10편)": "Lahat ng 20 diyalogo sa L1 (10 libre)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -706,6 +718,7 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 Naabot ang {0}% progreso! Lampas ka na sa kalahati. Nagsisimula na itong dumikit sa dila mo.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Naabot ang {0}% progreso! Mas marami kang nasabi kaysa noong nakaraan.",
 "🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!",
+"그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB"
 }
 }

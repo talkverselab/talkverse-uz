@@ -583,7 +583,19 @@
 "로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.": "Al iniciar sesión aceptas los Términos de uso y la recopilación de datos (correo, nombre, ID de cuenta) según la Política de privacidad.",
 "매달 자동 갱신 · 언제든 해지": "Se renueva cada mes · Cancela cuando quieras",
 "3개월마다 자동 갱신 · 언제든 해지": "Se renueva cada 3 meses · Cancela cuando quieras",
-"매년 자동 갱신 · 언제든 해지": "Se renueva cada año · Cancela cuando quieras"
+"매년 자동 갱신 · 언제든 해지": "Se renueva cada año · Cancela cuando quieras",
+"계속 풀기": "Seguir",
+"구독 해지: 설정 → 내 이름(Apple ID) → 구독 → Talkverse → 구독 취소": "Cancelar suscripción: Ajustes → Tu nombre (Apple ID) → Suscripciones → Talkverse → Cancelar suscripción",
+"구독은 계정을 지워도 해지되지 않아요. 스토어의 구독 설정에서 따로 해지해 주세요.": "Eliminar la cuenta no cancela las suscripciones. Cancélalas aparte en los ajustes de suscripción de la tienda.",
+"그림 내려받기": "Descargar imágenes",
+"그만 받고 앱 열기": "Detener y abrir la app",
+"그만두기": "Salir",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Te recomendamos descargar con wifi. Si eliges «Más tarde», la app se abre sin descargar.",
+"지금 받기": "Descargar ahora",
+"풀던 문제를 그만둘까요? 지금까지 푼 것은 결과에 들어가지 않아요.": "¿Dejar este cuestionario? Lo que llevas respondido no contará.",
+"환불은 구입한 스토어(App Store · Google Play)의 정책에 따릅니다.": "Los reembolsos siguen la política de la tienda donde compraste (App Store · Google Play).",
+"단어 · 플래시카드": "Palabras · Tarjetas",
+"회화 L1 20편 전부(무료는 10편)": "Los 20 diálogos de L1 (10 gratis)"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -706,6 +718,7 @@
 "🎉 달성률 {0}% 달성! 절반을 넘었어요. 입에 붙기 시작했어요.": "🎉 ¡Progreso del {0}%! Pasaste la mitad. Ya te empieza a salir natural.",
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 ¡Progreso del {0}%! Dijiste más que la última vez.",
 "🔥 {0}일 연속": "🔥 {0} días seguidos",
-"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Llevas {0} días estudiando a diario. ¡Excelente!"
+"🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Llevas {0} días estudiando a diario. ¡Excelente!",
+"그림 {0}장 · 약 {1}MB": "{0} imágenes · unos {1} MB"
 }
 }

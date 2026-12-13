@@ -33,7 +33,7 @@ class ScriptSync {
 
   static const root = 'https://auth.talkverse.uk/art/script/uz';
   static const _kBaseline = 'assets/data/script_rev.json';
-  static const startupWait = Duration(seconds: 15);
+  static const startupWait = Duration(seconds: 5); // 첫 화면을 오래 비우지 않게(외부 리뷰 12-13, 전 15초)
 
   Directory? _testDir;
   Map<String, dynamic>? _testBaseline;

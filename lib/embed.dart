@@ -1,4 +1,5 @@
 import 'services/usage.dart';
+import 'core/display_feature_inset.dart';
 import 'dart:io';
 import 'dart:ui' show PlatformDispatcher;
 
@@ -46,7 +47,7 @@ Future<void> _doInit(bool embedded) async {
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음)
   Purchase.configure(Embed.code, plans);
   Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
-  // 회화 원고 서버 판(2026-11-18 사용자 지시, 일본어앱과 같게) — 켤 때마다 무조건, 그림·음성 내려받기 앞에서. 15초 넘으면 뒤에서 마저 받는다
+  // 회화 원고 서버 판(2026-11-18 사용자 지시, 일본어앱과 같게) — 켤 때마다 무조건, 그림·음성 내려받기 앞에서. 5초 넘으면 뒤에서 마저 받는다
   final script = ScriptSync.instance.refresh().then((changed) {
     if (changed) {
       DialogueRepository.clearAll();
@@ -63,7 +64,7 @@ Future<void> _doInit(bool embedded) async {
   final v = PlatformDispatcher.instance.views.first;
   final large = (v.physicalSize / v.devicePixelRatio).shortestSide >= 600; // 태블릿 = 큰 컷(1168)
   try {
-    _syncFirst = await ContentSync.instance.init(large: large, region: AppPrefs.regionKey, female: AppPrefs.isFemale).timeout(const Duration(seconds: 15));
+    _syncFirst = await ContentSync.instance.init(large: large, region: AppPrefs.regionKey, female: AppPrefs.isFemale).timeout(const Duration(seconds: 8)); // 목록을 못 받으면 내려받기 화면 없이 연다(외부 리뷰 12-13, 전 15초)
   } catch (_) {}
 }
 
@@ -93,6 +94,8 @@ class TalkverseApp extends StatelessWidget {
         debugShowCheckedModeBanner: false,
         theme: AppTheme.light(),
         themeMode: ThemeMode.light,
+        // 두 화면 기기(듀오) 가림 — 모든 화면 공통 여백(외부 리뷰 12-13)
+        builder: (context, child) => DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
         // 흐름: (처음이면) 내려받기 → 화면 언어 → 홈. 로그인은 프로필에서만(12-08 전 언어 공통)
         home: syncFirst && !SyncScreen.passed ? const SyncScreen(next: StartScreen()) : const StartScreen(),
       ),
