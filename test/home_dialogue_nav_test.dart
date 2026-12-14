@@ -29,7 +29,7 @@ void main() {
     expect(fresh(all[0]), 20);
     // 주제는 다섯 개(여행·생활·연애·친구·문화·일·공부)로만 — 채팅 편은 친구·문화에 묶인다
     for (final by in all) {
-      expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work'}), isEmpty);
+      expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work', kEssential}), isEmpty); // 필수 회화(series 태그)는 맨 위 줄
     }
     expect(all[0]['friends']!.length, greaterThanOrEqualTo(6));
     expect(domainLabel('friends'), '친구·문화');
