@@ -45,6 +45,9 @@ class LemmaChips extends StatelessWidget {
   }
 }
 
+/// 칩에 쓰는 짧은 뜻 — 먼저 옮기고 나서 첫 뜻만 자른다. 자른 한국어로는 번역을 못 찾는다(12-26).
+String shortGloss(String ko) => UiLang.show(ko).split(RegExp(r'[,;·/，、；]')).first.trim();
+
 class _Chip extends StatelessWidget {
   final String label;
   final String? gloss;
@@ -73,7 +76,7 @@ class _Chip extends StatelessWidget {
               const SizedBox(width: 5),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 110),
-                child: Text(gloss!.split(RegExp(r'[,;·/]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
+                child: Text(shortGloss(gloss!), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppTheme.ink2)),
               ),
             ],
           ]),
