@@ -8,16 +8,16 @@
 # B성별 f · 분야 life · 장소 수리점
 A|Assalomu alaykum. Telefonim buzildi.|안녕하세요. 휴대폰이 고장 났어요.
 B|Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.|안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.
-A|Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti.|구십, 일이삼, 사오, 육칠이요.
+A|Bir-ikki-uch, toʻrt-besh, olti-yetti.|일이삼, 사오, 육칠이요.
 B|Sekinroq! Bitta-bitta ayting.|천천히요! 하나씩 불러 주세요.
-A|Toʻqson. Bir, ikki, uch.|구십. 일, 이, 삼.
+A|Bir, ikki, uch.|일, 이, 삼.
 B|Bir, ikki, uch. Keyin?|일, 이, 삼. 그다음은요?
 A|Toʻrt, besh. Olti, yetti.|사, 오. 육, 칠.
 B|Toʻrt, besh, olti, sakkiz?|사, 오, 육, 팔?
 A|Yoʻq, sakkiz emas. Yetti! Olti, yetti.|아니요, 팔 아니에요. 칠! 육, 칠.
 B|Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.|네. 다 되면 이 번호로 전화드릴게요.
 A|Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.|전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.
-B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol.|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구십구, 팔, 칠, 육, 오, 사, 삼, 영.
+B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, sakkiz, yetti, olti, besh, uch, nol.|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 팔, 칠, 육, 오, 삼, 영.
 A|Qayerga yozaman? Telefonim sizda-ku!|어디다 적어요? 제 휴대폰은 거기 있잖아요!
 +|Raqamingizni ayting.|번호 불러 주세요.|전화번호를 물을 때
 +|Sekinroq!|천천히요!|상대 말이 너무 빠를 때
@@ -91,7 +91,7 @@ A|Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimm
 B|Qimmat emas. Besh million — toʻrt yuz dollar atrofida.|안 비싸요. 오백만 숨이면 사백 달러쯤이에요.
 A|Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm.|사백 달러요? 그럼 괜찮네요. 제 월급이 천오백만 숨이거든요.
 B|Oʻn besh million? Yaxshi-ku.|천오백만요? 좋네요.
-A|Ha! Men bu yerda millionerman!|네! 저 여기서는 백만장자예요!
+A|Voy, men millioner ekanman!|어, 저 백만장자였네요!
 B|Bu yerda hamma millioner. Men ham.|여기선 다 백만장자예요. 저도요.
 A|Kommunal toʻlovlar-chi?|공과금은요?
 B|Oyiga toʻrt yuz ming soʻm.|한 달에 사십만 숨이에요.

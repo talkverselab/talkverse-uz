@@ -4,14 +4,14 @@
 A|Assalomu alaykum! Yaxshimisiz?|안녕하세요! 잘 지내세요?|gemini
 B|Vaalaykum assalom! Rahmat, yaxshi. Oʻzingiz yaxshi uxladingizmi?|안녕하세요! 고마워요, 잘 지내요. 그쪽은 잘 잤어요?|gemini
 A|Rahmat, yaxshi. Faqat kechasi bir it rosa hurdi.|고마워요, 잘 잤어요. 근데 밤에 개 한 마리가 엄청 짖더라고요.|gemini
-B|Voy, sizni ham bezovta qildimi? Boboy edi u.|어머, 그쪽도 깨웠어요? 그거 보보이였어요.|gemma
+B|Voy, sizni ham bezovta qildimi? Momiq edi u.|어머, 그쪽도 깨웠어요? 그거 모미크였어요.|gemma
 A|Sizniki ekan-da? Oʻsha kichkina oq itmi?|그쪽 개였구나? 그 작은 하얀 개요?|gemma
-B|Ha, oʻshasi. Kechiring, endi uyga olib kiraman.|네, 걔예요. 미안해요, 이제 집 안에 들일게요.|gemma
+B|Ha, oʻshasi. Kechiring, endi kechasi hurdirmayman.|네, 걔예요. 미안해요, 이제 밤에는 못 짖게 할게요.|gemma
 A|Hechqisi yoʻq. Lekin juda shirin ekan-ku!|괜찮아요. 근데 걔 진짜 귀엽던데요!|gemma
-B|Unda payshanba kuni oshga keling, Boboy bilan tanishasiz.|그럼 목요일에 플롭 드시러 오세요, 보보이랑 인사도 하고요.|gemma
+B|Unda yakshanba kuni oshga keling. Momiq sizni hovlida kutadi!|그럼 일요일에 플롭 드시러 오세요. 모미크가 마당에서 기다릴 거예요!|gemma
 +|Yaxshimisiz?|잘 지내세요?|만나자마자 안부를 물을 때
 +|Hechqisi yoʻq.|괜찮아요.|상대가 사과하거나 걱정할 때
-+|oshga keling|플롭 먹으러 오세요|집으로 초대할 때(목요일 플롭은 흔한 풍습)
++|oshga keling|플롭 먹으러 오세요|집으로 초대할 때(플롭을 해 놓고 이웃을 부르는 것은 흔한 풍습)
 @l1_sh_02|Sardor|어, 여기서 다 만나네|초르수 시장 빵 가게 앞. {name}이 친구를 뜻밖에 만난다.
 A|Sardor! Sen bu yerda nima qilib yuribsan?|사르도르! 너 여기서 뭐 하고 다녀?|gemma
 B|Ie, {name}! Qara-ya, qayerda uchrashdik!|어, {name}! 이야, 이런 데서 다 만나네!|gemma+claude
@@ -133,7 +133,7 @@ B|Taniysan. Kursdagi Malika.|알아. 학원의 말리카.|gemma
 +|Tan olaman.|인정할게.|숨기던 걸 털어놓을 때
 +|Qayerdan koʻrding?|어디서 봤어?|들켜서 놀랄 때
 @l1_sh_12|Gulnora|시장에서 흥정하기|초르수 시장 말린 과일 가게. {name}이 말린 살구 값을 묻는다.
-A|Opa, bu turshak necha pul?|아주머니, 이 말린 살구 얼마예요?|gemini
+A|Opa, bu turshak necha pul?|저기요, 이 말린 살구 얼마예요?|gemini
 B|Kilosi oltmish ming. Tatib koʻring, asal.|1킬로에 6만 숨이에요. 맛보세요, 꿀이에요.|gemma
 A|Voy, rostdan shirin ekan! Lekin qimmatroq.|와, 진짜 다네요! 근데 좀 비싸요.|gemma
 B|Fargʻona turshagi-da bu. Qancha olasiz?|이건 페르가나 말린 살구라서요. 얼마나 사실 거예요?|gemini
@@ -180,7 +180,7 @@ B|Iye, bayrammi? Unda ikki porsiya yeyman!|어, 무슨 날이야? 그럼 두 그
 +|… -chi?|…은 어때?|가볍게 제안할 때
 +|Ikki qadam.|코앞이야.|아주 가깝다고 할 때
 +|Ketdik!|가자!|바로 출발하자고 할 때
-@l1_sh_16|Nilufar|손으로 그린 접시|부하라 공방. {name}이 장인이 그린 접시를 본다.
+@l1_sh_16|Nilufar|손으로 그린 접시|리시톤 도자기 공방. {name}이 장인이 그린 접시를 본다.
 A|Voy, juda chiroyli ekan. Qoʻlda chizilganmi?|와, 정말 예쁘네요. 손으로 그린 거예요?|gemma
 B|Ha, oʻzim chizganman. Rishton naqshi.|네, 제가 직접 그렸어요. 리시톤 무늬예요.|gemma
 A|Rostdanmi? Qancha vaqt ketadi?|정말요? 얼마나 걸려요?|draft
@@ -221,7 +221,7 @@ A|Assalomu alaykum, eʼlonni koʻrdim. Ofitsiant qidiryapsizlarmi?|안녕하세�
 B|Ha, kerak. Oʻzbekcha yaxshi gapirasizmi?|네, 필요해요. 우즈베크어 잘하세요?|gemma
 A|Ozgina. Lekin menyuni yod oldim.|조금요. 근데 메뉴는 다 외웠어요.|draft
 B|Rostdanmi? Unda ayting-chi, manti nima?|진짜요? 그럼 말해 봐요, "만티"가 뭐예요?|gemma
-A|Bugʻda pishgan goʻshtli chuchvara. Qatiq bilan beriladi.|김으로 찐 고기만두요. 카틱이랑 같이 나와요.|gemma
+A|Bugʻda pishirilgan, ichi goʻshtli xamir taom. Qatiq bilan tortiladi.|고기로 속을 채워 찜기에 쪄 낸 음식요. 카틱이랑 같이 나와요.|gemma
 B|Barakalla! Yana bitta savol: osh damlay olasizmi?|훌륭해요! 하나 더요, 플롭 뜸 들일 줄 알아요?|gemma
 A|Yoʻq. Lekin yeyishni juda yaxshi bilaman.|아니요. 근데 먹는 건 정말 잘해요.|gemma
 B|Ha-ha! Mayli, ertaga keling. Sinab koʻramiz.|하하! 좋아요, 내일 오세요. 한번 해 봐요.|gemma

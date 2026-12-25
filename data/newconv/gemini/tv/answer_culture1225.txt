@@ -1,0 +1,28 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+타슈켄트 표준 구어 감각으로 6편의 수정 줄과 전후 맥락, 그리고 5가지 사실 확인을 검토했습니다. 전반적으로 초급 교재용으로 무난하지만, 부호·문법·앞뒤 이어짐에서 손볼 곳이 몇 군데 있습니다.
+① 고친 줄별 검토
+tv_01 3·5·12줄 — 더 나은 문장 제안
+3줄: Bir-ikki-uch, toʻrt-besh, olti-yetti. → 그대로 가능(초급 청취·말하기용으로 깔끔함).
+5줄: Bir, ikki, uch. → 그대로 가능.
+12줄: Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, sakkiz, yetti, olti, besh, uch, nol. → 수정 권장: Unda raqamingizni yozib oling... (11줄에서 A의 폰 번호가 B에게 걸린다는 상황이므로, B가 자기 번호를 부르며 mening raqamimni라고 한 것은 문맥상 맞습니다. 다만 구어에서 nol보다 nol·nol 대신 sifr가 쓰이는 경우도 있으나 초급엔 nol이 흔합니다. yozib oling 뒤에 콜론 대신 자연스럽게 이어지려면 ...yozib oling: toʻqqiz...보다 ...yozib oling — toʻqqiz...가 깔끔합니다.)
+고치지 않은 줄 중 걸리는 곳: 11줄 oʻzingizga tushadi는 직역투에 가깝고, 구어에서는 oʻzimga tushadi 또는 oʻzingizga keladi 쪽이 더 자연스럽습니다.
+tv_05 7줄 — 그대로 가능(단, 16줄의 hali ham millionersiz!는 앞 15줄에서 Millionerlik bir kunda tugadi라고 했고, 14줄 합계 12.9M 대비 15M이면 2.1M 남는 계산은 맞으나 농담의 톤이 8줄 Bu yerda hamma millioner와 겹칩니다. 7줄 자체는 자연스럽습니다.)
+l1_sh_01 4·6·8줄 — 더 나은 문장 제안
+4줄: Momiq edi u. → 그대로 가능(구어에서 Momiq-ku u. 또는 Momiq edi.도 자연스러움).
+6줄: Ha, oʻshasi. → 수정 권장: Ha, oʻshasi.는 문법·구어 모두 통하지만, 5줄 Oʻsha kichkina oq itmi?에 대한 답으로는 Ha, oʻshasi.보다 Ha, oʻsha. 또는 Ha, xuddi oʻshasi.가 더 자연스럽습니다.
+8줄: Unda yakshanba kuni oshga keling. Momiq sizni hovlida kutadi! → 그대로 가능(초대 맥락과 hovlida 연결이 매끄럽습니다).
+l1_sh_12 1줄 — 그대로 가능(Opa, bu turshak necha pul?는 시장 구어로 자연스럽습니다).
+l1_sh_16 — 그대로 가능(2줄 Rishton naqshi, 6줄 koʻk rang 흐름이 맞습니다).
+l1_sh_19 5줄 — 더 나은 문장 제안
+Bugʻda pishgan, ichi goʻshtli xamir taom. Qatiq bilan beriladi. → 수정 권장: Bugʻda pishirilgan, ichi goʻshtli xamir taom. Qatiq bilan tortiladi. (음식 서빙·제공 맥락에서는 beriladi보다 tortiladi가 자연스럽고, 한국어 번역 김에 찐은 오역이므로 찜통에 찐으로 고쳐야 합니다.)
+② 사실 확인 (짧게)
+Boboy가 개 이름이면 어른을 가리키는 말로 들려 어색한가? — 부분적으로 사실(주의 필요). boboy는 지역·가정 맥락에 따라 할아버지/어르신을 뜻하는 애칭·방언으로 쓰일 수 있어, 반려견 이름으로 쓰면 웃음을 유발하거나 어색하게 들릴 수 있습니다.
+Momiq는 개 이름으로 자연스러운가? — 대체로 자연스러움. momiq는 '폭신한/보송보송한'이라는 뜻이라 작은 흰 개·고양이 별명·이름으로 무난합니다.
+「목요일 저녁 플롭 초대」가 부부의 밤 농담을 떠올리게 하는가? — 과장된 해석에 가까움. 일상에서 oshga keling 초대는 흔한 호의 표현이며, 목요일 저녁이라고 해서 곧바로 부부의 성적 농담으로 읽히는 것이 표준적 반응은 아닙니다.
+파란 접시와 Rishton naqshi의 짝이 맞는가? — 사실(잘 맞음). 리시톤 도자기는 코발트블루·청록 계열 유약과 문양으로 유명합니다.
+만티를 추츠바라로 설명하면 틀린가? — 사실(틀림). 만티(manti)는 큼직하게 빚어 찌는 만두류이고, 추츠바라(chuchvara)는 작게 빚어 국물에 넣거나 삶는 별개의 음식입니다.
+고치지 않은 줄 중 심한 잘못
+l1_sh_19 5줄 한국어 번역: 김에 찐 음식요는 명백한 오역(bugʻda = 증기/찜통).
+l1_sh_12 3줄: qimmatroq는 비교급이라 단독으로 쓰면 조금 비싸요보다 더 비싸네요/좀 비싼 편이에요 뉘앙스가 강해 초급 설명과 살짝 어긋납니다.
+tv_01 11줄: oʻzingizga tushadi는 상황상 oʻzimga tushadi(나한테 걸린다)가 맞습니다.

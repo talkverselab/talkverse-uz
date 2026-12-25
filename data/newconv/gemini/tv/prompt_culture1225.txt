@@ -1,0 +1,102 @@
+당신은 타슈켄트 표준 우즈베크어 원어민 편집자입니다. 한국인 초급 학습자용 회화 여섯 편에서 문화적으로 걸리는 곳을 고쳤습니다. 고친 줄이 자연스럽고 문법에 맞는지, 앞뒤 대사와 이어지는지 봐 주세요. 글자는 라틴 표기이고 oʻ gʻ 는 U+02BB, 끊는 소리는 U+02BC 입니다. {name} 은 학습자 이름 자리입니다.
+
+고친 줄:
+- tv_01 3·5·12줄: 실제 전화번호가 되지 않게 앞의 통신사 번호를 뺐습니다(일곱 자리만 부름).
+- tv_05 7줄: 현지 돈을 얕보는 말로 들리지 않게 자기에 대한 농담으로 바꿨습니다.
+- l1_sh_01 4·6·8줄: 개 이름 Boboy 를 Momiq 로, 목요일 초대를 일요일로, 개는 마당에 있는 것으로.
+- l1_sh_12 1줄: 한국어 뜻만 바꿈.
+- l1_sh_16: 장소를 부하라에서 리시톤 공방으로.
+- l1_sh_19 5줄: 만티 설명을 「추츠바라」 없이.
+
+물음: ① 위 고친 줄마다 「그대로」 또는 더 나은 문장 ② 다음이 사실인지 짧게: Boboy 가 개 이름이면 어른을 가리키는 말로 들려 어색한가 / Momiq 는 개 이름으로 자연스러운가 / 「목요일 저녁 플롭 초대」가 부부의 밤 농담을 떠올리게 하는가 / 파란 접시와 Rishton naqshi 의 짝이 맞는가 / 만티를 추츠바라로 설명하면 틀린가. 고치지 않은 줄은 심한 잘못이 있을 때만 짚어 주세요.
+
+[tv_01] 숫자 · 번호 좀 불러 주세요 — 휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다. (B = Kamola)
+1. A: Assalomu alaykum. Telefonim buzildi.  (안녕하세요. 휴대폰이 고장 났어요.)
+2. B: Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.  (안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.)
+3. A: Bir-ikki-uch, toʻrt-besh, olti-yetti.  (일이삼, 사오, 육칠이요.)
+4. B: Sekinroq! Bitta-bitta ayting.  (천천히요! 하나씩 불러 주세요.)
+5. A: Bir, ikki, uch.  (일, 이, 삼.)
+6. B: Bir, ikki, uch. Keyin?  (일, 이, 삼. 그다음은요?)
+7. A: Toʻrt, besh. Olti, yetti.  (사, 오. 육, 칠.)
+8. B: Toʻrt, besh, olti, sakkiz?  (사, 오, 육, 팔?)
+9. A: Yoʻq, sakkiz emas. Yetti! Olti, yetti.  (아니요, 팔 아니에요. 칠! 육, 칠.)
+10. B: Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.  (네. 다 되면 이 번호로 전화드릴게요.)
+11. A: Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.  (전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.)
+12. B: Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, sakkiz, yetti, olti, besh, uch, nol.  (어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 팔, 칠, 육, 오, 삼, 영.)
+13. A: Qayerga yozaman? Telefonim sizda-ku!  (어디다 적어요? 제 휴대폰은 거기 있잖아요!)
+  표현: Raqamingizni ayting.|번호 불러 주세요.|전화번호를 물을 때
+  표현: Sekinroq!|천천히요!|상대 말이 너무 빠를 때
+  표현: Yozib oling.|적어 두세요.|번호나 주소를 받아 적게 할 때
+
+[tv_05] 큰 숫자 · 저 백만장자예요! — 부동산 중개소. 방을 구하러 온 {name}이 백만 단위 숫자에 놀랐다가 우쭐해진다. (B = Rustam)
+1. A: Assalomu alaykum. Ijaraga kvartira qidiryapman.  (안녕하세요. 월세 아파트를 구하고 있어요.)
+2. B: Keling. Mana, bir xonali kvartira. Oyiga besh million soʻm.  (어서 오세요. 여기 방 하나짜리 있어요. 한 달에 오백만 숨이에요.)
+3. A: Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimmat!  (오백만요?! 일, 십, 백, 천, 만, 십만, 백만… 너무 비싸요!)
+4. B: Qimmat emas. Besh million — toʻrt yuz dollar atrofida.  (안 비싸요. 오백만 숨이면 사백 달러쯤이에요.)
+5. A: Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm.  (사백 달러요? 그럼 괜찮네요. 제 월급이 천오백만 숨이거든요.)
+6. B: Oʻn besh million? Yaxshi-ku.  (천오백만요? 좋네요.)
+7. A: Voy, men millioner ekanman!  (어, 저 백만장자였네요!)
+8. B: Bu yerda hamma millioner. Men ham.  (여기선 다 백만장자예요. 저도요.)
+9. A: Kommunal toʻlovlar-chi?  (공과금은요?)
+10. B: Oyiga toʻrt yuz ming soʻm.  (한 달에 사십만 숨이에요.)
+11. A: Yana qanday xarajat bor?  (또 어떤 비용이 있어요?)
+12. B: Depozit — besh million. Mening xizmat haqim — ikki yarim million.  (보증금이 오백만. 제 수수료가 이백오십만.)
+13. A: Besh million, yana besh million, ikki yarim million, toʻrt yuz ming...  (오백만, 또 오백만, 이백오십만, 사십만…)
+14. B: Jami oʻn ikki million toʻqqiz yuz ming soʻm.  (다 해서 천이백구십만 숨이에요.)
+15. A: Oyligim oʻn besh million... Millionerlik bir kunda tugadi.  (제 월급이 천오백만인데… 백만장자 생활이 하루 만에 끝났네요.)
+16. B: Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!  (속상해하지 마세요. 이백십만이 남잖아요 — 아직도 백만장자예요!)
+  표현: Oyiga qancha?|한 달에 얼마예요?|월세·요금을 물을 때
+  표현: Jami qancha?|다 해서 얼마예요?|합계를 물을 때
+  표현: Xafa boʻlmang.|속상해하지 마세요.|상대를 달랠 때
+
+[l1_sh_01] 옆집 이웃과 아침 인사 — 아파트 마당. {name}이 옆집 사람과 아침에 마주친다. (B = Dilnoza)
+1. A: Assalomu alaykum! Yaxshimisiz?  (안녕하세요! 잘 지내세요?)
+2. B: Vaalaykum assalom! Rahmat, yaxshi. Oʻzingiz yaxshi uxladingizmi?  (안녕하세요! 고마워요, 잘 지내요. 그쪽은 잘 잤어요?)
+3. A: Rahmat, yaxshi. Faqat kechasi bir it rosa hurdi.  (고마워요, 잘 잤어요. 근데 밤에 개 한 마리가 엄청 짖더라고요.)
+4. B: Voy, sizni ham bezovta qildimi? Momiq edi u.  (어머, 그쪽도 깨웠어요? 그거 모미크였어요.)
+5. A: Sizniki ekan-da? Oʻsha kichkina oq itmi?  (그쪽 개였구나? 그 작은 하얀 개요?)
+6. B: Ha, oʻshasi. Kechiring, endi kechasi hurdirmayman.  (네, 걔예요. 미안해요, 이제 밤에는 못 짖게 할게요.)
+7. A: Hechqisi yoʻq. Lekin juda shirin ekan-ku!  (괜찮아요. 근데 걔 진짜 귀엽던데요!)
+8. B: Unda yakshanba kuni oshga keling. Momiq sizni hovlida kutadi!  (그럼 일요일에 플롭 드시러 오세요. 모미크가 마당에서 기다릴 거예요!)
+  표현: Yaxshimisiz?|잘 지내세요?|만나자마자 안부를 물을 때
+  표현: Hechqisi yoʻq.|괜찮아요.|상대가 사과하거나 걱정할 때
+  표현: oshga keling|플롭 먹으러 오세요|집으로 초대할 때(플롭을 해 놓고 이웃을 부르는 것은 흔한 풍습)
+
+[l1_sh_12] 시장에서 흥정하기 — 초르수 시장 말린 과일 가게. {name}이 말린 살구 값을 묻는다. (B = Gulnora)
+1. A: Opa, bu turshak necha pul?  (저기요, 이 말린 살구 얼마예요?)
+2. B: Kilosi oltmish ming. Tatib koʻring, asal.  (1킬로에 6만 숨이에요. 맛보세요, 꿀이에요.)
+3. A: Voy, rostdan shirin ekan! Lekin qimmatroq.  (와, 진짜 다네요! 근데 좀 비싸요.)
+4. B: Fargʻona turshagi-da bu. Qancha olasiz?  (이건 페르가나 말린 살구라서요. 얼마나 사실 거예요?)
+5. A: Ikki kilo olsam, ellik mingdan berasizmi?  (2킬로 사면 5만 숨씩 해 주실래요?)
+6. B: Ellik besh. Oxirgi narx.  (5만 5천. 마지막 가격이에요.)
+7. A: Kelishdik! Ustiga bir hovuch mayiz tashlab bering.  (좋아요! 덤으로 건포도 한 줌만 얹어 주세요.)
+8. B: Voy, oʻzbeklardan ham oʻtib ketibsiz-ku!  (어머, 우즈베크 사람들보다 한 수 위네!)
+  표현: necha pul?|얼마예요?|값을 물을 때
+  표현: Oxirgi narx.|마지막 가격이에요.|더 못 깎는다고 할 때
+  표현: ustiga … tashlab bering|덤으로 …을 얹어 주세요|덤을 달라고 할 때
+
+[l1_sh_16] 손으로 그린 접시 — 리시톤 도자기 공방. {name}이 장인이 그린 접시를 본다. (B = Nilufar)
+1. A: Voy, juda chiroyli ekan. Qoʻlda chizilganmi?  (와, 정말 예쁘네요. 손으로 그린 거예요?)
+2. B: Ha, oʻzim chizganman. Rishton naqshi.  (네, 제가 직접 그렸어요. 리시톤 무늬예요.)
+3. A: Rostdanmi? Qancha vaqt ketadi?  (정말요? 얼마나 걸려요?)
+4. B: Bittasiga uch kun. Shuning uchun har biri boshqacha.  (하나에 사흘요. 그래서 하나하나 다 달라요.)
+5. A: Onamga sovgʻa qilmoqchiman. Qaysi biri yaxshi?  (어머니께 선물하고 싶은데요. 어느 게 좋아요?)
+6. B: Mana bu koʻk ranglisi. Koʻk rang baxt keltiradi deyishadi.  (이 파란 거요. 파란색은 행복을 가져온대요.)
+7. A: Unda ikkita olaman. Bittasi oʻzimga.  (그럼 두 개 살게요. 하나는 제 거요.)
+8. B: Oʻzingizga ham baxt kerak-da. Juda toʻgʻri!  (본인한테도 행복이 필요하죠. 아주 잘하셨어요!)
+  표현: Qancha vaqt ketadi?|얼마나 걸려요?|시간을 물을 때
+  표현: … deyishadi|…래요, …라고들 해요|들은 말을 전할 때
+  표현: sovgʻa qilmoqchiman|선물하고 싶어요|선물을 고를 때
+
+[l1_sh_19] 아르바이트 문의 — 카페. {name}이 문에 붙은 공고를 보고 들어간다. (B = Akmal)
+1. A: Assalomu alaykum, eʼlonni koʻrdim. Ofitsiant qidiryapsizlarmi?  (안녕하세요, 공고 봤어요. 서빙할 사람 구하세요?)
+2. B: Ha, kerak. Oʻzbekcha yaxshi gapirasizmi?  (네, 필요해요. 우즈베크어 잘하세요?)
+3. A: Ozgina. Lekin menyuni yod oldim.  (조금요. 근데 메뉴는 다 외웠어요.)
+4. B: Rostdanmi? Unda ayting-chi, manti nima?  (진짜요? 그럼 말해 봐요, "만티"가 뭐예요?)
+5. A: Bugʻda pishgan, ichi goʻshtli xamir taom. Qatiq bilan beriladi.  (고기로 속을 채워 김에 찐 음식요. 카틱이랑 같이 나와요.)
+6. B: Barakalla! Yana bitta savol: osh damlay olasizmi?  (훌륭해요! 하나 더요, 플롭 뜸 들일 줄 알아요?)
+7. A: Yoʻq. Lekin yeyishni juda yaxshi bilaman.  (아니요. 근데 먹는 건 정말 잘해요.)
+8. B: Ha-ha! Mayli, ertaga keling. Sinab koʻramiz.  (하하! 좋아요, 내일 오세요. 한번 해 봐요.)
+  표현: eʼlonni koʻrdim|공고 봤어요|구인 공고를 보고 찾아갈 때
+  표현: yod oldim|외웠어요|무언가를 외웠다고 할 때
+  표현: Sinab koʻramiz.|한번 해 봐요.|시험 삼아 맡겨 볼 때

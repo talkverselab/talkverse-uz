@@ -7,7 +7,7 @@
   "travel"
  ],
  "title": "손으로 그린 접시",
- "scene": "부하라 공방. {name}이 장인이 그린 접시를 본다.",
+ "scene": "리시톤 도자기 공방. {name}이 장인이 그린 접시를 본다.",
  "speakers": {
   "A": "{name}",
   "B": "Nilufar"

@@ -19,6 +19,7 @@ PH = re.compile(r'\{\d+\}')
 
 def main():
     DAYS = json.loads((ROOT / 'data/i18n/extra_days.json').read_text(encoding='utf-8'))
+    COMPAT = json.loads((ROOT / 'data/i18n/compat.json').read_text(encoding='utf-8'))
     src = json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
     S, T = set(src['s']), set(src['t'])
     out_dir = ROOT / 'assets/data/i18n'
@@ -31,6 +32,7 @@ def main():
         if code in DAYS: s['일(날)'] = DAYS[code]
         old = d.get('s', {}).get('예: Minsu')
         if old and '예: Alex' not in s: s['예: Alex'] = re.sub(r'\S+$', 'Alex', old)
+        s.update(COMPAT.get(code, {}))  # 깔린 옛 빌드만 쓰는 문구(지금 코드에는 없음) — 서버 묶음에서 빠지면 그 빌드에서 번역 없이 나온다
         t, bad = [], 0
         for k, v in d.get('t', {}).items():
             if k not in T or not v: continue
