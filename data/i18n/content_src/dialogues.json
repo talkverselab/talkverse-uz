@@ -342,12 +342,12 @@
 "tl": "eng koʻp yoqadigani"
 },
 {
-"ko": "춤추다",
-"tl": "raqsga tushmoq"
+"ko": "춤추게 하려고 해",
+"tl": "raqsga tushirmoqchi"
 },
 {
-"ko": "잔치에서 춤출 때",
-"tl": "raqsga tushmoq"
+"ko": "누가 남을 춤추게 하려 할 때",
+"tl": "raqsga tushirmoqchi"
 },
 {
 "ko": "시작!",
@@ -1300,20 +1300,20 @@
 "ko": "부동산 중개소. 방을 구하러 온 {name}이 백만 단위 숫자에 놀랐다가 우쭐해진다."
 },
 {
-"ko": "한 달에 얼마예요?",
-"tl": "Oyiga qancha?"
+"ko": "월세로 …을 구하고 있어요.",
+"tl": "Ijaraga … qidiryapman."
 },
 {
-"ko": "월세·요금을 물을 때",
-"tl": "Oyiga qancha?"
+"ko": "방이나 집을 구할 때",
+"tl": "Ijaraga … qidiryapman."
 },
 {
-"ko": "다 해서 얼마예요?",
-"tl": "Jami qancha?"
+"ko": "또 어떤 비용이 있어요?",
+"tl": "Yana qanday xarajat bor?"
 },
 {
-"ko": "합계를 물을 때",
-"tl": "Jami qancha?"
+"ko": "더 드는 돈을 물을 때",
+"tl": "Yana qanday xarajat bor?"
 },
 {
 "ko": "속상해하지 마세요.",
@@ -1362,10 +1362,6 @@
 {
 "ko": "한 달에 사십만 숨이에요.",
 "tl": "Oyiga toʻrt yuz ming soʻm."
-},
-{
-"ko": "또 어떤 비용이 있어요?",
-"tl": "Yana qanday xarajat bor?"
 },
 {
 "ko": "보증금이 오백만. 제 수수료가 이백오십만.",

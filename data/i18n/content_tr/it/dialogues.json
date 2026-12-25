@@ -567,5 +567,10 @@
  "사, 오, 팔?": "Quattro, cinque, otto?",
  "아니요, 팔 아니에요. 육! 오, 육.": "No, non otto. Sei! Cinque, sei.",
  "네, 육. 마지막은요? 뭐, 이따 알려 주세요. 다 되면 이 번호로 전화드릴게요.": "Va bene, sei. E l'ultimo? Vabbè, me lo dice dopo. Quando è pronto, La chiamo a questo numero.",
- "어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 영, 칠, 팔, 영…": "Oh, è vero! Allora si segni il mio numero: nove, zero, sette, otto, zero..."
+ "어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 영, 칠, 팔, 영…": "Oh, è vero! Allora si segni il mio numero: nove, zero, sette, otto, zero...",
+ "춤추게 하려고 해": "vuole far(mi) ballare",
+ "누가 남을 춤추게 하려 할 때": "Quando qualcuno vuole far ballare un'altra persona",
+ "월세로 …을 구하고 있어요.": "Cerco … in affitto.",
+ "방이나 집을 구할 때": "Quando si cerca una stanza o una casa",
+ "더 드는 돈을 물을 때": "Per chiedere quali altre spese ci sono"
 }

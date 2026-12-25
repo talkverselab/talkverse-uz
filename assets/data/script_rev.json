@@ -5,7 +5,7 @@
 "dialogues/south/L1/friends/l1_sh_06.json": "69f72a83b9de",
 "dialogues/south/L1/friends/l1_sh_08.json": "3b522b984984",
 "dialogues/south/L1/friends/l1_sh_10.json": "c99b0cc2d346",
-"dialogues/south/L1/friends/l1_sh_17.json": "90ff99ea4422",
+"dialogues/south/L1/friends/l1_sh_17.json": "4019dd7a6de8",
 "dialogues/south/L1/friends/tv_03.json": "032d1b0f1cfb",
 "dialogues/south/L1/friends/tv_06.json": "3156e7b4dbdd",
 "dialogues/south/L1/friends/tv_10.json": "8efeb283ddf0",
@@ -18,7 +18,7 @@
 "dialogues/south/L1/life/tv_01.json": "61fb85bc8549",
 "dialogues/south/L1/life/tv_02.json": "03c84eb3ea28",
 "dialogues/south/L1/life/tv_04.json": "950b9def3469",
-"dialogues/south/L1/life/tv_05.json": "686b32580f28",
+"dialogues/south/L1/life/tv_05.json": "2e9577bc75a5",
 "dialogues/south/L1/life/tv_07.json": "68b3cf67611b",
 "dialogues/south/L1/life/tv_08.json": "98d321ee1cfb",
 "dialogues/south/L1/love/l1_sh_11.json": "4bc6395e59ce",
@@ -53,5 +53,5 @@
 "i18n/vi.json": "bc63dfeda91d",
 "i18n/zh-Hant.json": "8737e53a854c"
 },
-"rev": 15
+"rev": 16
 }

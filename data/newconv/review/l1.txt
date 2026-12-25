@@ -202,7 +202,7 @@ B|Raqs ham kerak, qoʻshiq ham. Tayyorlanishing kerak!|춤도 필요하고 노�
 A|Unda bugundan boshlaymizmi?|그럼 오늘부터 시작할까?|gemma
 B|Qani, boshladik! Birinchi qator: "Yor-yor".|자, 시작! 첫 줄은 "요르-요르".|gemini
 +|eng koʻp yoqadigani|제일 좋아하는 건|가장 좋아하는 것을 말할 때
-+|raqsga tushmoq|춤추다|잔치에서 춤출 때
++|raqsga tushirmoqchi|춤추게 하려고 해|누가 남을 춤추게 하려 할 때
 +|Boshladik!|시작!|바로 시작하자고 할 때
 @l1_sh_18|Hamid|공원 아침 운동|아침 공원. {name}이 매일 뛰는 아저씨에게 말을 건다.
 A|Assalomu alaykum, amaki! Har kuni shu yerda yugurasizmi?|안녕하세요, 아저씨! 매일 여기서 뛰세요?|gemma

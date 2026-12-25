@@ -101,8 +101,8 @@ A|Besh million, yana besh million, ikki yarim million, toʻrt yuz ming...|오백
 B|Jami oʻn ikki million toʻqqiz yuz ming soʻm.|다 해서 천이백구십만 숨이에요.
 A|Oyligim oʻn besh million... Millionerlik bir kunda tugadi.|제 월급이 천오백만인데… 백만장자 생활이 하루 만에 끝났네요.
 B|Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!|속상해하지 마세요. 이백십만이 남잖아요 — 아직도 백만장자예요!
-+|Oyiga qancha?|한 달에 얼마예요?|월세·요금을 물을 때
-+|Jami qancha?|다 해서 얼마예요?|합계를 물을 때
++|Ijaraga … qidiryapman.|월세로 …을 구하고 있어요.|방이나 집을 구할 때
++|Yana qanday xarajat bor?|또 어떤 비용이 있어요?|더 드는 돈을 물을 때
 +|Xafa boʻlmang.|속상해하지 마세요.|상대를 달랠 때
 @tv_06|Nilufar|sen과 siz · 고양이한테도 높임말?|친구 닐루파르의 집. {name}이 높임 siz 에서 반말 sen 으로 말을 놓는 법을 배우는데, 친구는 네 살 조카에게 siz 를 쓴다.
 # 주제: sen/siz 와 동사·서술 어미(-san/-siz, de/deng, kel/keling) — 고른 까닭: 높임이 낱말이 아니라 대명사와 어미 한 쌍으로 갈리고, 아이에게 siz 를 쓰는 관습이 한국어 높임과 어긋난다.

@@ -17,20 +17,20 @@
  "series": "토크버스 필수 회화",
  "written_by": "c",
  "expressions": [
-  "Oyiga qancha?",
-  "Jami qancha?",
+  "Ijaraga … qidiryapman.",
+  "Yana qanday xarajat bor?",
   "Xafa boʻlmang."
  ],
  "expression_notes": [
   {
-   "tl": "Oyiga qancha?",
-   "ko": "한 달에 얼마예요?",
-   "use": "월세·요금을 물을 때"
+   "tl": "Ijaraga … qidiryapman.",
+   "ko": "월세로 …을 구하고 있어요.",
+   "use": "방이나 집을 구할 때"
   },
   {
-   "tl": "Jami qancha?",
-   "ko": "다 해서 얼마예요?",
-   "use": "합계를 물을 때"
+   "tl": "Yana qanday xarajat bor?",
+   "ko": "또 어떤 비용이 있어요?",
+   "use": "더 드는 돈을 물을 때"
   },
   {
    "tl": "Xafa boʻlmang.",
