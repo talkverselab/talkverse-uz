@@ -8,12 +8,12 @@ _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌
 - 회화의 「누적 단어 포함」 단추도 뺌(베트남어 단어장을 우즈베크어 문장에 대던 것). 회화 앞 「새 단어」는 편 파일에 `lemmas` 가 생기면 나온다. 문장 표시는 `lib/widgets/lemma_text.dart`.
 - 파일 이름: `curriculum_uz.json`·`grammar/points_uz.json`·`turn_lock.json`·`tools/usage_catalog_uz.py`. 폴더 `dialogues/south/` 는 깔린 빌드 10 과 서버가 쓰는 자리 이름이라 그대로.
 - `tools/zealot_push.sh` 앱 이름·서명이 베트남어 앱 값이던 것을 고침(아직 이 도구로 올려 본 적은 없음).
-- **서버에는 아직 옛 자료 26개가 남음**. 지금 `script_publish.py` 를 돌리면 「빠짐 26」 — 올리기와 파일 삭제는 uk 를 거친다. 다음 빌드 때 같이.
+- **서버에는 아직 옛 자료 26개가 남음**. 지금 `script_publish.py` 를 돌리면 「빠짐 26」 — 빌드 11 이 나올 때 uk 가 정리하고 화면 목록도 uk 가 올린다. **그때까지 서버는 rev 10 그대로 둘 것.**
 - 빌드 10 이 쓰는 옛 문구 번역은 `data/i18n/compat.json` 에 남겨 묶음에 넣는다(빌드 10 을 쓰는 사람이 없어지면 지움).
 - 안드로이드 구독(5c6ef66): 기간을 바꾸면 옛 구독을 넘김. **실제 스토어 결제로는 시험 안 함**(상품 등록 전).
 - 그림 계획 21건 고침: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/uz.json`(고치기 전 사본 `~/talkverse/READY/backup_uz_plans_20261225/`). 그림은 안 그림.
 - 여자 학습자판 연애 상대: 해당 없음(학습자의 연애 상대가 나오는 편이 없고 여자판 줄도 없음).
-- **아이콘 「Uz」 시안** `assets/icon/uz_icon*.png`(`tools/make_icon_uz.py`) — 사용자 확인 뒤 pubspec `flutter_launcher_icons` 경로를 바꾸고 실행, `ios/Runner.xcodeproj/project.pbxproj` 는 git checkout.
+- **아이콘 = 「Oʻ」, 다른 언어 앱과 같은 공용 모양**(사용자 확정 12-25, 다음 빌드부터; 말풍선 「Uz」 시안은 버림). 다시 만들기: 저장소 루트에서 `~/.venvs/img/bin/python ~/talkverse/branding/make_icon.py "O‘" --font /System/Library/Fonts/HelveticaNeue.ttc --index 10`. 규격 `~/talkverse/branding/ICON_SPEC.md` — `flutter_launcher_icons` 는 쓰지 않음(뺐음).
 - `data/` 안의 옛 베트남어 작업 기록(`data/review`·`tts`·`cliff`…)은 앱에 안 들어가 그대로 둠.
 
 ## 12-25 토크버스 필수 회화 10편 서버에 올림 — 원고 rev 9 (사용자 승인, uk 전달 NOTICES 12-25)
