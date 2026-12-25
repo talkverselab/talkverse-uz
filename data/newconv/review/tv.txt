@@ -2,22 +2,22 @@
 # 줄: 화자|우즈베크어|한국어. 편 머리: @id|B 이름|한국어 제목|장면. 통째 표현: +|우즈베크어|한국어 뜻|언제 쓰는지
 # {name} = 학습자(A) 이름 자리 — 어미를 붙이지 않는다. A 를 성별이 드러나는 호칭(aka·opa·uka·singil)으로 부르지 않는다.
 # tv_01~05 = 전 언어 공통 주제(숫자·시간·요일·돈·큰 숫자), tv_06~10 = 우즈베크어를 배울 때 꼭 걸리는 다섯(sen/siz · 호칭 · 소유 어미+bor/yoʻq · 격 -ga/-da/-dan · 시제 -di/-yap-/-a-).
-# 전화번호는 지어낸 것, 값은 2026년 타슈켄트 어림값. 제미나이 검수 반영(2026-12-25, 검수 주고받기는 Opus 5.6 — data/newconv/gemini/tv/).
+# 전화번호는 지어낸 것이고 끝자리까지 부르지 않는다(사용자 결정 12-25), 값은 2026년 타슈켄트 어림값. 제미나이 검수 반영(2026-12-25, 검수 주고받기는 Opus 5.6 — data/newconv/gemini/tv/).
 @tv_01|Kamola|숫자 · 번호 좀 불러 주세요|휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다.
 # 주제: 숫자 0~9와 전화번호 부르기 — 고른 까닭: 번호를 주고받는 일은 첫 주에 겪고, 숫자는 한 자씩 또박또박 불러야 통한다.
 # B성별 f · 분야 life · 장소 수리점
 A|Assalomu alaykum. Telefonim buzildi.|안녕하세요. 휴대폰이 고장 났어요.
 B|Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.|안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.
-A|Bir-ikki-uch, toʻrt-besh, olti-yetti.|일이삼, 사오, 육칠이요.
+A|Bir-ikki-uch, toʻrt-besh, olti...|일이삼, 사오, 육…
 B|Sekinroq! Bitta-bitta ayting.|천천히요! 하나씩 불러 주세요.
 A|Bir, ikki, uch.|일, 이, 삼.
 B|Bir, ikki, uch. Keyin?|일, 이, 삼. 그다음은요?
-A|Toʻrt, besh. Olti, yetti.|사, 오. 육, 칠.
-B|Toʻrt, besh, olti, sakkiz?|사, 오, 육, 팔?
-A|Yoʻq, sakkiz emas. Yetti! Olti, yetti.|아니요, 팔 아니에요. 칠! 육, 칠.
-B|Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.|네. 다 되면 이 번호로 전화드릴게요.
+A|Toʻrt, besh, olti.|사, 오, 육.
+B|Toʻrt, besh, sakkiz?|사, 오, 팔?
+A|Yoʻq, sakkiz emas. Olti! Besh, olti.|아니요, 팔 아니에요. 육! 오, 육.
+B|Xoʻp, olti. Oxirgisi-chi? Mayli, keyin aytarsiz. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.|네, 육. 마지막은요? 뭐, 이따 알려 주세요. 다 되면 이 번호로 전화드릴게요.
 A|Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.|전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.
-B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, sakkiz, yetti, olti, besh, uch, nol.|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 팔, 칠, 육, 오, 삼, 영.
+B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, nol, yetti, sakkiz, nol...|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 영, 칠, 팔, 영…
 A|Qayerga yozaman? Telefonim sizda-ku!|어디다 적어요? 제 휴대폰은 거기 있잖아요!
 +|Raqamingizni ayting.|번호 불러 주세요.|전화번호를 물을 때
 +|Sekinroq!|천천히요!|상대 말이 너무 빠를 때

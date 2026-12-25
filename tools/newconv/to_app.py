@@ -37,6 +37,7 @@ def phon(w):
     while i < len(w):
         for n in (2, 1):
             p = w[i:i + n]
+            if p == 'ng' and w[i + 2:i + 3] == 'ʻ': continue   # ngʻ = n + gʻ (qoʻngʻiroq)
             if n == 2 and p in ('oʻ', 'gʻ', 'sh', 'ch', 'ng', 'ts') or n == 1 and (p in V or p in C or p == 'y'):
                 # 'ng' 뒤에 모음이 오고 n+g 로 갈리는 말은 드물어 한 소리로 본다
                 out.append(p); i += n; break

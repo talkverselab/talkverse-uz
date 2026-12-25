@@ -61,9 +61,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "tl": "Bir-ikki-uch, toʻrt-besh, olti-yetti.",
-   "rd": "비르-이크키-우치, 토르트-베시, 얼티-예트티.",
-   "ko": "일이삼, 사오, 육칠이요.",
+   "tl": "Bir-ikki-uch, toʻrt-besh, olti...",
+   "rd": "비르-이크키-우치, 토르트-베시, 얼티...",
+   "ko": "일이삼, 사오, 육…",
    "twist": false,
    "lemmas": []
   },
@@ -97,36 +97,36 @@
   {
    "num": 7,
    "speaker": "A",
-   "tl": "Toʻrt, besh. Olti, yetti.",
-   "rd": "토르트, 베시. 얼티, 예트티.",
-   "ko": "사, 오. 육, 칠.",
+   "tl": "Toʻrt, besh, olti.",
+   "rd": "토르트, 베시, 얼티.",
+   "ko": "사, 오, 육.",
    "twist": false,
    "lemmas": []
   },
   {
    "num": 8,
    "speaker": "B",
-   "tl": "Toʻrt, besh, olti, sakkiz?",
-   "rd": "토르트, 베시, 얼티, 사크키즈?",
-   "ko": "사, 오, 육, 팔?",
+   "tl": "Toʻrt, besh, sakkiz?",
+   "rd": "토르트, 베시, 사크키즈?",
+   "ko": "사, 오, 팔?",
    "twist": false,
    "lemmas": []
   },
   {
    "num": 9,
    "speaker": "A",
-   "tl": "Yoʻq, sakkiz emas. Yetti! Olti, yetti.",
-   "rd": "요크, 사크키즈 에마스. 예트티! 얼티, 예트티.",
-   "ko": "아니요, 팔 아니에요. 칠! 육, 칠.",
+   "tl": "Yoʻq, sakkiz emas. Olti! Besh, olti.",
+   "rd": "요크, 사크키즈 에마스. 얼티! 베시, 얼티.",
+   "ko": "아니요, 팔 아니에요. 육! 오, 육.",
    "twist": false,
    "lemmas": []
   },
   {
    "num": 10,
    "speaker": "B",
-   "tl": "Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.",
-   "rd": "호프. 타이여르 볼간다 슈 라캄가 콩ʻ이러크 킬라만.",
-   "ko": "네. 다 되면 이 번호로 전화드릴게요.",
+   "tl": "Xoʻp, olti. Oxirgisi-chi? Mayli, keyin aytarsiz. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.",
+   "rd": "호프, 얼티. 어히르기시-치? 마일리, 케인 아이타르시즈. 타이여르 볼간다 슈 라캄가 콘기러크 킬라만.",
+   "ko": "네, 육. 마지막은요? 뭐, 이따 알려 주세요. 다 되면 이 번호로 전화드릴게요.",
    "twist": false,
    "lemmas": []
   },
@@ -134,7 +134,7 @@
    "num": 11,
    "speaker": "A",
    "tl": "Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.",
-   "rd": "콩ʻ이러크 킬상기즈, 오징기즈가 투샤디. 부 라캄 슈 텔레펀니키.",
+   "rd": "콘기러크 킬상기즈, 오징기즈가 투샤디. 부 라캄 슈 텔레펀니키.",
    "ko": "전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.",
    "twist": false,
    "lemmas": []
@@ -142,9 +142,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "tl": "Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, sakkiz, yetti, olti, besh, uch, nol.",
-   "rd": "버이, 러스트-아! 운다 메닝 라카밈니 여지브 얼링: 토크키즈, 사크키즈, 예트티, 얼티, 베시, 우치, 널.",
-   "ko": "어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 팔, 칠, 육, 오, 삼, 영.",
+   "tl": "Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, nol, yetti, sakkiz, nol...",
+   "rd": "버이, 러스트-아! 운다 메닝 라카밈니 여지브 얼링: 토크키즈, 널, 예트티, 사크키즈, 널...",
+   "ko": "어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 영, 칠, 팔, 영…",
    "twist": false,
    "lemmas": []
   },

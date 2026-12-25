@@ -1,0 +1,24 @@
+당신은 타슈켄트 표준 우즈베크어 원어민 편집자입니다. 한국인 초급 학습자용 회화 한 편에서, 실제로 쓰일 수 있는 전화번호가 끝까지 나오지 않도록 여섯 줄(3·7·8·9·10·12)을 고쳤습니다. 고친 줄이 자연스럽고 문법에 맞는지, 앞뒤 대사와 이어지는지 봐 주세요. 글자는 라틴 표기이고 oʻ gʻ 는 U+02BB 입니다. {name} 은 학습자 이름 자리입니다.
+
+지킬 조건: 13줄, 화자 순서는 그대로. 어느 번호도 일곱 자리를 다 채우지 않음(여러 줄을 이어도, 잘못 들은 번호도). 끝은 말이 끊기는 것으로. 괄호 지시문 없음. 초급 낱말, 서로 siz.
+
+[tv_01] 숫자 · 번호 좀 불러 주세요 — 휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다. (B = Kamola, 여자 직원)
+1. A: Assalomu alaykum. Telefonim buzildi.  (안녕하세요. 휴대폰이 고장 났어요.)
+2. B: Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.  (안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.)
+3. A: Bir-ikki-uch, toʻrt-besh, olti...  (일이삼, 사오, 육…)
+4. B: Sekinroq! Bitta-bitta ayting.  (천천히요! 하나씩 불러 주세요.)
+5. A: Bir, ikki, uch.  (일, 이, 삼.)
+6. B: Bir, ikki, uch. Keyin?  (일, 이, 삼. 그다음은요?)
+7. A: Toʻrt, besh, olti.  (사, 오, 육.)
+8. B: Toʻrt, besh, sakkiz?  (사, 오, 팔?)
+9. A: Yoʻq, sakkiz emas. Olti! Besh, olti.  (아니요, 팔 아니에요. 육! 오, 육.)
+10. B: Xoʻp, olti. Oxirgi raqam-chi? Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.  (네, 육. 마지막 숫자는요? 다 되면 이 번호로 전화드릴게요.)
+11. A: Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.  (전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.)
+12. B: Voy, rost-a! Unda mening raqamimni yozib oling: toʻqqiz, nol, yetti, sakkiz, nol...  (어머, 그러네요! 그럼 제 번호를 적어 가세요. 구, 영, 칠, 팔, 영…)
+13. A: Qayerga yozaman? Telefonim sizda-ku!  (어디다 적어요? 제 휴대폰은 거기 있잖아요!)
+  표현: Raqamingizni ayting. / Sekinroq! / Yozib oling.
+
+물음
+① 고친 여섯 줄마다 「그대로」 또는 더 나은 문장과 까닭.
+② 특히 10번: 「마지막 숫자는요?」라고 묻고 바로 「이 번호로 전화할게요」로 넘어가는 것이 자연스러운가요? 어색하면 11번으로 이어지게 고친 10번을 한국어 뜻과 함께 써 주세요. Oxirgi raqam-chi? / Yana bitta raqam-chi? / Oxirgisi-chi? 가운데 무엇이 나은지도.
+③ 고치지 않은 줄은 심한 잘못이 있을 때만.

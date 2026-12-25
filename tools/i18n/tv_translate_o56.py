@@ -4,7 +4,7 @@
 검사: 개수·{자리표}·한글 없음. 실패한 언어는 합치지 않고 이름만 찍는다."""
 import json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-W = '/private/tmp/claude-501/s/191749049169/scratchpad/tvtr'; os.makedirs(W, exist_ok=True)
+W = os.environ.get('TMPDIR', '/tmp') + '/uz_tvtr'; os.makedirs(W, exist_ok=True)
 NAMES = {'de': 'German', 'en': 'English', 'es': 'Spanish', 'fil': 'Filipino', 'fr': 'French', 'hi': 'Hindi', 'id': 'Indonesian', 'it': 'Italian', 'ja': 'Japanese',
          'kk': 'Kazakh (Cyrillic)', 'km': 'Khmer', 'lo': 'Lao', 'mn': 'Mongolian (Cyrillic)', 'ms': 'Malay', 'my': 'Burmese', 'nl': 'Dutch', 'pt': 'Portuguese (Brazil)',
          'th': 'Thai', 'vi': 'Vietnamese', 'zh-Hant': 'Traditional Chinese (Taiwan)'}
