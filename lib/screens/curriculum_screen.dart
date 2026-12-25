@@ -117,17 +117,24 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   void initState() {
     super.initState();
     st.changed.addListener(_rebuild);
+    DialogueRepository.revision.addListener(_scriptChanged);
     _init();
   }
 
   @override
   void dispose() {
     st.changed.removeListener(_rebuild);
+    DialogueRepository.revision.removeListener(_scriptChanged);
     super.dispose();
   }
 
   void _rebuild() {
     if (mounted) setState(() {});
+  }
+
+  /// 서버 원고가 화면보다 늦게 왔다 — 돌아가는 표시 없이 조용히 다시 읽는다.
+  void _scriptChanged() {
+    if (mounted && !_loading) _reload(quiet: true);
   }
 
   Future<void> _init() async {
@@ -137,8 +144,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     await _reload();
   }
 
-  Future<void> _reload() async {
-    setState(() => _loading = true);
+  Future<void> _reload({bool quiet = false}) async {
+    if (!quiet) setState(() => _loading = true);
+    final rev = DialogueRepository.revision.value;
     // 단계 편 = 새 회화(방언별)·챗 대화에서 id 로 찾는다. 옛 레벨(ids 없음)은 1 = 새 회화 전부, 2 = 챗 전부
     final all = <Dialogue>[];
     _repoOf.clear();
@@ -171,6 +179,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       _all = all;
       _loading = false;
     });
+    if (rev != DialogueRepository.revision.value) await _reload(quiet: true); // 읽는 사이에 새 원고가 왔다
   }
 
   Dialogue? _byId(String did) {

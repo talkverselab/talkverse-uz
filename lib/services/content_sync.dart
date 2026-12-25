@@ -104,8 +104,15 @@ class ContentSync {
 
   Future<bool> _fetchManifests(SharedPreferences prefs) async {
     try {
-      final w = await _get(wordsManifestUrl);
-      final s = await _get(sceneManifestUrl);
+      // 목록들을 함께 받는다(차례로 받으면 그만큼 시작이 늦다). 방언 자리가 같은 주소면 한 번만
+      final audio = {
+        for (final u in audioManifestUrls.values.toSet())
+          u: _get(u).then<String?>((v) => v, onError: (Object err) {
+            debugPrint('ContentSync: 음성 매니페스트 없음 $err');
+            return null;
+          }),
+      };
+      final (w, s) = await (_get(wordsManifestUrl), _get(sceneManifestUrl)).wait;
       if (w == null || s == null) return false;
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
@@ -117,12 +124,7 @@ class ContentSync {
       _applyScene(s);
       await prefs.setString(_prefScene, s);
       for (final e in audioManifestUrls.entries) {
-        String? a;
-        try {
-          a = await _get(e.value);
-        } catch (err) {
-          debugPrint('ContentSync: 음성 매니페스트 없음 ${e.key} $err');
-        }
+        final a = await audio[e.value];
         if (a != null && _applyAudio(e.key, a)) {
           await prefs.setString('$_prefAudio${e.key}', a);
         } else {
@@ -216,6 +218,8 @@ class ContentSync {
       }
     }
     await Future.wait([for (var i = 0; i < _concurrency; i++) worker()]);
+    _dl?.close();
+    _dl = null;
     await _saveIndex();
     final left = _wanted.entries.where((e) => _index[e.key] != e.value).length;
     if (left == 0 && _wantedVersion != null) {
@@ -226,24 +230,25 @@ class ContentSync {
 
   void cancel() => _cancel = true;
 
+  HttpClient? _dl; // 내려받는 동안 함께 쓰는 연결(파일마다 새로 연결하지 않는다)
+
   Future<bool> _fetchFile(String key, String v) async {
     try {
       final f = File('${_dir!.path}/$key');
       await f.parent.create(recursive: true);
-      final client = HttpClient()..connectionTimeout = const Duration(seconds: 10);
-      try {
-        final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
-        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-uz/0.1');
-        final res = await req.close().timeout(const Duration(seconds: 40));
-        if (res.statusCode != 200) return false;
-        final tmp = File('${f.path}.part');
-        final sink = tmp.openWrite();
-        await res.pipe(sink);
-        await tmp.rename(f.path);
-        return true;
-      } finally {
-        client.close(force: true);
+      final client = _dl ??= HttpClient()..connectionTimeout = const Duration(seconds: 10);
+      final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-uz/0.1');
+      final res = await req.close().timeout(const Duration(seconds: 40));
+      if (res.statusCode != 200) {
+        await res.drain<void>();
+        return false;
       }
+      final tmp = File('${f.path}.part');
+      final sink = tmp.openWrite();
+      await res.pipe(sink);
+      await tmp.rename(f.path);
+      return true;
     } catch (e) {
       debugPrint('ContentSync: 받기 실패 $key $e');
       return false;

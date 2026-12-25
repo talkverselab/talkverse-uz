@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:flutter/foundation.dart' show ValueNotifier;
 
 import '../models/dialogue.dart';
 import '../../services/script_sync.dart';
@@ -30,11 +31,17 @@ class DialogueRepository {
 
   /// 서버에서 새 원고를 받았으면 읽어 둔 회화를 버린다(다음 load 때 다시 읽음).
   static void clearAll() {
+    _gen++;
     for (final r in all) {
       r._cache = null;
       r._inflight = null;
     }
+    revision.value++;
   }
+
+  /// 원고를 다시 읽어야 할 때마다 오른다 — 떠 있는 목록 화면이 듣고 새로 그린다(서버 원고가 첫 화면보다 늦게 올 때).
+  static final ValueNotifier<int> revision = ValueNotifier(0);
+  static int _gen = 0;
 
   List<Dialogue>? _cache;
   Future<List<Dialogue>>? _inflight;
@@ -45,6 +52,7 @@ class DialogueRepository {
   }
 
   Future<List<Dialogue>> _load() async {
+    final gen = _gen;
     const base = 'assets/data/dialogues/south/';
     final files = ((json.decode(await _read(_assetPath)) as Map<String, dynamic>)['episodes'] as List<dynamic>).cast<String>();
     final out = <Dialogue>[];
@@ -53,6 +61,7 @@ class DialogueRepository {
       final seg = files[i].split('/');
       out.add(Dialogue.fromEpisode(e, i + 1, domain: seg.length >= 3 ? seg[seg.length - 2] : ''));
     }
-    return _cache = out;
+    if (gen == _gen) _cache = out; // 읽는 사이에 새 원고가 왔으면 옛 것을 간직하지 않는다
+    return out;
   }
 }

@@ -87,13 +87,19 @@ class UiLang {
     notifier.value = c;
   }
 
+  /// 서버 원고를 새로 받은 뒤 번역 묶음을 다시 읽는다.
+  static Future<void> reload() => _load0(fetch: false);
+
   static Future<void> _load() => _load0();
 
   static Future<void> _load0({bool fetch = true}) async {
-    _memo.clear();
-    _s = const {};
-    _t = const [];
-    if (code == 'ko') return;
+    final lang = code;
+    if (lang == 'ko') {
+      _memo.clear();
+      _s = const {};
+      _t = const [];
+      return;
+    }
     final s = <String, String>{};
     final t = <(RegExp, String)>[];
     // 화면 문구 묶음(앱 안 + 서버 원고) → 학습 자료 뜻풀이 묶음(기기에 받아 둔 것, 고른 언어 것만)
@@ -112,7 +118,6 @@ class UiLang {
         }
       } catch (_) {}
     }
-    _content = content;
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
@@ -134,6 +139,10 @@ class UiLang {
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
     }
+    if (lang != code) return; // 읽는 사이에 언어를 바꿨다
+    // 다 읽은 뒤 한꺼번에 바꾼다 — 화면이 떠 있을 때 다시 읽어도 한국어가 비치지 않게
+    _memo.clear();
+    _content = content;
     _s = s;
     _t = t;
     if (fetch) {

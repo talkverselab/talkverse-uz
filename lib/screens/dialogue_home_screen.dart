@@ -130,7 +130,9 @@ class DialogueLevelScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, level.title, sub: level.sub),
-      body: FutureBuilder<Map<String, List<DomainItem>>>(
+      body: ValueListenableBuilder<int>(
+        valueListenable: DialogueRepository.revision, // 서버 원고가 늦게 오면 목록을 다시 읽는다
+        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
           future: loadDomains(level),
           builder: (context, snap) {
             final by = snap.data;
@@ -151,6 +153,7 @@ class DialogueLevelScreen extends StatelessWidget {
               ),
             );
           },
+        ),
       ),
     );
   }
@@ -196,7 +199,9 @@ class DialogueDomainScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppTheme.washed,
       appBar: _bar(context, '${domainEmoji(domain)} ${UiLang.tr(domainLabel(domain))}'.trim(), sub: level.title),
-      body: FutureBuilder<Map<String, List<DomainItem>>>(
+      body: ValueListenableBuilder<int>(
+        valueListenable: DialogueRepository.revision, // 서버 원고가 늦게 오면 목록을 다시 읽는다
+        builder: (context, _, _) => FutureBuilder<Map<String, List<DomainItem>>>(
           future: loadDomains(level),
           builder: (context, snap) {
             final by = snap.data;
@@ -239,6 +244,7 @@ class DialogueDomainScreen extends StatelessWidget {
               ),
             );
           },
+        ),
       ),
     );
   }

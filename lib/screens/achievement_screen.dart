@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart' hide Text;
+import '../data/repositories/dialogue_repository.dart';
 import '../core/tr_text.dart';
 
 import '../core/platform.dart';
@@ -10,9 +11,9 @@ class AchBuilder extends StatelessWidget {
   final Widget Function(BuildContext, AchSnapshot?) builder;
   const AchBuilder({super.key, required this.builder});
   @override
-  Widget build(BuildContext context) => ValueListenableBuilder<int>(
-        valueListenable: Achieve.tick,
-        builder: (context, n, _) => FutureBuilder<AchSnapshot>(key: ValueKey(n), future: Achieve.cached(), builder: (context, s) => builder(context, s.data)),
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: Listenable.merge([Achieve.tick, DialogueRepository.revision]),
+        builder: (context, _) => FutureBuilder<AchSnapshot>(key: ValueKey((Achieve.tick.value, DialogueRepository.revision.value)), future: Achieve.cached(), builder: (context, s) => builder(context, s.data)),
       );
 }
 
