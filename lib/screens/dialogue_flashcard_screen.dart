@@ -246,7 +246,7 @@ class _DialogueFlashcardScreenState extends State<DialogueFlashcardScreen>
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Text(l.isA ? 'Tiếng Việt · 남성' : 'Tiếng Việt · 여성',
+            Text('Oʻzbekcha',
                 style: TextStyle(
                     color: AppTheme.washed.withValues(alpha: 0.7),
                     fontSize: 12,
