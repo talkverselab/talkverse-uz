@@ -2,11 +2,11 @@
 
 _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌드 10(아래 첫 절)** · 2026-12-10 사용자 지시(uk 전달)로 세션 닫음 — 화면 리뷰 통과(uk 판정, 빌드 7) 뒤 심사 4건(빌드 8)·영어 화면 확인(빌드 9)까지, 심사 제출 대기. 다시 열기 = `~/logs/rc/start_uz_lab.sh`._
 
-## ▶ 지금 상태 (12-25 17:05)
+## ▶ 지금 상태 (12-25 18:30)
 - **빌드 11 나옴**: 커밋 fc85119, https://apps.talkverse.uk/op1L2/1533 , 서명 SHA-1 아래 「앱 운영 사실」 값과 같음, 시험 46개 통과. 폰에서 켜 본 확인은 아직 없음(첫 실행 언어·새 아이콘 「Oʻ」·구독 바꾸기 실구매).
 - **서버 원고 rev 11**(12-25): 화면 문구 20개 언어·`grammar/points_uz.json` 올리고 옛 베트남어 자료 26개를 목록에서 뺌(uk 확인). 다시 받아 52개 해시 모두 일치. 서버 파일 자체는 남아 있음. 전 사본 `~/talkverse/READY/backup_uz_script_rev10_20261225/`. 화면 목록 30쪽은 uk 가 올림.
 - **서버 원고 rev 12**(12-25 저녁): 필수 회화 1편(tv_01) 두 사람 전화번호를 끝자리까지 부르지 않게(사용자 결정) — 3·7·8·9·10·12줄, 대사 Fable, 제미나이 검수(`data/newconv/gemini/tv/*_phone1225.txt`), 20개 언어 번역. 한글 독음 「콩ʻ이러크」 → 「콘기러크」(to_app.py 의 ngʻ 처리)도 고침. 전 사본 `READY/backup_uz_script_rev11_20261225/`(번역 묶음 포함). 녹음이 없어 다시 녹음할 줄 없음. **빌드 11 앱 안 원고는 옛 번호 그대로**라 서버에서 받아야 바뀜 → 다음 빌드 때 저절로 들어감.
-- 아이폰(TestFlight): 커밋 fc85119 를 따로 꺼낸 폴더(git worktree, 세션 임시 폴더 `uz_ios`)에서 `build_turn.sh` 줄 서는 중 — 끝나면 `git worktree remove`. PC 백업은 PC 재개 뒤. 스토어 제출은 지시 없음.
+- **아이폰 = 0.1.0 (2612251825)** App Store Connect 올림(12-25 18:29, 안드로이드 11 과 같은 커밋 fc85119, Sign in with Apple 권한 들어 있음). TestFlight 에 뜨는지·기기 실행은 확인 전. APK·IPA 둘 다 PC 백업 안 함(PC 재개 뒤, 파일은 치웠으니 IPA 는 다시 만들어야 함). 심사 제출은 지시 없음.
 
 ## 12-25 베트남어 앱 잔재 정리 · 회화 문화 점검 8건 · 안드로이드 구독 넘기기 (사용자 결정, uk 전달 앱 비교)
 - **회화 8건**(l1_sh_01·12·16·19, tv_01·tv_05) 고침 → 제미나이 검수 → 20개 언어 번역 → **서버 원고 rev 10**. 올리기 전 사본 `~/talkverse/READY/backup_uz_script_rev9_20261225/`. 올린 뒤 다시 받아 해시 전부 일치.
@@ -50,7 +50,7 @@ _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌
 ## 지금 상태 (2026-12-10 닫을 때)
 - **안드로이드 최종 = 빌드 9**(0.1.0+9, 커밋 318a6e1, 12-10) Zealot https://apps.talkverse.uk/op1L2/1324 — 영어 화면 네 곳 확인(`READY/EN_SCREEN_CHECK.md`): 언어감각·어근·글자 메뉴는 uz 에 없음(Scope 숨김), 커리큘럼·홈·회화·이용권 영어 컷 9장에 한글 0(`integration_test/en_check_test.dart`, 컷 `READY/shots/uz/en_check/`). 고친 것: 이용권 갱신 문구를 기간별 문장으로(「every 1 month」), 영어 「1 episodes」 → 단수(`UiLang._enOne`). PC 백업은 PC 이전 중이라 빌드 9 는 안 함. 고친 뒤 다시 찍기는 12-10 18:50 사용자 지시(토큰 절약)로 멈춤 — 단수·갱신 문구는 화면으로 확인 안 함.
 - 빌드 8(커밋 1c2d191) https://apps.talkverse.uk/op1L2/1226 — 빌드 7(op1L2/1017) 위에 uk 12-10 심사 4건: ① 로그인 화면 아래 동의 문구 + 이용약관·개인정보처리방침 링크(`LegalLinks(lead:)`, 20개 언어 번역은 id 앱 것) ② 이용권 창을 열 때 상품을 못 받았으면 그때 받기(겹침 방지·10초 제한, `Purchase.reloadProducts`) → 실패면 「다시 시도/닫기」 ③ 아래 탭 이름은 12-08 부터 `UiLang.tr` 이라 고칠 것 없음 ④ 화면 언어를 바꿔도 내려받기 화면이 다시 안 나옴(`SyncScreen.passed`). 로그인 컷 `READY/shots/uz/22_login_consent_ko.png`(`integration_test/login_shot_test.dart`). · PC 백업 `D:\OneDrive\app project\uz\uz-latest.apk` · `~/talkverse/BUILD_DONE.tsv` 기록. 빌드 6 은 옛 로그인 흐름이라 무시.
-- **iOS 최종 = 0.1.0 (2612081447)** App Store Connect 업로드 성공(커밋 92fd288 기준 — 빌드 8·9 의 고침은 아직 iOS 에 없음, 제출 전에 `bash tools/ios_release.sh` 로 다시 올릴 것). 번들 ID 포털 등록·앱 레코드(사용자) 끝.
+- **(옛것, 위 12-25 가 최신) iOS = 0.1.0 (2612081447)** App Store Connect 업로드 성공(커밋 92fd288 기준 — 빌드 8·9 의 고침은 아직 iOS 에 없음, 제출 전에 `bash tools/ios_release.sh` 로 다시 올릴 것). 번들 ID 포털 등록·앱 레코드(사용자) 끝.
 - **uk 화면 리뷰 통과**(빌드 7, 뜻풀이 20/20, 2차 화면). 화면은 `~/talkverse/READY/shots/uz/`(21장 + sheet_1~3 + uk REVIEW.md). 통합 앱 빌드 때까지 대기.
 - **서버 원고 rev 7**(지금은 10, 맨 위 절)(`/art/script/uz`, `assets/data/script_rev.json`). 커리큘럼 `api/curriculum/uz` 는 서버 rev 0 → 앱 안 것 사용.
 - 내용: 회화 L1 20편(무료 앞 10편). 화면 문구 20개 언어·L1 뜻풀이 335문장 × 20개 언어 다 채움(짝 수 검사 0건 어긋남, `READY/uz.md`). 남은 번역 없음 — 번역 검사에서 언어마다 「빈 것 3개」는 `ui_src.json` 에 잘못 뽑힌 정규식이라 무시.
