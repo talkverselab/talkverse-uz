@@ -602,7 +602,16 @@
 "사마르칸트행 기차표 사기": "Acheter un billet de train pour Samarcande",
 "나브루즈(봄 명절) 인사 배우기": "Apprendre les vœux de Navrouz (fête du printemps)",
 "아틀라스 원단으로 옷 맞추기": "Faire faire un vêtement en soie atlas",
-"플로프 먹는 법 배우기": "Apprendre à manger le plov"
+"플로프 먹는 법 배우기": "Apprendre à manger le plov",
+"그림·음성 내려받기": "Télécharger les images et l’audio",
+"그림·음성을 내려받는 중": "Téléchargement des images et de l’audio",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Enregistrez l’audio des dialogues et les images sur votre appareil pour les écouter et les voir aussitôt, sans attendre.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Nous recommandons de télécharger en Wi-Fi. Si vous choisissez « Plus tard », rien n’est téléchargé et vous pourrez le faire à tout moment dans les Réglages.",
+"그만 받기": "Arrêter le téléchargement",
+"모두 받았어요.": "Tout est téléchargé.",
+"다시 받기": "Télécharger à nouveau",
+"앱 열기": "Ouvrir l’appli",
+"탭해서 확인": "Touchez pour vérifier"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -727,6 +736,8 @@
 "🔥 {0}일 연속": "🔥 {0} jours d'affilée",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Vous étudiez chaque jour depuis {0} jours. Bravo !",
 "그림 {0}장 · 약 {1}MB": "{0} images · environ {1} Mo",
-"{0}편 · 들은 편 {1}": "{0} épisodes · {1} écoutés"
+"{0}편 · 들은 편 {1}": "{0} épisodes · {1} écoutés",
+"파일 {0}개를 받지 못했어요.": "Fichiers non téléchargés : {0}",
+"파일 {0}개 · 약 {1}MB": "Fichiers : {0} · environ {1} Mo"
 }
 }

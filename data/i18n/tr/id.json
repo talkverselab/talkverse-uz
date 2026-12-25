@@ -602,7 +602,16 @@
 "사마르칸트행 기차표 사기": "Membeli tiket kereta ke Samarkand",
 "나브루즈(봄 명절) 인사 배우기": "Belajar ucapan selamat Navruz (perayaan musim semi)",
 "아틀라스 원단으로 옷 맞추기": "Menjahitkan baju dari kain sutra atlas",
-"플로프 먹는 법 배우기": "Belajar cara makan plov"
+"플로프 먹는 법 배우기": "Belajar cara makan plov",
+"그림·음성 내려받기": "Unduh gambar & audio",
+"그림·음성을 내려받는 중": "Mengunduh gambar & audio",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Simpan audio percakapan dan gambar di perangkat agar bisa langsung didengar dan dilihat tanpa menunggu.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Disarankan mengunduh lewat Wi-Fi. Jika memilih “Nanti”, tidak ada yang diunduh, dan Anda bisa mengunduhnya kapan saja di Pengaturan.",
+"그만 받기": "Berhenti mengunduh",
+"모두 받았어요.": "Semua sudah diunduh.",
+"다시 받기": "Unduh lagi",
+"앱 열기": "Buka aplikasi",
+"탭해서 확인": "Ketuk untuk memeriksa"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -727,6 +736,8 @@
 "🔥 {0}일 연속": "🔥 {0} hari beruntun",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Sudah {0} hari belajar setiap hari. Hebat!",
 "그림 {0}장 · 약 {1}MB": "{0} gambar · sekitar {1}MB",
-"{0}편 · 들은 편 {1}": "{0} episode · {1} didengarkan"
+"{0}편 · 들은 편 {1}": "{0} episode · {1} didengarkan",
+"파일 {0}개를 받지 못했어요.": "{0} file gagal diunduh.",
+"파일 {0}개 · 약 {1}MB": "{0} file · sekitar {1}MB"
 }
 }

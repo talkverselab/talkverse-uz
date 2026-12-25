@@ -13,8 +13,8 @@ import '../core/embed_env.dart';
 ///
 /// - 시작 때 매니페스트 둘(단어 그림 `/art/uz/manifest`, 장면 컷 `/art/uz/scene/manifest`)을 받아
 ///   기기에 맞는 크기(폰 584·512, 태블릿 1168·512)의 파일 목록을 만들고, 그 목록의 `?v=` 해시로 **그림 버전**을 계산한다.
-/// - 저장된 버전과 다르면(처음 설치 포함) 로딩 화면(`SyncScreen`)에서 바뀐 파일만 내려받는다(같은 `?v=` 는 건너뜀).
-///   「나중에」를 누르면 앱을 먼저 열고 뒤에서 계속 받는다 — 아직 없는 그림은 네트워크로 바로 보인다.
+/// - 저장된 버전과 다르면(처음 설치 포함) `SyncScreen` 이 개수·크기를 보이고 묻는다. 「지금 받기」를 눌러야 바뀐 파일만 받는다(같은 `?v=` 는 건너뜀).
+///   「나중에」는 받지 않고 앱을 연다 — 같은 버전은 켤 때 다시 묻지 않고, 설정에서 이어 받는다(사용자 승인 12-25). 없는 것은 네트워크로 바로 보고 듣는다.
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
 /// - 이 앱은 회화·단어를 번들 JSON 에서 바로 읽어 DB 버전 번호가 필요 없다.
@@ -50,6 +50,7 @@ class ContentSync {
   };
   static final _prefAudio = pk('art_audio_manifest_v1_'); // + 방언
   static final _prefVersion = pk('art_version_v1');
+  static final _prefLater = pk('art_later_version_v1'); // 「나중에」를 고른 판([_askVersion])
   static final _prefScene = pk('art_scene_manifest_v1');
   static const _concurrency = 6;
 
@@ -59,6 +60,7 @@ class ContentSync {
   final Map<String, String> _wanted = {}; // 키 → v (이번 버전 목록)
   String _base = 'https://auth.talkverse.uk/art';
   String? _wantedVersion;
+  String? _askVersion; // 서버에 있는 것 전체의 판 — 학습자 성별만 바꿔도 달라지는 _wantedVersion 과 달리 서버가 바뀔 때만 달라진다
   bool _large = false;
   bool _cancel = false;
   String _region = 'south';
@@ -76,7 +78,7 @@ class ContentSync {
       _dir = Directory('${(await getApplicationSupportDirectory()).path}/${pk('art')}');
       if (!await _dir!.exists()) await _dir!.create(recursive: true);
       final f = File('${_dir!.path}/index.json');
-      if (await f.exists()) _index.addAll((json.decode(await f.readAsString()) as Map).cast<String, String>());
+      if (_index.isEmpty && await f.exists()) _index.addAll((json.decode(await f.readAsString()) as Map).cast<String, String>());
     } catch (e) {
       debugPrint('ContentSync: 색인 읽기 실패 $e');
     }
@@ -96,11 +98,20 @@ class ContentSync {
     }
     final missing = _wanted.entries.where((e) => _index[e.key] != e.value).length;
     final stored = prefs.getString(_prefVersion);
-    final need = missing > 0 && stored != _wantedVersion;
-    progress.value = SyncProgress(need ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
-    if (!need && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
+    final need = missing > 0 && stored != _wantedVersion && prefs.getString(_prefLater) != _askVersion;
+    progress.value = SyncProgress(missing > 0 ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
+    if (missing == 0 && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
     return need;
   }
+
+  /// 설정에서 열 때 — 목록을 새로 받아 남은 것을 다시 센다(받지는 않는다). 목록을 못 받으면 false.
+  Future<bool> recheck({required String region, required bool female}) async {
+    await init(large: _large, region: region, female: female);
+    return progress.value.phase != 'offline';
+  }
+
+  /// 아직 기기에 없는(또는 바뀐) 파일 수.
+  int get remaining => _wanted.entries.where((e) => _index[e.key] != e.value).length;
 
   Future<bool> _fetchManifests(SharedPreferences prefs) async {
     try {
@@ -133,13 +144,22 @@ class ContentSync {
         }
       }
       final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
-      _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
+      _wantedVersion = _hash(keys);
+      _askVersion = _hash({
+        ...keys.where((k) => !k.startsWith('audio/')),
+        for (final eps in audioIndex.values)
+          for (final turns in eps.values)
+            for (final voices in turns.values)
+              for (final l in voices.values) l.key,
+      }.toList()..sort());
       return true;
     } catch (e) {
       debugPrint('ContentSync: 매니페스트 실패 $e');
       return false;
     }
   }
+
+  static String _hash(List<String> keys) => sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
 
   /// 음성 매니페스트 → 색인 + 받을 목록(지금 방언·학습자 성별 판만).
   bool _applyAudio(String region, String body) {
@@ -193,7 +213,12 @@ class ContentSync {
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
-  Future<void> download() => _running ??= _download().whenComplete(() => _running = null);
+  bool get downloading => _running != null && !_cancel;
+  Future<void> download() {
+    final r = _running;
+    if (r != null && _cancel) return r.then((_) => download()); // 멈추는 중이면 다 멈춘 뒤 새로 시작
+    return _running ??= _download().whenComplete(() => _running = null);
+  }
 
   Future<void> _download() async {
     _cancel = false;
@@ -208,8 +233,9 @@ class ContentSync {
         if (await _fetchFile(e.key, e.value)) {
           _index[e.key] = e.value;
           since++;
+          done++;
         }
-        done++;
+        if (_cancel) break;
         progress.value = SyncProgress('download', done, _wanted.length, true);
         if (since >= 20) {
           since = 0;
@@ -221,14 +247,26 @@ class ContentSync {
     _dl?.close();
     _dl = null;
     await _saveIndex();
-    final left = _wanted.entries.where((e) => _index[e.key] != e.value).length;
+    final left = remaining;
     if (left == 0 && _wantedVersion != null) {
       (await SharedPreferences.getInstance()).setString(_prefVersion, _wantedVersion!);
     }
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
 
-  void cancel() => _cancel = true;
+  /// 받기를 정말 멈춘다 — 받던 연결도 끊는다. 다 받은 파일은 남아 다음에 이어 받는다.
+  void cancel() {
+    if (_running == null) return;
+    _cancel = true;
+    _dl?.close(force: true);
+  }
+
+  /// 「나중에」·「그만 받기」 — 멈추고, 이 판은 켤 때 다시 묻지 않는다(설정에서 이어 받기).
+  Future<void> later() async {
+    cancel();
+    final v = _askVersion;
+    if (v != null) await (await SharedPreferences.getInstance()).setString(_prefLater, v);
+  }
 
   HttpClient? _dl; // 내려받는 동안 함께 쓰는 연결(파일마다 새로 연결하지 않는다)
 
@@ -293,13 +331,14 @@ class ContentSync {
     }
   }
 
-  /// 이번 버전 그림 수·대략 크기(MB) — 로딩 화면 안내용.
+  /// 남은 파일 수·대략 크기(MB) — 묻는 화면 안내용. 음성 평균 37KB = 12-25 서버 파일 400개 실측.
+  /// 그림은 아직 서버에 0장이라 잰 값이 없다 — 올리면 재서 고칠 것(지금 값은 다른 언어앱 실측 ko 35·116·21KB).
   (int, int) get estimate {
-    final n = _wanted.length;
-    final cuts = _wanted.keys.where((k) => k.startsWith('scene/')).length;
-    final aud = _wanted.keys.where((k) => k.startsWith('audio/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + aud * 42 + (n - cuts - aud) * 27) ~/ 1024;
-    return (n, mb);
+    final keys = [for (final e in _wanted.entries) if (_index[e.key] != e.value) e.key];
+    final cuts = keys.where((k) => k.startsWith('scene/')).length;
+    final aud = keys.where((k) => k.startsWith('audio/')).length;
+    final kb = cuts * (_large ? 116 : 35) + aud * 37 + (keys.length - cuts - aud) * 21;
+    return (keys.length, (kb / 1024).ceil());
   }
 }
 

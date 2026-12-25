@@ -602,7 +602,16 @@
 "사마르칸트행 기차표 사기": "Mua vé tàu đi Samarkand",
 "나브루즈(봄 명절) 인사 배우기": "Học lời chúc Navruz (lễ hội mùa xuân)",
 "아틀라스 원단으로 옷 맞추기": "Đặt may quần áo bằng lụa atlas",
-"플로프 먹는 법 배우기": "Học cách ăn cơm plov"
+"플로프 먹는 법 배우기": "Học cách ăn cơm plov",
+"그림·음성 내려받기": "Tải hình ảnh và âm thanh",
+"그림·음성을 내려받는 중": "Đang tải hình ảnh và âm thanh",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "Lưu sẵn âm thanh hội thoại và hình ảnh vào máy để nghe và xem ngay, không phải chờ.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Nên tải qua Wi-Fi. Nếu chọn “Để sau”, ứng dụng sẽ không tải, và bạn có thể tải bất cứ lúc nào trong Cài đặt.",
+"그만 받기": "Dừng tải",
+"모두 받았어요.": "Đã tải xong tất cả.",
+"다시 받기": "Tải lại",
+"앱 열기": "Mở ứng dụng",
+"탭해서 확인": "Chạm để kiểm tra"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -727,6 +736,8 @@
 "🔥 {0}일 연속": "🔥 {0} ngày liên tiếp",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Bạn đã học mỗi ngày suốt {0} ngày. Tuyệt vời!",
 "그림 {0}장 · 약 {1}MB": "{0} hình · khoảng {1} MB",
-"{0}편 · 들은 편 {1}": "{0} tập · đã nghe {1}"
+"{0}편 · 들은 편 {1}": "{0} tập · đã nghe {1}",
+"파일 {0}개를 받지 못했어요.": "Không tải được {0} tệp.",
+"파일 {0}개 · 약 {1}MB": "{0} tệp · khoảng {1}MB"
 }
 }

@@ -602,7 +602,16 @@
 "사마르칸트행 기차표 사기": "Pagbili ng tiket ng tren papuntang Samarkand",
 "나브루즈(봄 명절) 인사 배우기": "Pag-aaral ng mga pagbati sa Navruz (pista ng tagsibol)",
 "아틀라스 원단으로 옷 맞추기": "Pagpapatahi ng damit mula sa telang seda na atlas",
-"플로프 먹는 법 배우기": "Pag-aaral kung paano kumain ng plov"
+"플로프 먹는 법 배우기": "Pag-aaral kung paano kumain ng plov",
+"그림·음성 내려받기": "I-download ang mga larawan at audio",
+"그림·음성을 내려받는 중": "Dina-download ang mga larawan at audio",
+"회화 음성과 그림을 기기에 받아 두면 기다리지 않고 바로 듣고 볼 수 있어요.": "I-save sa device ang audio ng mga usapan at mga larawan para marinig at makita agad nang hindi naghihintay.",
+"와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고, 설정에서 언제든 받을 수 있어요.": "Inirerekomendang mag-download gamit ang Wi-Fi. Kung pipiliin ang “Mamaya na”, walang ida-download, at puwede kang mag-download anumang oras sa Settings.",
+"그만 받기": "Ihinto ang pag-download",
+"모두 받았어요.": "Na-download na ang lahat.",
+"다시 받기": "I-download muli",
+"앱 열기": "Buksan ang app",
+"탭해서 확인": "I-tap para tingnan"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -727,6 +736,8 @@
 "🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!",
 "그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB",
-"{0}편 · 들은 편 {1}": "{0} episode · {1} napakinggan"
+"{0}편 · 들은 편 {1}": "{0} episode · {1} napakinggan",
+"파일 {0}개를 받지 못했어요.": "Hindi na-download ang {0} file.",
+"파일 {0}개 · 약 {1}MB": "{0} file · mga {1}MB"
 }
 }

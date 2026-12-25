@@ -3,120 +3,240 @@
   "회화 L1 20편 전부(무료는 10편)": "Alle 20 L1-Dialoge (10 kostenlos)",
   "누적 단어 포함": "Bisherige Wörter einbeziehen",
   "(이 방언에 없는 편)": "(Folge in diesem Dialekt nicht vorhanden)",
-  "뜻으로 맞는 것을 고르세요.": "Wähle die passende Bedeutung."
+  "뜻으로 맞는 것을 고르세요.": "Wähle die passende Bedeutung.",
+  "그림 내려받는 중": "Bilder werden heruntergeladen",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Die Bilder werden nur beim ersten Mal heruntergeladen. Danach öffnet es sich sofort.",
+  "그림 내려받기": "Bilder herunterladen",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wir empfehlen den Download über WLAN. Mit „Später“ wird nichts heruntergeladen und die App geöffnet.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} Bilder · ca. {3} MB",
+  "그림 {0}장 · 약 {1}MB": "{0} Bilder · ca. {1} MB"
  },
  "en": {
   "회화 L1 20편 전부(무료는 10편)": "All 20 L1 dialogues (10 free)",
   "누적 단어 포함": "Include cumulative words",
   "(이 방언에 없는 편)": "(Episode not available in this dialect)",
-  "뜻으로 맞는 것을 고르세요.": "Choose the correct meaning."
+  "뜻으로 맞는 것을 고르세요.": "Choose the correct meaning.",
+  "그림 내려받는 중": "Downloading pictures",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Pictures are downloaded only the first time. After that, it opens right away.",
+  "그림 내려받기": "Download pictures",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "We recommend downloading on Wi‑Fi. Choose \"Later\" to open the app without downloading.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} pictures · about {3}MB",
+  "그림 {0}장 · 약 {1}MB": "{0} pictures · about {1} MB"
  },
  "es": {
   "회화 L1 20편 전부(무료는 10편)": "Los 20 diálogos de L1 (10 gratis)",
   "누적 단어 포함": "Incluir palabras acumuladas",
   "(이 방언에 없는 편)": "(episodio no disponible en este dialecto)",
-  "뜻으로 맞는 것을 고르세요.": "Elige el significado correcto."
+  "뜻으로 맞는 것을 고르세요.": "Elige el significado correcto.",
+  "그림 내려받는 중": "Descargando imágenes",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Las imágenes se descargan solo la primera vez. Después se abre al instante.",
+  "그림 내려받기": "Descargar imágenes",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Te recomendamos descargar con wifi. Si eliges «Más tarde», la app se abre sin descargar.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} imágenes · aprox. {3} MB",
+  "그림 {0}장 · 약 {1}MB": "{0} imágenes · unos {1} MB"
  },
  "fil": {
   "회화 L1 20편 전부(무료는 10편)": "Lahat ng 20 diyalogo sa L1 (10 libre)",
   "누적 단어 포함": "Kasama ang mga naipong salita",
   "(이 방언에 없는 편)": "(Wala ang episode na ito sa diyalektong ito)",
-  "뜻으로 맞는 것을 고르세요.": "Piliin ang tamang kahulugan."
+  "뜻으로 맞는 것을 고르세요.": "Piliin ang tamang kahulugan.",
+  "그림 내려받는 중": "Dina-download ang mga larawan",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Sa unang beses lang ida-download ang mga larawan. Sa susunod, bubukas na agad.",
+  "그림 내려받기": "I-download ang mga larawan",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Inirerekomendang mag-download sa Wi‑Fi. Piliin ang \"Mamaya na\" para buksan ang app nang hindi nagda-download.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} larawan · mga {3}MB",
+  "그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB"
  },
  "fr": {
   "회화 L1 20편 전부(무료는 10편)": "Les 20 dialogues de L1 (10 gratuits)",
   "누적 단어 포함": "Inclure les mots cumulés",
   "(이 방언에 없는 편)": "(épisode absent dans ce dialecte)",
-  "뜻으로 맞는 것을 고르세요.": "Choisissez le bon sens."
+  "뜻으로 맞는 것을 고르세요.": "Choisissez le bon sens.",
+  "그림 내려받는 중": "Téléchargement des images",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Les images ne sont téléchargées que la première fois. Ensuite, l'ouverture est immédiate.",
+  "그림 내려받기": "Télécharger les images",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Nous conseillons de télécharger en Wi‑Fi. Choisissez « Plus tard » pour ouvrir l'app sans télécharger.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} images · environ {3} Mo",
+  "그림 {0}장 · 약 {1}MB": "{0} images · environ {1} Mo"
  },
  "hi": {
   "회화 L1 20편 전부(무료는 10편)": "L1 के सभी 20 संवाद (10 मुफ़्त)",
   "누적 단어 포함": "अब तक के शब्द शामिल",
   "(이 방언에 없는 편)": "(इस बोली में यह एपिसोड नहीं है)",
-  "뜻으로 맞는 것을 고르세요.": "सही अर्थ चुनें।"
+  "뜻으로 맞는 것을 고르세요.": "सही अर्थ चुनें।",
+  "그림 내려받는 중": "चित्र डाउनलोड हो रहे हैं",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "चित्र सिर्फ़ पहली बार डाउनलोड होते हैं। अगली बार से तुरंत खुलेगा।",
+  "그림 내려받기": "चित्र डाउनलोड करें",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "वाई-फ़ाई पर डाउनलोड करने की सलाह है। \"बाद में\" चुनने पर बिना डाउनलोड किए ऐप खुलेगा।",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} चित्र · लगभग {3}MB",
+  "그림 {0}장 · 약 {1}MB": "{0} चित्र · लगभग {1}MB"
  },
  "id": {
   "회화 L1 20편 전부(무료는 10편)": "Semua 20 dialog L1 (10 gratis)",
   "누적 단어 포함": "Termasuk kata kumulatif",
   "(이 방언에 없는 편)": "(Episode tidak ada di dialek ini)",
-  "뜻으로 맞는 것을 고르세요.": "Pilih yang artinya tepat."
+  "뜻으로 맞는 것을 고르세요.": "Pilih yang artinya tepat.",
+  "그림 내려받는 중": "Mengunduh gambar",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Gambar hanya diunduh sekali di awal. Selanjutnya langsung terbuka.",
+  "그림 내려받기": "Unduh gambar",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Sebaiknya unduh lewat Wi‑Fi. Pilih \"Nanti\" untuk membuka aplikasi tanpa mengunduh.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} gambar · sekitar {3}MB",
+  "그림 {0}장 · 약 {1}MB": "{0} gambar · sekitar {1}MB"
  },
  "it": {
   "회화 L1 20편 전부(무료는 10편)": "Tutti i 20 dialoghi di L1 (10 gratuiti)",
   "누적 단어 포함": "Incluse le parole cumulative",
   "(이 방언에 없는 편)": "(Episodio assente in questo dialetto)",
-  "뜻으로 맞는 것을 고르세요.": "Scegli la risposta giusta per significato."
+  "뜻으로 맞는 것을 고르세요.": "Scegli la risposta giusta per significato.",
+  "그림 내려받는 중": "Download delle immagini",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Le immagini si scaricano solo la prima volta. Poi si apre subito.",
+  "그림 내려받기": "Scarica le immagini",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Consigliamo di scaricare con il Wi‑Fi. Scegli \"Più tardi\" per aprire l'app senza scaricare.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} immagini · circa {3} MB",
+  "그림 {0}장 · 약 {1}MB": "{0} immagini · circa {1} MB"
  },
  "ja": {
   "회화 L1 20편 전부(무료는 10편)": "L1 会話20話すべて(無料は10話)",
   "누적 단어 포함": "累積単語を含む",
   "(이 방언에 없는 편)": "(この方言にはない話)",
-  "뜻으로 맞는 것을 고르세요.": "意味が合うものを選んでください。"
+  "뜻으로 맞는 것을 고르세요.": "意味が合うものを選んでください。",
+  "그림 내려받는 중": "画像をダウンロード中",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "最初の1回だけ画像をダウンロードします。次回からはすぐに開きます。",
+  "그림 내려받기": "絵のダウンロード",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi‑Fi でのダウンロードをおすすめします。「あとで」を選ぶとダウンロードせずにアプリを開きます。",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   画像 {2}枚 · 約 {3}MB",
+  "그림 {0}장 · 약 {1}MB": "画像{0}枚 · 約{1}MB"
  },
  "kk": {
   "회화 L1 20편 전부(무료는 10편)": "L1 деңгейінің барлық 20 диалогы (10-ы тегін)",
   "누적 단어 포함": "Жинақталған сөздерді қосу",
   "(이 방언에 없는 편)": "(бұл диалектіде жоқ эпизод)",
-  "뜻으로 맞는 것을 고르세요.": "Мағынасы дұрысын таңдаңыз."
+  "뜻으로 맞는 것을 고르세요.": "Мағынасы дұрысын таңдаңыз.",
+  "그림 내려받는 중": "Суреттер жүктелуде",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Суреттер тек бірінші жолы жүктеледі. Келесіде бірден ашылады.",
+  "그림 내려받기": "Суреттерді жүктеу",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi‑Fi арқылы жүктеген дұрыс. «Кейінірек» таңдасаңыз, жүктемей қолданба ашылады.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} сурет · шамамен {3} МБ",
+  "그림 {0}장 · 약 {1}MB": "{0} сурет · шамамен {1} МБ"
  },
  "km": {
   "회화 L1 20편 전부(무료는 10편)": "សន្ទនា L1 ទាំង 20 (ឥតគិតថ្លៃ 10)",
   "누적 단어 포함": "រួមទាំងពាក្យដែលបានប្រមូល",
   "(이 방언에 없는 편)": "(ភាគដែលគ្មានក្នុងគ្រាមភាសានេះ)",
-  "뜻으로 맞는 것을 고르세요.": "សូមជ្រើសរើសអត្ថន័យដែលត្រូវ។"
+  "뜻으로 맞는 것을 고르세요.": "សូមជ្រើសរើសអត្ថន័យដែលត្រូវ។",
+  "그림 내려받는 중": "កំពុងទាញយករូបភាព",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "ទាញយករូបភាពតែលើកដំបូងប៉ុណ្ណោះ។ លើកក្រោយនឹងបើកភ្លាម។",
+  "그림 내려받기": "ទាញយករូបភាព",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "យើងណែនាំឱ្យទាញយកតាម Wi‑Fi។ ជ្រើស «ពេលក្រោយ» ដើម្បីបើកកម្មវិធីដោយមិនទាញយក។",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   រូបភាព {2} · ប្រហែល {3}MB",
+  "그림 {0}장 · 약 {1}MB": "រូបភាព {0} សន្លឹក · ប្រហែល {1}MB"
  },
  "lo": {
   "회화 L1 20편 전부(무료는 10편)": "ບົດສົນທະນາ L1 ທັງໝົດ 20 ບົດ (ຟຣີ 10 ບົດ)",
   "누적 단어 포함": "ລວມຄຳສັບສະສົມ",
   "(이 방언에 없는 편)": "(ບໍ່ມີຕອນນີ້ໃນສຳນຽງນີ້)",
-  "뜻으로 맞는 것을 고르세요.": "ເລືອກຄວາມໝາຍທີ່ຖືກຕ້ອງ."
+  "뜻으로 맞는 것을 고르세요.": "ເລືອກຄວາມໝາຍທີ່ຖືກຕ້ອງ.",
+  "그림 내려받는 중": "ກຳລັງດາວໂຫຼດຮູບ",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "ດາວໂຫຼດຮູບສະເພາະຄັ້ງທຳອິດເທົ່ານັ້ນ. ເທື່ອຕໍ່ໄປຈະເປີດທັນທີ.",
+  "그림 내려받기": "ດາວໂຫຼດຮູບ",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "ແນະນຳໃຫ້ດາວໂຫຼດຜ່ານ Wi‑Fi. ຖ້າເລືອກ «ໄວ້ເທື່ອໜ້າ» ຈະເປີດແອັບໂດຍບໍ່ດາວໂຫຼດ.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   ຮູບ {2} ຮູບ · ປະມານ {3}MB",
+  "그림 {0}장 · 약 {1}MB": "ຮູບ {0} ແຜ່ນ · ປະມານ {1}MB"
  },
  "mn": {
   "회화 L1 20편 전부(무료는 10편)": "L1-ийн бүх 20 харилцан яриа (10 нь үнэгүй)",
   "누적 단어 포함": "Хуримтлагдсан үгсийг оруулах",
   "(이 방언에 없는 편)": "(энэ аялгуунд байхгүй анги)",
-  "뜻으로 맞는 것을 고르세요.": "Утгаар нь зөвийг сонгоно уу."
+  "뜻으로 맞는 것을 고르세요.": "Утгаар нь зөвийг сонгоно уу.",
+  "그림 내려받는 중": "Зураг татаж байна",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Зургийг зөвхөн эхний удаа татна. Дараагаас шууд нээгдэнэ.",
+  "그림 내려받기": "Зураг татах",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi‑Fi-аар татахыг зөвлөж байна. «Дараа» сонговол татахгүйгээр апп нээгдэнэ.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} зураг · ойролцоогоор {3} МБ",
+  "그림 {0}장 · 약 {1}MB": "{0} зураг · ойролцоогоор {1}MB"
  },
  "ms": {
   "회화 L1 20편 전부(무료는 10편)": "Kesemua 20 dialog L1 (10 percuma)",
   "누적 단어 포함": "Termasuk perkataan terkumpul",
   "(이 방언에 없는 편)": "(Episod tiada dalam dialek ini)",
-  "뜻으로 맞는 것을 고르세요.": "Pilih yang betul maknanya."
+  "뜻으로 맞는 것을 고르세요.": "Pilih yang betul maknanya.",
+  "그림 내려받는 중": "Memuat turun gambar",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Gambar dimuat turun sekali sahaja pada kali pertama. Selepas itu ia terus dibuka.",
+  "그림 내려받기": "Muat turun gambar",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Kami syorkan muat turun melalui Wi‑Fi. Pilih \"Kemudian\" untuk membuka aplikasi tanpa memuat turun.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} gambar · kira-kira {3}MB",
+  "그림 {0}장 · 약 {1}MB": "{0} gambar · kira-kira {1}MB"
  },
  "my": {
   "회화 L1 20편 전부(무료는 10편)": "L1 စကားပြော ၂၀ ခုလုံး (အခမဲ့ ၁၀ ခု)",
   "누적 단어 포함": "စုဆောင်းပြီး စကားလုံးများ ပါဝင်",
   "(이 방언에 없는 편)": "(ဤဒေသိယစကားတွင် မရှိသော အပိုင်း)",
-  "뜻으로 맞는 것을 고르세요.": "အဓိပ္ပာယ်မှန်ကို ရွေးပါ။"
+  "뜻으로 맞는 것을 고르세요.": "အဓိပ္ပာယ်မှန်ကို ရွေးပါ။",
+  "그림 내려받는 중": "ပုံများ ဒေါင်းလုဒ်လုပ်နေသည်",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "ပထမတစ်ကြိမ်သာ ပုံများကို ဒေါင်းလုဒ်လုပ်သည်။ နောက်တစ်ကြိမ်မှစ၍ ချက်ချင်းပွင့်မည်။",
+  "그림 내려받기": "ပုံများ ဒေါင်းလုဒ်",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Wi‑Fi ဖြင့် ဒေါင်းလုဒ်ရန် အကြံပြုပါသည်။ \"နောက်မှ\" ကိုရွေးလျှင် ဒေါင်းလုဒ်မလုပ်ဘဲ အက်ပ်ဖွင့်ပါမည်။",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   ပုံ {2} ပုံ · ခန့်မှန်း {3}MB",
+  "그림 {0}장 · 약 {1}MB": "ပုံ {0} ပုံ · {1}MB ခန့်"
  },
  "nl": {
   "회화 L1 20편 전부(무료는 10편)": "Alle 20 L1-dialogen (10 gratis)",
   "누적 단어 포함": "Inclusief cumulatieve woorden",
   "(이 방언에 없는 편)": "(Aflevering ontbreekt in dit dialect)",
-  "뜻으로 맞는 것을 고르세요.": "Kies het juiste antwoord op betekenis."
+  "뜻으로 맞는 것을 고르세요.": "Kies het juiste antwoord op betekenis.",
+  "그림 내려받는 중": "Afbeeldingen downloaden",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "De afbeeldingen worden alleen de eerste keer gedownload. Daarna opent het meteen.",
+  "그림 내려받기": "Afbeeldingen downloaden",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "We raden aan via wifi te downloaden. Kies ‘Later’ om de app te openen zonder te downloaden.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} afbeeldingen · ca. {3} MB",
+  "그림 {0}장 · 약 {1}MB": "{0} afbeeldingen · ca. {1} MB"
  },
  "pt": {
   "회화 L1 20편 전부(무료는 10편)": "Todos os 20 diálogos de L1 (10 grátis)",
   "누적 단어 포함": "Incluir palavras acumuladas",
   "(이 방언에 없는 편)": "(episódio indisponível neste dialeto)",
-  "뜻으로 맞는 것을 고르세요.": "Escolha o significado correto."
+  "뜻으로 맞는 것을 고르세요.": "Escolha o significado correto.",
+  "그림 내려받는 중": "Baixando imagens",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "As imagens são baixadas só na primeira vez. Depois abre na hora.",
+  "그림 내려받기": "Baixar imagens",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Recomendamos baixar pelo Wi‑Fi. Escolha \"Mais tarde\" para abrir o app sem baixar.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} imagens · cerca de {3} MB",
+  "그림 {0}장 · 약 {1}MB": "{0} imagens · cerca de {1} MB"
  },
  "th": {
   "회화 L1 20편 전부(무료는 10편)": "บทสนทนา L1 ทั้ง 20 บท (ฟรี 10 บท)",
   "누적 단어 포함": "รวมคำสะสม",
   "(이 방언에 없는 편)": "(ไม่มีตอนนี้ในสำเนียงนี้)",
-  "뜻으로 맞는 것을 고르세요.": "เลือกข้อที่ความหมายถูกต้อง"
+  "뜻으로 맞는 것을 고르세요.": "เลือกข้อที่ความหมายถูกต้อง",
+  "그림 내려받는 중": "กำลังดาวน์โหลดรูปภาพ",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "ดาวน์โหลดรูปภาพเพียงครั้งแรกครั้งเดียว ครั้งต่อไปจะเปิดได้ทันที",
+  "그림 내려받기": "ดาวน์โหลดรูปภาพ",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "แนะนำให้ดาวน์โหลดผ่าน Wi‑Fi หากเลือก “ไว้ทีหลัง” แอปจะเปิดโดยไม่ดาวน์โหลด",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   รูปภาพ {2} รูป · ประมาณ {3}MB",
+  "그림 {0}장 · 약 {1}MB": "รูปภาพ {0} รูป · ประมาณ {1}MB"
  },
  "vi": {
   "회화 L1 20편 전부(무료는 10편)": "Toàn bộ 20 hội thoại L1 (miễn phí 10)",
   "누적 단어 포함": "Gồm cả từ tích lũy",
   "(이 방언에 없는 편)": "(Tập này không có ở phương ngữ này)",
-  "뜻으로 맞는 것을 고르세요.": "Chọn nghĩa đúng."
+  "뜻으로 맞는 것을 고르세요.": "Chọn nghĩa đúng.",
+  "그림 내려받는 중": "Đang tải hình",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "Hình chỉ được tải về một lần đầu. Từ lần sau sẽ mở ngay.",
+  "그림 내려받기": "Tải hình ảnh",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "Nên tải qua Wi‑Fi. Chọn \"Để sau\" để mở ứng dụng mà không tải.",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   {2} hình · khoảng {3}MB",
+  "그림 {0}장 · 약 {1}MB": "{0} hình · khoảng {1} MB"
  },
  "zh-Hant": {
   "회화 L1 20편 전부(무료는 10편)": "L1 全部 20 段對話(免費 10 段)",
   "누적 단어 포함": "包含累積單字",
   "(이 방언에 없는 편)": "(此方言沒有這一集)",
-  "뜻으로 맞는 것을 고르세요.": "請選出正確的意思。"
+  "뜻으로 맞는 것을 고르세요.": "請選出正確的意思。",
+  "그림 내려받는 중": "正在下載圖片",
+  "처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.": "僅第一次需要下載圖片,之後會立即開啟。",
+  "그림 내려받기": "下載圖片",
+  "와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.": "建議使用 Wi‑Fi 下載。選擇「稍後」則不下載直接開啟 App。",
+  "{0} / {1}   ·   그림 {2}장 · 약 {3}MB": "{0} / {1}   ·   圖片 {2} 張 · 約 {3}MB",
+  "그림 {0}장 · 약 {1}MB": "圖片 {0} 張 · 約 {1}MB"
  }
 }

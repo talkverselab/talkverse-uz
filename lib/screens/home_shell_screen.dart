@@ -7,8 +7,10 @@ import '../core/app_prefs.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/content_sync.dart';
 import '../widgets/account_section.dart';
 import '../widgets/dream_sky.dart';
+import 'sync_screen.dart';
 import 'ui_lang_select_screen.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive, CustomScriptEntryCard;
 import 'dialogue_home_screen.dart';
@@ -401,6 +403,26 @@ class _HomeShellScreenState extends State<HomeShellScreen> {
           on ? '표시 중 — 탭해서 끄기' : '꺼짐 — 탭해서 켜기',
           onTap: AppPrefs.toggleShowRead,
         ),
+      ),
+      // 켤 때 「나중에」를 골랐거나 받다 멈춘 것을 여기서 이어 받는다(사용자 승인 12-25)
+      ValueListenableBuilder<SyncProgress>(
+        valueListenable: ContentSync.instance.progress,
+        builder: (context, p, _) {
+          final (n, mb) = ContentSync.instance.estimate;
+          return _listRow(
+            '⬇️',
+            AppTheme.green2,
+            '그림·음성 내려받기',
+            p.phase == 'done'
+                ? '모두 받았어요.'
+                : n > 0
+                ? '파일 $n개 · 약 ${mb}MB'
+                : '탭해서 확인',
+            onTap: () => Navigator.of(context, rootNavigator: true).push(
+              MaterialPageRoute<void>(builder: (_) => const SyncScreen()),
+            ),
+          );
+        },
       ),
     ],
   );
