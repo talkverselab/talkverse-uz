@@ -96,3 +96,5 @@ _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌
 - 바꿔쓰기 학습셋 `data/train/paraphrase/uz.jsonl` + `PROMPT_uz.md`(저장소 밖 공개 금지).
 - 음성학: `~/talkverse/grammar-anim/phon/`(읽기만), 우즈베크어는 PHOIBLE Inventory 603(uzn).
 - 기준 문서: `~/talkverse/VI_STANDARD.md` · `~/talkverse/NOTICES.md` · `~/talkverse/CHANGES.md`.
+- 12-25 uz 문법 세션(Azure uz-UZ Madina·Sardor, 사용자 「무료 요금제 맞음, 돌려」): 회화 음성 30편 600줄 처음 올림. 도구 tools/tts/azure_pack.py(계정 id 환경변수 필요, b_gender 없으면 멈춤). 귀로 듣지 않음 — 앱에서 소리 나는지 확인 필요.
+  - 같은 날 uz 세션 확인: 서버 목록 600줄(300줄 × 학습자 남·여판) = 원고와 글·독음·뜻 모두 같음, 빠진 줄 0, 파일 600개 받아 해시 일치, 무음·너무 작은 소리 0. 목소리 높낮이로 본 성별 어긋남 0(남 85~180Hz · 여 182~254Hz). uz 는 여자 학습자판 상대가 따로 없어(speakers_f 없음) 두 판의 상대가 같은 사람. 빌드 11 코드가 이 목록을 읽어 녹음을 먼저 쓰므로 새 빌드 필요 없음(코드로 확인, 기기에서 소리는 아직 안 들어 봄). 첫 실행 때 받는 음성 약 11MB(한 판).
