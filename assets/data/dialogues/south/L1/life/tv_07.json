@@ -1,0 +1,170 @@
+{
+ "id": "tv_07",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "삼사",
+ "domain": [
+  "life"
+ ],
+ "title": "호칭 · 아주머니 아니에요!",
+ "scene": "길가 삼사 가게. {name}이 젊은 주인을 책에서 배운 대로 「xola(아주머니)」라고 부른다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zarina"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Aka! / Opa!",
+  "Kechirasiz!",
+  "Esimda qoldi."
+ ],
+ "expression_notes": [
+  {
+   "tl": "Aka! / Opa!",
+   "ko": "저기요!(손위 남자 / 손위 여자에게)",
+   "use": "가게·택시·길에서 사람을 부를 때"
+  },
+  {
+   "tl": "Kechirasiz!",
+   "ko": "죄송해요!",
+   "use": "실수했을 때, 말을 걸 때"
+  },
+  {
+   "tl": "Esimda qoldi.",
+   "ko": "외웠어요, 기억나요.",
+   "use": "배운 것이 머리에 남았을 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Xola! Ikkita somsa bering.",
+   "rd": "헐라! 이크키타 섬사 베링.",
+   "ko": "아주머니! 삼사 두 개 주세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Xola? Men yigirma uch yoshdaman!",
+   "rd": "헐라? 멘 이기르마 우치 여시다만!",
+   "ko": "아주머니요? 저 스물세 살이에요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Voy, kechirasiz! Unda... opa?",
+   "rd": "버이, 케치라시즈! 운다... 어파?",
+   "ko": "어, 죄송해요! 그럼… opa(언니·누나)?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Opa — oʻzingizdan katta ayol. Men sizdan kichikman. \"Singlim\" deng.",
+   "rd": "어파 — 오징기즈단 카트타 아열. 멘 시즈단 키치크만. \"싱림\" 뎅.",
+   "ko": "opa 는 자기보다 나이 많은 여자예요. 전 손님보다 어려요. \"singlim(동생)\"이라고 하세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Singlim. Xoʻp. Onam tengi ayol-chi?",
+   "rd": "싱림. 호프. 어남 텡기 아열-치?",
+   "ko": "singlim. 알겠어요. 우리 어머니뻘 여자분은요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Onangiz tengi ayol — xola.",
+   "rd": "어낭기즈 텡기 아열 — 헐라.",
+   "ko": "어머니뻘이면 xola 예요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Erkaklar-chi?",
+   "rd": "에르카클라르-치?",
+   "ko": "남자는요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Oʻzingizdan katta — aka. Kichik — uka. Otangiz tengi — amaki.",
+   "rd": "오징기즈단 카트타 — 아카. 키치크 — 우카. 어탕기즈 텡기 — 아마키.",
+   "ko": "자기보다 위면 aka. 아래면 uka. 아버지뻘이면 amaki.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Aka, uka, amaki. Opa, singil, xola. Esimda qoldi!",
+   "rd": "아카, 우카, 아마키. 어파, 싱길, 헐라. 에심다 컬디!",
+   "ko": "aka, uka, amaki. opa, singil, xola. 외웠어요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Barakalla! Somsani anavi yigit beradi. Chaqiring.",
+   "rd": "바라칼라! 섬사니 아나비 이기트 베라디. 차키링.",
+   "ko": "잘했어요! 삼사는 저기 저 청년이 줘요. 불러 보세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Uning soqoli bor... Amaki! Ikkita somsa!",
+   "rd": "우닝 서컬리 버르... 아마키! 이크키타 섬사!",
+   "ko": "수염이 있네… 아저씨! 삼사 두 개요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ha-ha! U mening ukam. Oʻn toʻqqiz yoshda!",
+   "rd": "하-하! 우 메닝 우캄. 온 토크키즈 여시다!",
+   "ko": "하하! 쟤 제 남동생이에요. 열아홉 살!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Voy! Kechirasiz, uka!",
+   "rd": "버이! 케치라시즈, 우카!",
+   "ko": "앗! 미안해요, uka!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mayli. Endi uni bir hafta \"amaki\" deb chaqiramiz.",
+   "rd": "마일리. 엔디 우니 비르 하프타 \"아마키\" 데브 차키라미즈.",
+   "ko": "괜찮아요. 이제 일주일 동안 쟤를 \"아저씨\"라고 부를 거예요.",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "id": "tv_06",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "친구",
+ "domain": [
+  "friends"
+ ],
+ "title": "sen과 siz · 고양이한테도 높임말?",
+ "scene": "친구 닐루파르의 집. {name}이 높임 siz 에서 반말 sen 으로 말을 놓는 법을 배우는데, 친구는 네 살 조카에게 siz 를 쓴다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nilufar"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Qayerdansiz? / Qayerdansan?",
+  "\"Sen\" de!",
+  "Bu yoqqa keling."
+ ],
+ "expression_notes": [
+  {
+   "tl": "Qayerdansiz? / Qayerdansan?",
+   "ko": "어디 출신이세요? / 어디 출신이야?",
+   "use": "siz 에는 -siz, sen 에는 -san"
+  },
+  {
+   "tl": "\"Sen\" de!",
+   "ko": "말 놓아!",
+   "use": "친해져서 반말을 하자고 할 때"
+  },
+  {
+   "tl": "Bu yoqqa keling.",
+   "ko": "이리 오세요.",
+   "use": "siz 로 부를 때(sen 이면 Bu yoqqa kel.)"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Nilufar, siz qayerdansiz?",
+   "rd": "닐루파르, 시즈 카예르단시즈?",
+   "ko": "닐루파르 씨는 어디 출신이세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Samarqanddanman. Lekin \"siz\" dema. Doʻstmiz-ku, \"sen\" de!",
+   "rd": "사마르칸드단만. 레킨 \"시즈\" 데마. 도스트미즈-쿠, \"센\" 데!",
+   "ko": "사마르칸트. 근데 \"siz\"라고 하지 마. 우리 친구잖아, \"sen\"이라고 해!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Xoʻp. Sen... qayerdansiz?",
+   "rd": "호프. 센... 카예르단시즈?",
+   "ko": "알았어. 너는… 어디 출신이세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Yoʻq! \"Sen qayerdansan?\" Sen — \"-san\", siz — \"-siz\".",
+   "rd": "요크! \"센 카예르단산?\" 센 — \"-산\", 시즈 — \"-시즈\".",
+   "ko": "아니! \"Sen qayerdansan?\" sen 에는 \"-san\", siz 에는 \"-siz\".",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Sen qayerdansan? Sen talabasan. Sen chiroylisan.",
+   "rd": "센 카예르단산? 센 탈라바산. 센 치러일리산.",
+   "ko": "너는 어디 출신이야? 너는 학생이야. 너는 예뻐.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Voy, rahmat! Ana, oʻrganding.",
+   "rd": "버이, 라흐마트! 아나, 오르간딩.",
+   "ko": "어머, 고마워! 거봐, 배웠네.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Rahmat, ustoz!",
+   "rd": "라흐마트, 우스터즈!",
+   "ko": "고마워, 선생님!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Jiyanim, bu yoqqa keling. Mehmonga salom bering.",
+   "rd": "지야님, 부 여크카 켈링. 메흐멍가 살럼 베링.",
+   "ko": "조카야, 이리 오세요. 손님께 인사하세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Shoshma. Jiyaningga \"keling\" deding. U necha yoshda?",
+   "rd": "셔시마. 지야닝가 \"켈링\" 데딩. 우 네차 여시다?",
+   "ko": "잠깐. 조카한테 \"keling(오세요)\"이라고 했잖아. 몇 살인데?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Toʻrt yoshda.",
+   "rd": "토르트 여시다.",
+   "ko": "네 살.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Toʻrt yoshli bolaga \"siz\", menga \"sen\"mi?",
+   "rd": "토르트 여실리 벌라가 \"시즈\", 멩가 \"센\"미?",
+   "ko": "네 살짜리 애한테는 \"siz\", 나한테는 \"sen\"이야?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ha. Bolaga \"siz\" deymiz, shunda u ham \"siz\" deyishni oʻrganadi.",
+   "rd": "하. 벌라가 \"시즈\" 데이미즈, 슌다 우 함 \"시즈\" 데이시니 오르가나디.",
+   "ko": "응. 아이한테 \"siz\"라고 해 줘야 걔도 \"siz\"라고 하는 걸 배우거든.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Qiziq. Mushugingga-chi? \"Sen\"mi?",
+   "rd": "키지크. 무슈깅가-치? \"센\"미?",
+   "ko": "신기하네. 네 고양이한테는? \"sen\"이야?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Yoʻq, mushukka ham \"siz\". U shu uyning xoʻjayini.",
+   "rd": "요크, 무슈크카 함 \"시즈\". 우 슈 우이닝 호자이니.",
+   "ko": "아니, 고양이한테도 \"siz\". 쟤가 바로 이 집 주인이거든.",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

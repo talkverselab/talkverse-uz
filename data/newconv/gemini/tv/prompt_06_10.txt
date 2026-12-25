@@ -1,0 +1,99 @@
+당신은 우즈베키스탄 타슈켄트에서 쓰는 표준 우즈베크어(라틴 문자) 원어민 편집자입니다. 아래는 한국인 초급 학습자를 위한 앱의 짧은 회화 5편(6~10편) 초안입니다. 각 편은 한 가지 기초를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「나」는 학습자 본인이고, 괄호 안은 한국어 뜻입니다. {name}은 학습자 이름이 들어갈 자리이니 나오면 그대로 두세요.
+
+각 편의 기초와 장면:
+- 6편: sen/siz와 어미(-san/-siz, de/deng, kel/keling). 친구 닐루파르의 집에서 {name}이 말 놓는 법을 배우는데, 친구는 네 살 조카에게 siz를 쓴다.
+- 7편: 모르는 사람을 부르는 호칭(aka·uka·amaki / opa·singil·xola). 길가 삼사 가게에서 {name}이 젊은 여자 주인을 「xola」라고 부른다.
+- 8편: 소유 어미와 bor/yoʻq. 아파트 마당에서 이웃 무니라 아주머니가 새로 이사 온 {name}에게 이것저것 있는지 캐묻는다.
+- 9편: 격 어미 -ga·-da·-dan. {name}이 전화로 택시를 불렀는데 어미가 뒤섞여 기사가 헷갈린다.
+- 10편: 시제 -di·-yap-·-a-/-y-. 친구 셰르조드가 부엌에서 플롭을 하는 동안 {name}은 배고픈 채로 기다린다.
+
+검수해 주세요:
+1. 각 줄이 실제 우즈베키스탄 사람이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 편·줄 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 우즈베키스탄 현실과 안 맞는 것(가격·관행·호칭·말장난)이 있으면 지적해 주세요. 특히 6편 8줄에서 네 살 조카에게 siz(keling, bering)를 쓰는 것, 7편 4·9줄의 singlim과 singil 구분(부를 때와 호칭을 나열할 때), 7편 5·6줄 「Onam tengi ayol」·「Onangiz tengi ayol」, 8편 7·8줄 「Oilangiz bormi?」·「hali oilam yoʻq」가 결혼 여부를 묻고 답하는 말로 통하는지, 8편 9줄 「Bir oʻzingiz!」, 9편 13줄 「metroga tushing」, 10편 15줄 「Kutdim-kutdim, bir butun non yedim」이 자연스러운지.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 우즈베키스탄 사람에게도 웃긴지 편마다 짧게 평가해 주세요.
+
+고치지 말 줄: 9편 2·4·6줄은 학습자가 어미를 헷갈리다가 바로잡아 가는 장면으로, 일부러 이렇게 쓴 것입니다. 틀린 어미나 끊어 말한 「Chorsu-da!」를 고치지 말고, 고친 판에도 그대로 두세요. 6편 3줄 「Sen... qayerdansiz?」도 일부러 틀린 줄이니 그대로 두세요.
+
+표기 규칙: oʻ와 gʻ의 부호는 U+02BB(ʻ), 끊는 소리(tutuq belgisi)는 U+02BC(ʼ)로 적어 주세요. 일반 작은따옴표(' ‘ ’)나 백틱(`)은 쓰지 마세요.
+
+고칠 것이 없는 줄은 적지 마세요. 마지막에 다섯 편 전체를 고친 판으로 한 번 더 적어 주세요(우즈베크어만, 줄 번호 유지).
+
+## 6편 sen과 siz · 고양이한테도 높임말?
+1. 나: Nilufar, siz qayerdansiz? (닐루파르 씨는 어디 출신이세요?)
+2. Nilufar: Samarqanddanman. Lekin "siz" dema. Doʻstmiz-ku, "sen" de! (사마르칸트. 근데 "siz"라고 하지 마. 우리 친구잖아, "sen"이라고 해!)
+3. 나: Xoʻp. Sen... qayerdansiz? (알았어. 너는… 어디 출신이세요?)
+4. Nilufar: Yoʻq! "Sen qayerdansan?" Sen — "-san", siz — "-siz". (아니! "Sen qayerdansan?" sen 에는 "-san", siz 에는 "-siz".)
+5. 나: Sen qayerdansan? Sen talabasan. Sen chiroylisan. (너는 어디 출신이야? 너는 학생이야. 너는 예뻐.)
+6. Nilufar: Voy, rahmat! Ana, oʻrganding. (어머, 고마워! 거봐, 배웠네.)
+7. 나: Rahmat, ustoz! (고마워, 선생님!)
+8. Nilufar: Jiyanim, bu yoqqa keling. Mehmonga salom bering. (조카야, 이리 오세요. 손님께 인사하세요.)
+9. 나: Shoshma. Jiyaningga "keling" deding. U necha yoshda? (잠깐. 조카한테 "keling(오세요)"이라고 했잖아. 몇 살인데?)
+10. Nilufar: Toʻrt yoshda. (네 살.)
+11. 나: Toʻrt yoshli bolaga "siz", menga "sen"mi? (네 살짜리 애한테는 "siz", 나한테는 "sen"이야?)
+12. Nilufar: Ha. Bolaga "siz" deymiz, shunda u ham "siz" deyishni oʻrganadi. (응. 아이한테 "siz"라고 해 줘야 걔도 "siz"라고 하는 걸 배우거든.)
+13. 나: Qiziq. Mushugingga-chi? "Sen"mi? (신기하네. 네 고양이한테는? "sen"이야?)
+14. Nilufar: Yoʻq, mushukka ham "siz". U bu uyning xoʻjayini. (아니, 고양이한테도 "siz". 쟤가 이 집 주인이거든.)
+
+## 7편 호칭 · 아주머니 아니에요!
+1. 나: Xola! Ikkita somsa bering. (아주머니! 삼사 두 개 주세요.)
+2. Zarina: Xola? Men yigirma uch yoshdaman! (아주머니요? 저 스물세 살이에요!)
+3. 나: Voy, kechirasiz! Unda... opa? (어, 죄송해요! 그럼… opa(언니·누나)?)
+4. Zarina: Opa — oʻzingizdan katta ayol. Men sizdan kichikman. "Singlim" deng. (opa 는 자기보다 나이 많은 여자예요. 전 손님보다 어려요. "singlim(동생)"이라고 하세요.)
+5. 나: Singlim. Xoʻp. Onam tengi ayol-chi? (singlim. 알겠어요. 우리 어머니뻘 여자분은요?)
+6. Zarina: Onangiz tengi ayol — xola. (어머니뻘이면 xola 예요.)
+7. 나: Erkaklar-chi? (남자는요?)
+8. Zarina: Oʻzingizdan katta — aka. Kichik — uka. Otangiz tengi — amaki. (자기보다 위면 aka. 아래면 uka. 아버지뻘이면 amaki.)
+9. 나: Aka, uka, amaki. Opa, singil, xola. Esimda qoldi! (aka, uka, amaki. opa, singil, xola. 외웠어요!)
+10. Zarina: Barakalla! Somsani anavi yigit beradi. Chaqiring. (잘했어요! 삼사는 저기 저 청년이 줘요. 불러 보세요.)
+11. 나: Uning soqoli bor... Amaki! Ikkita somsa! (수염이 있네… 아저씨! 삼사 두 개요!)
+12. Zarina: Ha-ha! U mening ukam. Oʻn toʻqqiz yoshda! (하하! 쟤 제 남동생이에요. 열아홉 살!)
+13. 나: Voy! Kechirasiz, uka! (앗! 미안해요, uka!)
+14. Zarina: Mayli. Endi uni bir hafta "amaki" deymiz. (괜찮아요. 이제 일주일 동안 쟤를 "아저씨"라고 부를 거예요.)
+
+## 8편 있다·없다 · 누가 있긴 있어요
+1. Munira: Yangi qoʻshni, bir savolim bor. Ishingiz bormi? (새로 온 이웃 양반, 하나만 물어봅시다. 직장은 있어요?)
+2. 나: Ha, xola, ishim bor. (네, 아주머니, 직장 있어요.)
+3. Munira: Yaxshi. Vaqtingiz bormi? (좋아요. 시간은 있어요?)
+4. 나: Kechqurun vaqtim bor. (저녁에는 시간 있어요.)
+5. Munira: Uyingiz kattami? Balkoningiz bormi? (집은 커요? 베란다는 있어요?)
+6. 나: Uyim kichkina, lekin balkonim bor. (집은 작은데 베란다는 있어요.)
+7. Munira: Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi? (아주 좋아요! 결혼은 했어요? 아이들은요?)
+8. 나: Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Bir oʻzim yashayman. (아니요, 아직 결혼 안 했어요. 아이도 없고요. 혼자 살아요.)
+9. Munira: Voy, zoʻr! Bir oʻzingiz! (어머, 잘됐네! 혼자라니!)
+10. 나: Xola, nega soʻrayapsiz? Kimdir bormi? (아주머니, 왜 물으세요? 누가 있어요?)
+11. Munira: Bor! Juda chiroyli, koʻzlari yashil. (있지! 아주 예쁘고, 눈이 초록색이야.)
+12. 나: Rostdanmi? Ismi nima? Yoshi nechada? (정말요? 이름이 뭐예요? 나이는요?)
+13. Munira: Ismi hali yoʻq. Ikki oylik. Mushugimning oltita bolasi bor — bittasi sizniki! (이름은 아직 없어요. 두 달 됐고. 우리 고양이가 새끼가 여섯인데 — 한 마리는 그쪽 거예요!)
+
+## 9편 -ga · -da · -dan · 초르수로? 초르수에? 초르수에서?
+1. Otabek: Allo, taksi. Qayerdasiz? (여보세요, 택시입니다. 어디 계세요?)
+2. 나: Allo! Men Chorsuga. (여보세요! 저 초르수로요.)
+3. Otabek: Chorsuga borasizmi? Xoʻp. Hozir qayerdasiz? (초르수로 가신다고요? 네. 지금은 어디 계세요?)
+4. 나: Chorsuga! ... Yoʻq, Chorsudan! (초르수로요! …아니, 초르수에서부터요!)
+5. Otabek: Chorsudan? Chorsudan qayerga? (초르수에서부터요? 초르수에서 어디로요?)
+6. 나: Kechirasiz. Men hozir Chorsuda. Chorsu-da! (죄송해요. 저 지금 초르수에 있어요. 초르수 「다」!)
+7. Otabek: Ha, Chorsudasiz! Qayerga borasiz? (아, 초르수에 계시군요! 어디로 가세요?)
+8. 나: Vokzalga. Chorsudan vokzalga. (기차역으로요. 초르수에서 기차역으로.)
+9. Otabek: Tushundim: Chorsuda kutasiz, Chorsudan vokzalga borasiz. (알겠습니다. 초르수에서 기다리시고, 초르수에서 기차역으로 가시는 거죠.)
+10. 나: Toʻgʻri! Siz hozir qayerdasiz? (맞아요! 기사님은 지금 어디세요?)
+11. Otabek: Men... vokzaldaman. (저는… 기차역에 있어요.)
+12. 나: Vokzalda? Unda vokzaldan Chorsuga kelasiz, keyin yana vokzalga borasizmi? (기차역에요? 그럼 기차역에서 초르수로 오셨다가, 다시 기차역으로 가시는 거예요?)
+13. Otabek: Ha. Yoki metroga tushing: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman! (네. 아니면 지하철 타세요. 초르수에서 기차역까지 십오 분이에요. 제가 여기서 기다릴게요!)
+
+## 10편 시제 · 기다렸어, 기다리고 있어, 기다릴게
+1. 나: Sherzod, nima qilyapsan? (셰르조드, 뭐 하고 있어?)
+2. Sherzod: Osh pishiryapman. Bugun men oshpazman! (플롭 만들고 있어. 오늘은 내가 요리사야!)
+3. 나: Zoʻr! Sabzini toʻgʻradingmi? (좋다! 당근은 썰었어?)
+4. Sherzod: Toʻgʻradim. Hozir goʻshtni qovuryapman. Keyin guruch solaman. (썰었지. 지금 고기 볶고 있어. 그다음에 쌀 넣을 거야.)
+5. 나: Men nima qilaman? (나는 뭐 해?)
+6. Sherzod: Sen kutasan. (넌 기다려.)
+7. 나: Xoʻp, kutaman. ... Bir soat kutdim. Osh pishdimi? (알았어, 기다릴게. …한 시간 기다렸어. 플롭 다 됐어?)
+8. Sherzod: Hali pishmadi. Pishyapti. (아직 안 됐어. 되고 있어.)
+9. 나: Ikki soat kutdim. Hali ham kutyapman. Qachon pishadi? (두 시간 기다렸어. 아직도 기다리고 있어. 언제 돼?)
+10. Sherzod: Hozir pishadi. Yana ozgina kut. (금방 돼. 조금만 더 기다려.)
+11. 나: Kutdim, kutyapman, kutaman... Qornim och! (기다렸어, 기다리고 있어, 기다릴 거야… 배고파!)
+12. Sherzod: Mana, osh pishdi! Kel, yeymiz! (자, 플롭 다 됐다! 와, 먹자!)
+13. 나: Voy... Men yemayman. (아… 나 안 먹을래.)
+14. Sherzod: Nega?! (왜?!)
+15. 나: Kutdim-kutdim, bir butun non yedim. Hozir toʻqman. (기다리고 기다리다가 빵 한 판을 다 먹었어. 지금 배불러.)

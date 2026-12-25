@@ -1,0 +1,117 @@
+@tv_01|Kamola|숫자 · 번호 좀 불러 주세요|휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다.
+# 주제: 숫자 0~9와 전화번호 부르기 — 고른 까닭: 번호를 주고받는 일은 첫 주에 겪고, 숫자는 한 자씩 또박또박 불러야 통한다.
+# B성별 f · 분야 life · 장소 수리점
+A|Assalomu alaykum. Telefonim buzildi.|안녕하세요. 휴대폰이 고장 났어요.
+B|Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.|안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.
+A|Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti.|구십, 일이삼, 사오, 육칠이요.
+B|Sekinroq! Bitta-bitta ayting.|천천히요! 하나씩 불러 주세요.
+A|Toʻqson. Bir, ikki, uch.|구십. 일, 이, 삼.
+B|Bir, ikki, uch. Keyin?|일, 이, 삼. 그다음은요?
+A|Toʻrt, besh. Olti, yetti.|사, 오. 육, 칠.
+B|Toʻrt, besh, olti, sakkiz?|사, 오, 육, 팔?
+A|Yoʻq, sakkiz emas. Yetti! Olti, yetti.|아니요, 팔 아니에요. 칠! 육, 칠.
+B|Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.|네. 다 되면 이 번호로 전화드릴게요.
+A|Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.|전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.
+B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol.|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구십구, 팔, 칠, 육, 오, 사, 삼, 영.
+A|Qayerga yozaman? Telefonim sizda-ku!|어디다 적어요? 제 휴대폰은 거기 있잖아요!
++|Raqamingizni ayting.|번호 불러 주세요.|전화번호를 물을 때
++|Sekinroq!|천천히요!|상대 말이 너무 빠를 때
++|Yozib oling.|적어 두세요.|번호나 주소를 받아 적게 할 때
+@tv_02|Anvar|시간 읽기 · 시계방은 몇 시예요?|시계 수리점. 약속에 늦을까 봐 {name}이 들어가 시간을 묻는데, 걸린 시계마다 시간이 다르다.
+# 주제: 시간 읽기(soat uch · uch yarim · uchdan oʻn daqiqa oʻtdi · oʻnta kam toʻrt · soat toʻrtda) — 고른 까닭: 「반」「몇 분 지남」「몇 분 전」을 말하는 틀이 한국어와 달라 통째로 외워야 한다.
+# B성별 m · 분야 life · 장소 시계방
+A|Assalomu alaykum. Kechirasiz, soat necha boʻldi?|안녕하세요. 실례지만 지금 몇 시예요?
+B|Vaalaykum assalom. Mana bu soatda — uch.|안녕하세요. 이 시계로는 세 시요.
+A|Uch? Anavi soatda uch yarim-ku.|세 시요? 저 시계는 세 시 반인데요.
+B|Ha, u yarim soat oldinda. Bunisida esa uchdan oʻn daqiqa oʻtdi.|네, 저건 삼십 분 빨라요. 이쪽 건 세 시 십 분이고요.
+A|Devordagi katta soatda-chi?|벽에 걸린 큰 시계는요?
+B|Unda oʻnta kam toʻrt.|저건 네 시 십 분 전이에요.
+A|Uch, uchdan oʻn daqiqa oʻtdi, uch yarim, oʻnta kam toʻrt... Qaysi biri toʻgʻri?|세 시, 세 시 십 분, 세 시 반, 네 시 십 분 전… 어느 게 맞아요?
+B|Hech qaysi. Hammasi buzuq, tuzatyapman.|다 틀려요. 전부 고장 난 거라 고치는 중이에요.
+A|Soat toʻrtda uchrashuvim bor. Kech qolyapmanmi?|저 네 시에 약속이 있어요. 늦은 건가요?
+B|Bilmadim. Telefoningizga qarang.|글쎄요. 휴대폰을 보세요.
+A|Siz soatsozsiz-ku! Oʻzingizning soatingiz yoʻqmi?|시계 고치는 분이잖아요! 본인 시계는 없으세요?
+B|Bor. Lekin u ikki kundan beri soat oltida turibdi.|있죠. 근데 그게 이틀째 여섯 시에 멈춰 있어요.
+A|Mayli, telefonimga qarayman... Beshta kam toʻrt! Men ketdim!|알았어요, 제 휴대폰 볼게요… 네 시 오 분 전! 저 갈게요!
+B|Rahmat! Beshta kam toʻrt — endi hamma soatni toʻgʻrilayman.|고마워요! 네 시 오 분 전 — 이제 시계를 전부 맞춰야겠네요.
++|Soat necha boʻldi?|지금 몇 시예요?|시간을 물을 때
++|uch yarim|세 시 반|「~시 반」은 숫자 뒤에 yarim
++|oʻnta kam toʻrt|네 시 십 분 전|「~시 몇 분 전」: 분+ta kam+시
+@tv_03|Bekzod|요일 · 이번 주는 결혼식만 다섯 번|일요일 저녁. {name}이 친구에게 영화 보러 가자고 하는데, 친구는 요일마다 결혼식 잔치에 가야 한다.
+# 주제: 요일(dushanba~yakshanba)과 kecha·bugun·ertaga·indinga — 고른 까닭: 약속을 잡으려면 요일 일곱 개와 「~ kuni」를 바로 말할 수 있어야 한다.
+# B성별 m · 분야 friends · 장소 찻집
+A|Bekzod, bugun yakshanba. Ertaga, dushanba kuni boʻshmisan? Kinoga boraylik.|베크조드, 오늘 일요일이잖아. 내일 월요일에 시간 돼? 영화 보러 가자.
+B|Dushanba kuni boʻlmaydi. Doʻstimning toʻyi bor. Kecha ham toʻyda edim.|월요일은 안 돼. 친구 결혼식이 있어. 어제도 결혼식 갔었어.
+A|Indinga-chi? Seshanba kuni?|모레는? 화요일?
+B|Seshanba kuni qoʻshnimning toʻyi.|화요일은 이웃집 결혼식.
+A|Chorshanba-chi?|수요일은?
+B|Chorshanba kuni sinfdoshim uylanyapti.|수요일엔 동창이 장가가.
+A|Payshanba-chi? Juma-chi?|목요일은? 금요일은?
+B|Payshanba kuni hamkasbimning toʻyi. Juma kuni kimning toʻyi — bilmayman, lekin boraman.|목요일은 직장 동료 결혼식. 금요일은 누구 결혼식인지 모르겠는데, 아무튼 가.
+A|Bir haftada beshta toʻy?! Shanba kuni-chi?|일주일에 결혼식이 다섯 번?! 토요일은?
+B|Shanba kuni uxlayman. Oshdan bezdim.|토요일엔 잘 거야. 플롭이라면 이제 질렸어.
+A|Kelasi yakshanba-chi?|다음 주 일요일은?
+B|Yakshanba kuni boʻshman! Boramizmi?|일요일은 한가해! 갈까?
+A|Voy... Yakshanba kuni men toʻyga boraman.|아… 일요일엔 내가 결혼식에 가.
+B|Ana! Oʻzbekistonga xush kelibsan.|거봐! 우즈베키스탄에 온 걸 환영해.
++|Boʻshmisan?|시간 돼?|약속을 잡으려고 물을 때(높임은 Boʻshmisiz?)
++|dushanba kuni|월요일에|요일 뒤에 kuni 를 붙여 「~요일에」
++|Boʻlmaydi.|안 돼.|제안을 거절할 때
+@tv_04|Gulnora|돈 · 흥정을 거꾸로 했어요|초르수 시장 과일 가게. {name}이 처음으로 값을 깎아 보는데 숫자가 헷갈린다.
+# 주제: 돈(soʻm·ming)과 값 묻기, 십 단위 oʻn·yigirma·oʻttiz·qirq·ellik — 고른 까닭: 십 단위 낱말이 규칙 없이 다 달라서 시장에서 가장 먼저 틀린다.
+# B성별 f · 분야 life · 장소 시장
+A|Assalomu alaykum. Olma necha pul?|안녕하세요. 사과 얼마예요?
+B|Keling, keling! Kilosi oʻn besh ming soʻm.|어서 와요! 1킬로에 만 오천 숨이에요.
+A|Oʻn besh ming? Qimmat-ku! Arzonroq qiling.|만 오천요? 비싼데요! 좀 깎아 주세요.
+B|Mayli, oʻzingiz ayting. Qancha berasiz?|좋아요, 직접 불러 봐요. 얼마 줄래요?
+A|Yigirma ming!|이만 숨!
+B|Yigirma ming? ... Boʻpti, oling!|이만 숨요? …좋아요, 가져가요!
+A|Zoʻr! Savdolashishni bilaman-a?|됐다! 저 흥정 좀 하죠?
+B|Juda yaxshi bilasiz! Uzum ham bor, kilosi oʻttiz ming.|아주 잘하네요! 포도도 있어요, 1킬로에 삼만.
+A|Oʻttiz ming qimmat. Qirq ming beraman!|삼만은 비싸요. 사만 드릴게요!
+B|Shoshmang. Sanang: oʻn, yigirma, oʻttiz, qirq, ellik.|잠깐만요. 세어 봐요. 십, 이십, 삼십, 사십, 오십.
+A|Oʻn, yigirma, oʻttiz, qirq... Voy! Qirq oʻttizdan koʻp-ku!|십, 이십, 삼십, 사십… 어! 사십이 삼십보다 많잖아요!
+B|Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming soʻm.|하하! 됐어요, 손님한테는 사과 만 이천, 포도 이만 오천 숨에 줄게요.
+A|Jami oʻttiz yetti ming. Mana ellik ming.|다 해서 삼만 칠천. 여기 오만 숨이요.
+B|Mana qaytimi — oʻn uch ming. Ertaga ham keling, narxni yana oʻzingiz ayting!|여기 거스름돈 만 삼천. 내일도 와요, 값은 또 손님이 불러요!
++|Necha pul?|얼마예요?|값을 물을 때
++|Arzonroq qiling.|좀 깎아 주세요.|시장에서 흥정할 때
++|Mana qaytimi.|여기 거스름돈이요.|거스름돈을 내줄 때
+@tv_05|Rustam|큰 숫자 · 저 백만장자예요!|부동산 중개소. 방을 구하러 온 {name}이 백만 단위 숫자에 놀랐다가 우쭐해진다.
+# 주제: 큰 숫자(yuz ming·million)와 집세 — 고른 까닭: 숨은 단위가 커서 월세·월급이 다 백만 단위라 million 을 못 읽으면 계약을 못 한다.
+# B성별 m · 분야 life · 장소 부동산
+A|Assalomu alaykum. Ijaraga kvartira qidiryapman.|안녕하세요. 월세 아파트를 구하고 있어요.
+B|Keling. Mana, bir xonali kvartira. Oyiga besh million soʻm.|어서 오세요. 여기 방 하나짜리 있어요. 한 달에 오백만 숨이에요.
+A|Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimmat!|오백만요?! 일, 십, 백, 천, 만, 십만, 백만… 너무 비싸요!
+B|Qimmat emas. Besh million — toʻrt yuz dollar atrofida.|안 비싸요. 오백만 숨이면 사백 달러쯤이에요.
+A|Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm.|사백 달러요? 그럼 괜찮네요. 제 월급이 천오백만 숨이거든요.
+B|Oʻn besh million? Yaxshi-ku.|천오백만요? 좋네요.
+A|Ha! Men bu yerda millionerman!|네! 저 여기서는 백만장자예요!
+B|Bu yerda hamma millioner. Men ham.|여기선 다 백만장자예요. 저도요.
+A|Kommunal toʻlovlar-chi?|공과금은요?
+B|Oyiga toʻrt yuz ming soʻm.|한 달에 사십만 숨이에요.
+A|Yana qanday xarajat bor?|또 어떤 비용이 있어요?
+B|Depozit — besh million. Mening xizmat haqim — ikki yarim million.|보증금이 오백만. 제 수수료가 이백오십만.
+A|Besh million, yana besh million, ikki yarim million, toʻrt yuz ming...|오백만, 또 오백만, 이백오십만, 사십만…
+B|Jami oʻn ikki million toʻqqiz yuz ming soʻm.|다 해서 천이백구십만 숨이에요.
+A|Oyligim oʻn besh million... Millionerlik bir kunda tugadi.|제 월급이 천오백만인데… 백만장자 생활이 하루 만에 끝났네요.
+B|Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!|속상해하지 마세요. 이백십만이 남잖아요 — 아직도 백만장자예요!
++|Oyiga qancha?|한 달에 얼마예요?|월세·요금을 물을 때
++|Jami qancha?|다 해서 얼마예요?|합계를 물을 때
++|Xafa boʻlmang.|속상해하지 마세요.|상대를 달랠 때
+=====CHANGES=====
+[받음] 1편 11줄: oʻzingiz javob berasiz → oʻzingizga tushadi. 전화가 걸려 간다는 뜻으로 더 자연스러워 받고, 한국어도 「본인한테 걸릴걸요」로 고침.
+[받음] 1편 13줄: Nimaga yozaman? → Qayerga yozaman? 「왜 적어요?」로 들릴 여지를 없앰. 한국어 「어디다 적어요?」는 그대로 맞음.
+[받음] 2편 4줄 앞부분: oldinga ketgan → oldinda. 원문도 맞지만 더 짧고 쉬워 초급에 알맞음. 한국어 뜻은 그대로.
+[다듬어 받음] 3편 10줄: Oshdan charchadim → Oshdan bezdim. 검수자가 든 두 대안 가운데 짧고 「질렸다」에 바로 맞는 쪽을 골랐고, 한국어도 「플롭이라면 이제 질렸어」로 다듬음.
+[받음] 4편 12줄: 끝에 soʻm 을 붙임. 이 편의 주제인 화폐 단위가 한 번 더 반복됨. 한국어도 「이만 오천 숨에 줄게요」로 고침.
+[받음] 5편 11줄: Yana nima bor? → Yana qanday xarajat bor? 비용을 묻는 말임이 분명해짐. 한국어도 「또 어떤 비용이 있어요?」로 고침.
+[받지 않음] 1편 11줄 뒷문장: Bu raqam → Shu raqam 은 shu 가 한 문장에 겹쳐 원문 유지.
+[받지 않음] 1편 3·5줄: Toʻqson(90)이 0~9 학습과 어긋난다는 지적은, 90이 실제 통신사 앞번호이고 나머지 숫자는 한 자씩 연습되므로 유지.
+[받지 않음] 2편 4줄 뒷부분: Bunisida → Bunda 는 여러 시계 중 「이쪽 것」을 가리키는 대비가 흐려져 원문 유지.
+[받지 않음] 2편 6·7·13·14줄: oʻnta/beshta kam toʻrt → toʻrtga … daqiqa qolibdi 는, kam 꼴이 이 편이 가르치는 핵심 표현이자 통째 표현이고 실제로도 널리 쓰여 유지.
+[받지 않음] 5편 9줄: kommunal toʻlovlar → svet, gaz, suv 는 해설용 제안이고, 집을 구할 때 실제로 듣는 말이라 유지.
+[받지 않음] 5편 12줄: depozit → oldindan toʻlov/garov puli, xizmat haqi → haq 는, depozit 이 한국인에게 오히려 쉽고 oldindan toʻlov 는 「선불」로 뜻이 달라지며 haq 만으로는 수수료 뜻이 흐려져 유지.
+[고칠 것 없음] 4편 5·9줄: 값을 거꾸로 부르는 의도된 실수라 검수자 의견대로 그대로 둠.
+[고칠 것 없음] 4편 과일값, 5편 월세·공과금·수수료: 검수자가 현실적인 범위라고 보아 그대로 둠.
+[참고] 3편 13줄: 검수자는 A 본인의 결혼식으로 읽었으나 원문은 하객으로 간다는 뜻이고, 반전도 그대로 살아 있어 고치지 않음.

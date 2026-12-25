@@ -1,0 +1,161 @@
+{
+ "id": "tv_09",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "초르수",
+ "domain": [
+  "travel"
+ ],
+ "title": "-ga · -da · -dan · 초르수로? 초르수에? 초르수에서?",
+ "scene": "전화 통화. {name}이 택시를 불렀는데 「~로·~에·~에서」 어미가 뒤섞여 기사가 헷갈린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Otabek"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Qayerdasiz?",
+  "Qayerga borasiz?",
+  "Chorsudan vokzalga"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Qayerdasiz?",
+   "ko": "어디 계세요?",
+   "use": "지금 있는 곳을 물을 때(-da)"
+  },
+  {
+   "tl": "Qayerga borasiz?",
+   "ko": "어디로 가세요?",
+   "use": "가는 곳을 물을 때(-ga)"
+  },
+  {
+   "tl": "Chorsudan vokzalga",
+   "ko": "초르수에서 기차역으로",
+   "use": "출발 -dan, 도착 -ga"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Allo, taksi. Qayerdasiz?",
+   "rd": "알러, 타크시. 카예르다시즈?",
+   "ko": "여보세요, 택시입니다. 어디 계세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Allo! Men Chorsuga.",
+   "rd": "알러! 멘 처르수가.",
+   "ko": "여보세요! 저 초르수로요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Chorsuga borasizmi? Xoʻp. Hozir qayerdasiz?",
+   "rd": "처르수가 버라시즈미? 호프. 허지르 카예르다시즈?",
+   "ko": "초르수로 가신다고요? 네. 지금은 어디 계세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Chorsuga! ... Yoʻq, Chorsudan!",
+   "rd": "처르수가! ... 요크, 처르수단!",
+   "ko": "초르수로요! …아니, 초르수에서부터요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Chorsudan? Chorsudan qayerga?",
+   "rd": "처르수단? 처르수단 카예르가?",
+   "ko": "초르수에서부터요? 초르수에서 어디로요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Kechirasiz. Men hozir Chorsuda. Chorsu-da!",
+   "rd": "케치라시즈. 멘 허지르 처르수다. 처르수-다!",
+   "ko": "죄송해요. 저 지금 초르수에 있어요. 초르수 「다」!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Ha, Chorsudasiz! Qayerga borasiz?",
+   "rd": "하, 처르수다시즈! 카예르가 버라시즈?",
+   "ko": "아, 초르수에 계시군요! 어디로 가세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Vokzalga. Chorsudan vokzalga.",
+   "rd": "버크잘가. 처르수단 버크잘가.",
+   "ko": "기차역으로요. 초르수에서 기차역으로.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Tushundim: Chorsuda kutasiz, Chorsudan vokzalga borasiz.",
+   "rd": "투슌딤: 처르수다 쿠타시즈, 처르수단 버크잘가 버라시즈.",
+   "ko": "알겠습니다. 초르수에서 기다리시고, 초르수에서 기차역으로 가시는 거죠.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Toʻgʻri! Siz hozir qayerdasiz?",
+   "rd": "토그리! 시즈 허지르 카예르다시즈?",
+   "ko": "맞아요! 기사님은 지금 어디세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Men... vokzaldaman.",
+   "rd": "멘... 버크잘다만.",
+   "ko": "저는… 기차역에 있어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Vokzalda? Unda vokzaldan Chorsuga kelasiz, keyin yana vokzalga borasizmi?",
+   "rd": "버크잘다? 운다 버크잘단 처르수가 켈라시즈, 케인 야나 버크잘가 버라시즈미?",
+   "ko": "기차역에요? 그럼 기차역에서 초르수로 오셨다가, 다시 기차역으로 가시는 거예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ha. Yoki metroda keling: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman!",
+   "rd": "하. 여키 메트러다 켈링: 처르수단 버크잘가 온 베시 다키카. 멘 슈 예르다 쿠타만!",
+   "ko": "네. 아니면 지하철로 오세요. 초르수에서 기차역까지 십오 분이에요. 제가 여기서 기다릴게요!",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

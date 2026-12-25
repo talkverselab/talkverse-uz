@@ -1,0 +1,170 @@
+{
+ "id": "tv_02",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "시계방",
+ "domain": [
+  "life"
+ ],
+ "title": "시간 읽기 · 시계방은 몇 시예요?",
+ "scene": "시계 수리점. 약속에 늦을까 봐 {name}이 들어가 시간을 묻는데, 걸린 시계마다 시간이 다르다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Anvar"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Soat necha boʻldi?",
+  "uch yarim",
+  "oʻnta kam toʻrt"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Soat necha boʻldi?",
+   "ko": "지금 몇 시예요?",
+   "use": "시간을 물을 때"
+  },
+  {
+   "tl": "uch yarim",
+   "ko": "세 시 반",
+   "use": "「~시 반」은 숫자 뒤에 yarim"
+  },
+  {
+   "tl": "oʻnta kam toʻrt",
+   "ko": "네 시 십 분 전",
+   "use": "「~시 몇 분 전」: 분+ta kam+시"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum. Kechirasiz, soat necha boʻldi?",
+   "rd": "아스살러무 알라이쿰. 케치라시즈, 서아트 네차 볼디?",
+   "ko": "안녕하세요. 실례지만 지금 몇 시예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Vaalaykum assalom. Mana bu soatda — uch.",
+   "rd": "바알라이쿰 아스살럼. 마나 부 서아트다 — 우치.",
+   "ko": "안녕하세요. 이 시계로는 세 시요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Uch? Anavi soatda uch yarim-ku.",
+   "rd": "우치? 아나비 서아트다 우치 야림-쿠.",
+   "ko": "세 시요? 저 시계는 세 시 반인데요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Ha, u yarim soat oldinda. Bunisida esa uchdan oʻn daqiqa oʻtdi.",
+   "rd": "하, 우 야림 서아트 얼딘다. 부니시다 에사 우치단 온 다키카 오트디.",
+   "ko": "네, 저건 삼십 분 빨라요. 이쪽 건 세 시 십 분이고요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Devordagi katta soatda-chi?",
+   "rd": "데버르다기 카트타 서아트다-치?",
+   "ko": "벽에 걸린 큰 시계는요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Unda oʻnta kam toʻrt.",
+   "rd": "운다 온타 캄 토르트.",
+   "ko": "저건 네 시 십 분 전이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Uch, uchdan oʻn daqiqa oʻtdi, uch yarim, oʻnta kam toʻrt... Qaysi biri toʻgʻri?",
+   "rd": "우치, 우치단 온 다키카 오트디, 우치 야림, 온타 캄 토르트... 카이시 비리 토그리?",
+   "ko": "세 시, 세 시 십 분, 세 시 반, 네 시 십 분 전… 어느 게 맞아요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hech qaysi. Hammasi buzuq, tuzatyapman.",
+   "rd": "헤치 카이시. 함마시 부주크, 투자탸프만.",
+   "ko": "다 틀려요. 전부 고장 난 거라 고치는 중이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Soat toʻrtda uchrashuvim bor. Kech qolyapmanmi?",
+   "rd": "서아트 토르트다 우치라슈빔 버르. 케치 컬랴프만미?",
+   "ko": "저 네 시에 약속이 있어요. 늦은 건가요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Bilmadim. Telefoningizga qarang.",
+   "rd": "빌마딤. 텔레퍼닝기즈가 카랑.",
+   "ko": "글쎄요. 휴대폰을 보세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Siz soatsozsiz-ku! Oʻzingizning soatingiz yoʻqmi?",
+   "rd": "시즈 서아처즈시즈-쿠! 오징기즈닝 서아팅기즈 요크미?",
+   "ko": "시계 고치는 분이잖아요! 본인 시계는 없으세요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Bor. Lekin u ikki kundan beri soat oltida turibdi.",
+   "rd": "버르. 레킨 우 이크키 쿤단 베리 서아트 얼티다 투리브디.",
+   "ko": "있죠. 근데 그게 이틀째 여섯 시에 멈춰 있어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Mayli, telefonimga qarayman... Beshta kam toʻrt! Men ketdim!",
+   "rd": "마일리, 텔레퍼님가 카라이만... 베시타 캄 토르트! 멘 케트딤!",
+   "ko": "알았어요, 제 휴대폰 볼게요… 네 시 오 분 전! 저 갈게요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Rahmat! Beshta kam toʻrt — endi hamma soatni toʻgʻrilayman.",
+   "rd": "라흐마트! 베시타 캄 토르트 — 엔디 함마 서아트니 토그릴라이만.",
+   "ko": "고마워요! 네 시 오 분 전 — 이제 시계를 전부 맞춰야겠네요.",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

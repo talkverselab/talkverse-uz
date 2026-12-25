@@ -1,0 +1,161 @@
+{
+ "id": "tv_08",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "아파트",
+ "domain": [
+  "life"
+ ],
+ "title": "있다·없다 · 누가 있긴 있어요",
+ "scene": "아파트 마당 긴 의자. 이웃 무니라 아주머니가 새로 이사 온 {name}에게 이것저것 있는지 캐묻는다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Munira"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Vaqtingiz bormi?",
+  "Vaqtim bor. / Vaqtim yoʻq.",
+  "Nega soʻrayapsiz?"
+ ],
+ "expression_notes": [
+  {
+   "tl": "Vaqtingiz bormi?",
+   "ko": "시간 있어요?",
+   "use": "상대에게 무엇이 있는지 물을 때: 낱말+ingiz bormi?"
+  },
+  {
+   "tl": "Vaqtim bor. / Vaqtim yoʻq.",
+   "ko": "시간 있어요. / 시간 없어요.",
+   "use": "내게 있고 없음을 말할 때: 낱말+im bor/yoʻq"
+  },
+  {
+   "tl": "Nega soʻrayapsiz?",
+   "ko": "왜 물으세요?",
+   "use": "질문의 속뜻이 궁금할 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "tl": "Yangi qoʻshni, bir savolim bor. Ishingiz bormi?",
+   "rd": "양기 코시니, 비르 사벌림 버르. 이싱기즈 버르미?",
+   "ko": "새로 온 이웃 양반, 하나만 물어봅시다. 직장은 있어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "tl": "Ha, xola, ishim bor.",
+   "rd": "하, 헐라, 이심 버르.",
+   "ko": "네, 아주머니, 직장 있어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "tl": "Yaxshi. Vaqtingiz bormi?",
+   "rd": "야흐시. 바크팅기즈 버르미?",
+   "ko": "좋아요. 시간은 있어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "tl": "Kechqurun vaqtim bor.",
+   "rd": "케치쿠룬 바크팀 버르.",
+   "ko": "저녁에는 시간 있어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "tl": "Uyingiz kattami? Balkoningiz bormi?",
+   "rd": "우잉기즈 카트타미? 발커닝기즈 버르미?",
+   "ko": "집은 커요? 베란다는 있어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "tl": "Uyim kichkina, lekin balkonim bor.",
+   "rd": "우임 키치키나, 레킨 발커님 버르.",
+   "ko": "집은 작은데 베란다는 있어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "tl": "Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi?",
+   "rd": "주다 야흐시! 어일랑기즈 버르미? 벌랄라링기즈-치?",
+   "ko": "아주 좋아요! 결혼은 했어요? 아이들은요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "tl": "Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Bir oʻzim yashayman.",
+   "rd": "요크, 할리 어일람 요크. 벌랄라림 함 요크. 비르 오짐 야샤이만.",
+   "ko": "아니요, 아직 결혼 안 했어요. 아이도 없고요. 혼자 살아요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "tl": "Bir oʻzingizmi? Voy, zoʻr!",
+   "rd": "비르 오징기즈미? 버이, 조르!",
+   "ko": "혼자예요? 어머, 잘됐네!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "tl": "Xola, nega soʻrayapsiz? Kimdir bormi?",
+   "rd": "헐라, 네가 소라야프시즈? 킴디르 버르미?",
+   "ko": "아주머니, 왜 물으세요? 누가 있어요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "tl": "Bor! Juda chiroyli, koʻzlari yashil.",
+   "rd": "버르! 주다 치러일리, 코즐라리 야실.",
+   "ko": "있지! 아주 예쁘고, 눈이 초록색이야.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "tl": "Rostdanmi? Ismi nima? Yoshi nechada?",
+   "rd": "러스트단미? 이스미 니마? 여시 네차다?",
+   "ko": "정말요? 이름이 뭐예요? 나이는요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "tl": "Ismi hali yoʻq. Ikki oylik. Mushugimning oltita bolasi bor — bittasi sizniki!",
+   "rd": "이스미 할리 요크. 이크키 어일리크. 무슈김닝 얼티타 벌라시 버르 — 비트타시 시즈니키!",
+   "ko": "이름은 아직 없어요. 두 달 됐고. 우리 고양이가 새끼가 여섯인데 — 한 마리는 그쪽 거예요!",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

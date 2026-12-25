@@ -2,6 +2,13 @@
 
 _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌드 10(아래 첫 절)** · 2026-12-10 사용자 지시(uk 전달)로 세션 닫음 — 화면 리뷰 통과(uk 판정, 빌드 7) 뒤 심사 4건(빌드 8)·영어 화면 확인(빌드 9)까지, 심사 제출 대기. 다시 열기 = `~/logs/rc/start_uz_lab.sh`._
 
+## 12-25 토크버스 필수 회화 10편 서버에 올림 — 원고 rev 9 (사용자 승인, uk 전달 NOTICES 12-25)
+- Fable 밑글 → 제미나이 검수(M6 크롬 9226, `READY/gemini_turn.py`) → 고칠 줄 고르기·반영 Opus 5.6 → **확정본 `data/newconv/review/tv.txt`**. 프롬프트·답·받은/안 받은 수정 = `data/newconv/gemini/tv/`(`revised_*.txt` 끝 CHANGES).
+- 앱 파일: `tools/newconv/to_app.py` 가 확정본을 `south/L1/<분야>/tv_NN.json` 으로(series 태그·전부 무료·목록 맨 앞). 20개 언어 번역 226문장 = `tools/i18n/tv_translate_o56.py`(Opus 5.6, `tools/newconv/o56.sh`) → `pack_content.py --upload`.
+- 올리기 전 서버 사본(rev 8) `~/talkverse/READY/backup_uz_script_rev8_20261225/`. 올린 뒤 서버에서 다시 읽어 파일 해시 전부 일치 확인. 테스트 59개 통과.
+- 빌드 10 은 뱃지 코드(07ba9f2)가 없어 필수 편이 분야 주제(생활·친구·여행)에 섞여 보인다(코드로 본 것, 화면 확인 안 함). 맨 위 줄·★ 필수는 다음 일괄 빌드부터.
+- 남은 것: 그림·음성 없음(이번 승인 밖) · 이용권 문구 「회화 L1 20편 전부(무료는 10편)」는 필수 10편이 무료로 늘어 편 수가 실제(30편·무료 20편)와 달라짐 — 문구를 고칠지 결정 필요 · PC `D:\OneDrive\app project\uz` 폴더에 파일 쓰기가 안 됨(12-18 드라이브 정리 뒤, 다음 빌드 백업 전에 확인).
+
 ## 12-21 토크버스 필수 회화 10편 밑글 + 아티팩트 (uk 전달 `READY/RELAY_tv_from_ko_20261221.md`)
 - 원고 `data/newconv/draft/tv.txt` — tv_01~10 전부 새로 씀(Fable 하위 에이전트, 140줄). 01 숫자 · 02 시간 · 03 요일 · 04 돈 · 05 큰 숫자 · 06 sen/siz · 07 호칭(aka·opa·xola…) · 08 소유 어미+bor/yoʻq · 09 격 -ga/-da/-dan · 10 시제 -di/-yap-/-a-.
 - 아티팩트 「우즈베크어 필수 회화」 https://claude.ai/artifact/2TH7Nkqj2XwqH9wurqYbMp (다시 만들기 `python3 tools/newconv/tv_artifact.py` → `data/newconv/artifact/index.html`).

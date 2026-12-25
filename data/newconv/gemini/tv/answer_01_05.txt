@@ -1,0 +1,116 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 표현·문법 검수 (고칠 줄만 표시)
+1편
+11줄: Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Shu raqam shu telefonniki. — oʻzingiz javob berasiz는 「직접 대답하신다」로 들려 어색하며, 전화 연결·수신 맥락에서는 oʻzingizga tushadi가 자연스럽습니다.
+13줄: Qayerga yozaman? Telefonim sizda-ku! — Nimaga yozaman?은 「왜 적어요?」로 먼저 들리므로 「어디다 적어요?」는 Qayerga yozaman?이 맞습니다.
+2편
+4줄: Ha, u yarim soat oldinga ketgan. Bunisida esa uchdan oʻn daqiqa oʻtdi. → 원문 유지 가능하지만, 타슈켄트 구어·초급 대비에서는 oldinda·shoshgan 쪽이 더 흔하고 bunisida 대신 bunda가 가볍습니다(아래 수정판은 자연스러움 위주로 Ha, u yarim soat oldinda. Bunda esa uchdan oʻn daqiqa oʻtdi.로 정리).
+6줄: Unda oʻnta kam toʻrt. → 초급용으로는 Toʻrtga oʻn daqiqa qolibdi. 또는 Oʻnta kam toʻrt. 병기 권장(아래 수정판은 Toʻrtga oʻn daqiqa qolibdi.로 통일).
+13줄: Mayli, telefonimga qarayman... Toʻrtga besh daqiqa qolibdi! Men ketdim! → Beshta kam toʻrt!는 구어 농담으로 통하지만 초급 학습자에게는 혼란을 줄 수 있어 표준형으로 정리했습니다.
+14줄: Rahmat! Toʻrtga besh daqiqa qolibdi — endi hamma soatni toʻgʻrilayman. → 13줄과 호응을 맞추었습니다.
+3편
+10줄: Shanba kuni uxlayman. Osh yeyishga holim qolmadi. — Oshdan charchadim은 뜻이 통하긴 하나 「플롭 때문에 지쳤다/물렸다」보다 oshdan bezdim이나 osh yeyishga holim qolmadi가 더 자연스럽습니다.
+4편
+5줄: (의도한 실수 — 고치지 않음)
+9줄: (의도한 실수 — 고치지 않음)
+12줄: Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming soʻm. — 화폐 단위 soʻm을 붙여 시장 말투를 살렸습니다.
+5편
+11줄: Yana qanday xarajat bor? — Yana nima bor?도 통하지만 임대·비용 문맥에서는 qanday xarajat가 명확합니다.
+2. 우즈베키스탄 현실·질문 검토
+1편 전화번호 한 자씩 읽기: 실제 타슈켄트에서는 두 자리·세 자리씩 묶어 읽지만, 0~9 숫자 학습용 콘셉트라면 3·12줄의 의도적 낭독은 유지해도 괜찮습니다. 단, 3줄의 Toʻqson은 90을 뜻하므로 0~9 학습 목적과 살짝 어긋납니다.
+1편 11줄 oʻzingiz javob berasiz: 「직접 받으시게 될걸요」로는 약합니다. 전화 수신은 oʻzingizga tushadi가 맞습니다.
+1편 13줄 Nimaga yozaman?: 「왜 적어요?」로 들릴 여지가 큽니다. Qayerga yozaman?으로 바꾸는 편이 안전합니다.
+2편 4줄 yarim soat oldinga ketgan: 의미는 통하나 구어에서는 yarim soat oldinda / shoshgan이 더 자연스럽습니다.
+2편 6·13줄 oʻnta kam toʻrt / Beshta kam toʻrt: 타슈켄트 원어민이 쓰는 농담·구어 감각은 살아 있지만, 초급 앱이라면 6·13·14줄은 표준 표현(-ga ... qolibdi)으로 두고 해설 박스에 구어 별칭으로만 넣는 것을 권장합니다.
+2편 12줄 soat oltida turibdi: 「여섯 시에 멈춰 있다」는 뜻으로 통합니다.
+3편 10줄 Oshdan charchadim: 「플롭에 질렸어」로 대략 통하지만, 원어민에게는 oshdan bezdim 쪽이 더 자연스럽습니다.
+4편 시장 가격(사과 15,000→12,000숨, 포도 30,000→25,000숨): 계절·품종·시장 구역에 따라 달라질 수 있으나, 초르수 시장 기준 감각적·현실적인 범위로 볼 수 있습니다.
+5편 월세 500만 숨·공과금 40만 숨·중개료 250만 숨: 타슈켄트 중심가·신축 기준으로는 성립 가능한 시나리오이나, 지역·계약 형태에 따라 중개 수수료는 협의 폭이 큽니다.
+3. 어휘 난이도 및 쉬운 대안
+kommunal toʻlovlar (5편 9줄) → 초급 해설용으로 svet, gaz, suv
+depozit (5편 12줄) → oldindan toʻlov 또는 garov puli
+xizmat haqi (5편 12줄) → haq
+4. 반전(끝줄) 평가
+1편: 「내 폰이 거기 있으니 네가 받는다」는 상황 반전이 직관적이라 웃깁니다.
+2편: 「다 고장 난 시계라 네 말 듣고 맞춘다」는 마무리가 시계방 코미디로 무난합니다.
+3편: 일주일 내내 결혼식·플롭에 시달리다 정작 다음 일요일엔 본인 결혼식이라는 반전이 잘 먹힙니다.
+4편: 거꾸로 흥정해 놓고 단골 초청까지 받는 역설이 유쾌합니다.
+5편: 「백만 숨 단위라 다들 백만장자」라는 말장난이 우즈베키스탄 현실과 맞물려 꽤 웃깁니다.
+수정판 (우즈베크어만)
+1편
+Assalomu alaykum. Telefonim buzildi.
+Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.
+Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti.
+Sekinroq! Bitta-bitta ayting.
+Toʻqson. Bir, ikki, uch.
+Bir, ikki, uch. Keyin?
+Toʻrt, besh. Olti, yetti.
+Toʻrt, besh, olti, sakkiz?
+Yoʻq, sakkiz emas. Yetti! Olti, yetti.
+Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.
+Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Shu raqam shu telefonniki.
+Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol.
+Qayerga yozaman? Telefonim sizda-ku!
+2편
+Assalomu alaykum. Kechirasiz, soat necha boʻldi?
+Vaalaykum assalom. Mana bu soatda — uch.
+Uch? Anavi soatda uch yarim-ku.
+Ha, u yarim soat oldinda. Bunda esa uchdan oʻn daqiqa oʻtdi.
+Devordagi katta soatda-chi?
+Toʻrtga oʻn daqiqa qolibdi.
+Uch, uchdan oʻn daqiqa oʻtdi, uch yarim, toʻrtga oʻn daqiqa qolibdi... Qaysi biri toʻgʻri?
+Hech qaysi. Hammasi buzuq, tuzatyapman.
+Soat toʻrtda uchrashuvim bor. Kech qolyapmanmi?
+Bilmadim. Telefoningizga qarang.
+Siz soatsozsiz-ku! Oʻzingizning soatingiz yoʻqmi?
+Bor. Lekin u ikki kundan beri soat oltida turibdi.
+Mayli, telefonimga qarayman... Toʻrtga besh daqiqa qolibdi! Men ketdim!
+Rahmat! Toʻrtga besh daqiqa qolibdi — endi hamma soatni toʻgʻrilayman.
+3편
+Bekzod, bugun yakshanba. Ertaga, dushanba kuni boʻshmisan? Kinoga boraylik.
+Dushanba kuni boʻlmaydi. Doʻstimning toʻyi bor. Kecha ham toʻyda edim.
+Indinga-chi? Seshanba kuni?
+Seshanba kuni qoʻshnimning toʻyi.
+Chorshanba-chi?
+Chorshanba kuni sinfdoshim uylanyapti.
+Payshanba-chi? Juma-chi?
+Payshanba kuni hamkasbimning toʻyi. Juma kuni kimning toʻyi — bilmayman, lekin boraman.
+Bir haftada beshta toʻy?! Shanba kuni-chi?
+Shanba kuni uxlayman. Osh yeyishga holim qolmadi.
+Kelasi yakshanba-chi?
+Yakshanba kuni boʻshman! Boramizmi?
+Voy... Yakshanba kuni men toʻyga boraman.
+Ana! Oʻzbekistonga xush kelibsan.
+4편
+Assalomu alaykum. Olma necha pul?
+Keling, keling! Kilosi oʻn besh ming soʻm.
+Oʻn besh ming? Qimmat-ku! Arzonroq qiling.
+Mayli, oʻzingiz ayting. Qancha berasiz?
+Yigirma ming!
+Yigirma ming? ... Boʻpti, oling!
+Zoʻr! Savdolashishni bilaman-a?
+Juda yaxshi bilasiz! Uzum ham bor, kilosi oʻttiz ming.
+Oʻttiz ming qimmat. Qirq ming beraman!
+Shoshmang. Sanang: oʻn, yigirma, oʻttiz, qirq, ellik.
+Oʻn, yigirma, oʻttiz, qirq... Voy! Qirq oʻttizdan koʻp-ku!
+Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming soʻm.
+Jami oʻttiz yetti ming. Mana ellik ming.
+Mana qaytimi — oʻn uch ming. Ertaga ham keling, narxni yana oʻzingiz ayting!
+5편
+Assalomu alaykum. Ijaraga kvartira qidiryapman.
+Keling. Mana, bir xonali kvartira. Oyiga besh million soʻm.
+Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimmat!
+Qimmat emas. Besh million — toʻrt yuz dollar atrofida.
+Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm.
+Oʻn besh million? Yaxshi-ku.
+Ha! Men bu yerda millionerman!
+Bu yerda hamma millioner. Men ham.
+Kommunal toʻlovlar-chi?
+Oyiga toʻrt yuz ming soʻm.
+Yana qanday xarajat bor?
+Depozit — besh million. Mening xizmat haqim — ikki yarim million.
+Besh million, yana besh million, ikki yarim million, toʻrt yuz ming...
+Jami oʻn ikki million toʻqqiz yuz ming soʻm.
+Oyligim oʻn besh million... Millionerlik bir kunda tugadi.
+Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!

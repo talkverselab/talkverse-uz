@@ -1,0 +1,170 @@
+{
+ "id": "tv_04",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "시장",
+ "domain": [
+  "life"
+ ],
+ "title": "돈 · 흥정을 거꾸로 했어요",
+ "scene": "초르수 시장 과일 가게. {name}이 처음으로 값을 깎아 보는데 숫자가 헷갈린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gulnora"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Necha pul?",
+  "Arzonroq qiling.",
+  "Mana qaytimi."
+ ],
+ "expression_notes": [
+  {
+   "tl": "Necha pul?",
+   "ko": "얼마예요?",
+   "use": "값을 물을 때"
+  },
+  {
+   "tl": "Arzonroq qiling.",
+   "ko": "좀 깎아 주세요.",
+   "use": "시장에서 흥정할 때"
+  },
+  {
+   "tl": "Mana qaytimi.",
+   "ko": "여기 거스름돈이요.",
+   "use": "거스름돈을 내줄 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum. Olma necha pul?",
+   "rd": "아스살러무 알라이쿰. 얼마 네차 풀?",
+   "ko": "안녕하세요. 사과 얼마예요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Keling, keling! Kilosi oʻn besh ming soʻm.",
+   "rd": "켈링, 켈링! 킬러시 온 베시 밍 솜.",
+   "ko": "어서 와요! 1킬로에 만 오천 숨이에요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Oʻn besh ming? Qimmat-ku! Arzonroq qiling.",
+   "rd": "온 베시 밍? 킴마트-쿠! 아르전러크 킬링.",
+   "ko": "만 오천요? 비싼데요! 좀 깎아 주세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Mayli, oʻzingiz ayting. Qancha berasiz?",
+   "rd": "마일리, 오징기즈 아이팅. 칸차 베라시즈?",
+   "ko": "좋아요, 직접 불러 봐요. 얼마 줄래요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Yigirma ming!",
+   "rd": "이기르마 밍!",
+   "ko": "이만 숨!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Yigirma ming? ... Boʻpti, oling!",
+   "rd": "이기르마 밍? ... 보프티, 얼링!",
+   "ko": "이만 숨요? …좋아요, 가져가요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Zoʻr! Savdolashishni bilaman-a?",
+   "rd": "조르! 사브덜라시시니 빌라만-아?",
+   "ko": "됐다! 저 흥정 좀 하죠?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Juda yaxshi bilasiz! Uzum ham bor, kilosi oʻttiz ming.",
+   "rd": "주다 야흐시 빌라시즈! 우줌 함 버르, 킬러시 오트티즈 밍.",
+   "ko": "아주 잘하네요! 포도도 있어요, 1킬로에 삼만.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Oʻttiz ming qimmat. Qirq ming beraman!",
+   "rd": "오트티즈 밍 킴마트. 키르크 밍 베라만!",
+   "ko": "삼만은 비싸요. 사만 드릴게요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Shoshmang. Sanang: oʻn, yigirma, oʻttiz, qirq, ellik.",
+   "rd": "셔시망. 사낭: 온, 이기르마, 오트티즈, 키르크, 엘리크.",
+   "ko": "잠깐만요. 세어 봐요. 십, 이십, 삼십, 사십, 오십.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Oʻn, yigirma, oʻttiz, qirq... Voy! Qirq oʻttizdan koʻp-ku!",
+   "rd": "온, 이기르마, 오트티즈, 키르크... 버이! 키르크 오트티즈단 코프-쿠!",
+   "ko": "십, 이십, 삼십, 사십… 어! 사십이 삼십보다 많잖아요!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming soʻm.",
+   "rd": "하-하! 마일리, 시즈가 얼마 온 이크키 밍, 우줌 이기르마 베시 밍 솜.",
+   "ko": "하하! 됐어요, 손님한테는 사과 만 이천, 포도 이만 오천 숨에 줄게요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Jami oʻttiz yetti ming. Mana ellik ming.",
+   "rd": "자미 오트티즈 예트티 밍. 마나 엘리크 밍.",
+   "ko": "다 해서 삼만 칠천. 여기 오만 숨이요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Mana qaytimi — oʻn uch ming. Ertaga ham keling, narxni yana oʻzingiz ayting!",
+   "rd": "마나 카이티미 — 온 우치 밍. 에르타가 함 켈링, 나르흐니 야나 오징기즈 아이팅!",
+   "ko": "여기 거스름돈 만 삼천. 내일도 와요, 값은 또 손님이 불러요!",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

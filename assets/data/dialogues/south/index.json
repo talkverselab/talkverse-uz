@@ -1,5 +1,15 @@
 {
  "episodes": [
+  "L1/life/tv_01.json",
+  "L1/life/tv_02.json",
+  "L1/friends/tv_03.json",
+  "L1/life/tv_04.json",
+  "L1/life/tv_05.json",
+  "L1/friends/tv_06.json",
+  "L1/life/tv_07.json",
+  "L1/life/tv_08.json",
+  "L1/travel/tv_09.json",
+  "L1/friends/tv_10.json",
   "L1/life/l1_sh_01.json",
   "L1/friends/l1_sh_02.json",
   "L1/travel/l1_sh_03.json",

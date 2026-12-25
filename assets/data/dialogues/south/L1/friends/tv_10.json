@@ -1,0 +1,179 @@
+{
+ "id": "tv_10",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "부엌",
+ "domain": [
+  "friends"
+ ],
+ "title": "시제 · 기다렸어, 기다리고 있어, 기다릴게",
+ "scene": "친구 셰르조드의 부엌. 친구가 플롭을 하는 동안 {name}은 배고픈 채로 기다린다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sherzod"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Nima qilyapsan?",
+  "Hali pishmadi.",
+  "Qornim och. / Qornim toʻq."
+ ],
+ "expression_notes": [
+  {
+   "tl": "Nima qilyapsan?",
+   "ko": "뭐 하고 있어?",
+   "use": "지금 하는 일을 물을 때(-yap-)"
+  },
+  {
+   "tl": "Hali pishmadi.",
+   "ko": "아직 안 됐어.",
+   "use": "아직 끝나지 않았을 때: hali + -ma-di"
+  },
+  {
+   "tl": "Qornim och. / Qornim toʻq.",
+   "ko": "배고파. / 배불러.",
+   "use": "배고프거나 배부를 때"
+  }
+ ],
+ "b_gender": "male",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Sherzod, nima qilyapsan?",
+   "rd": "셰르저드, 니마 킬랴프산?",
+   "ko": "셰르조드, 뭐 하고 있어?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Osh pishiryapman. Bugun men oshpazman!",
+   "rd": "어시 피시랴프만. 부군 멘 어시파즈만!",
+   "ko": "플롭 만들고 있어. 오늘은 내가 요리사야!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Zoʻr! Sabzini toʻgʻradingmi?",
+   "rd": "조르! 사브지니 토그라딩미?",
+   "ko": "좋다! 당근은 썰었어?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Toʻgʻradim. Hozir goʻshtni qovuryapman. Keyin guruch solaman.",
+   "rd": "토그라딤. 허지르 고시트니 커부랴프만. 케인 구루치 설라만.",
+   "ko": "썰었지. 지금 고기 볶고 있어. 그다음에 쌀 넣을 거야.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Men nima qilaman?",
+   "rd": "멘 니마 킬라만?",
+   "ko": "나는 뭐 해?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Sen kutasan.",
+   "rd": "센 쿠타산.",
+   "ko": "넌 기다려.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Xoʻp, kutaman. ... Bir soat kutdim. Osh pishdimi?",
+   "rd": "호프, 쿠타만. ... 비르 서아트 쿠트딤. 어시 피시디미?",
+   "ko": "알았어, 기다릴게. …한 시간 기다렸어. 플롭 다 됐어?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Hali pishmadi. Pishyapti.",
+   "rd": "할리 피시마디. 피샤프티.",
+   "ko": "아직 안 됐어. 되고 있어.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Ikki soat kutdim. Hali ham kutyapman. Qachon pishadi?",
+   "rd": "이크키 서아트 쿠트딤. 할리 함 쿠탸프만. 카천 피샤디?",
+   "ko": "두 시간 기다렸어. 아직도 기다리고 있어. 언제 돼?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Hozir pishadi. Yana ozgina kut.",
+   "rd": "허지르 피샤디. 야나 어즈기나 쿠트.",
+   "ko": "금방 돼. 조금만 더 기다려.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Kutdim, kutyapman, kutaman... Qornim och!",
+   "rd": "쿠트딤, 쿠탸프만, 쿠타만... 커르님 어치!",
+   "ko": "기다렸어, 기다리고 있어, 기다릴 거야… 배고파!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Mana, osh pishdi! Kel, yeymiz!",
+   "rd": "마나, 어시 피시디! 켈, 예이미즈!",
+   "ko": "자, 플롭 다 됐다! 와, 먹자!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Voy... Men yemayman.",
+   "rd": "버이... 멘 예마이만.",
+   "ko": "아… 나 안 먹을래.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "tl": "Nega?!",
+   "rd": "네가?!",
+   "ko": "왜?!",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "tl": "Kutdim-kutdim, bitta butun non yeb qoʻydim. Hozir qornim toʻq.",
+   "rd": "쿠트딤-쿠트딤, 비트타 부툰 넌 예브 코이딤. 허지르 커르님 토크.",
+   "ko": "기다리고 기다리다가 빵 한 판을 통째로 먹어 버렸어. 지금 배불러.",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

@@ -390,6 +390,277 @@
 "tl": "Qani, boshladik! Birinchi qator: \"Yor-yor\"."
 },
 {
+"ko": "요일 · 이번 주는 결혼식만 다섯 번"
+},
+{
+"ko": "일요일 저녁. {name}이 친구에게 영화 보러 가자고 하는데, 친구는 요일마다 결혼식 잔치에 가야 한다."
+},
+{
+"ko": "토크버스 필수 회화"
+},
+{
+"ko": "시간 돼?",
+"tl": "Boʻshmisan?"
+},
+{
+"ko": "약속을 잡으려고 물을 때(높임은 Boʻshmisiz?)",
+"tl": "Boʻshmisan?"
+},
+{
+"ko": "월요일에",
+"tl": "dushanba kuni"
+},
+{
+"ko": "요일 뒤에 kuni 를 붙여 「~요일에」",
+"tl": "dushanba kuni"
+},
+{
+"ko": "안 돼.",
+"tl": "Boʻlmaydi."
+},
+{
+"ko": "제안을 거절할 때",
+"tl": "Boʻlmaydi."
+},
+{
+"ko": "베크조드, 오늘 일요일이잖아. 내일 월요일에 시간 돼? 영화 보러 가자.",
+"tl": "Bekzod, bugun yakshanba. Ertaga, dushanba kuni boʻshmisan? Kinoga boraylik."
+},
+{
+"ko": "월요일은 안 돼. 친구 결혼식이 있어. 어제도 결혼식 갔었어.",
+"tl": "Dushanba kuni boʻlmaydi. Doʻstimning toʻyi bor. Kecha ham toʻyda edim."
+},
+{
+"ko": "모레는? 화요일?",
+"tl": "Indinga-chi? Seshanba kuni?"
+},
+{
+"ko": "화요일은 이웃집 결혼식.",
+"tl": "Seshanba kuni qoʻshnimning toʻyi."
+},
+{
+"ko": "수요일은?",
+"tl": "Chorshanba-chi?"
+},
+{
+"ko": "수요일엔 동창이 장가가.",
+"tl": "Chorshanba kuni sinfdoshim uylanyapti."
+},
+{
+"ko": "목요일은? 금요일은?",
+"tl": "Payshanba-chi? Juma-chi?"
+},
+{
+"ko": "목요일은 직장 동료 결혼식. 금요일은 누구 결혼식인지 모르겠는데, 아무튼 가.",
+"tl": "Payshanba kuni hamkasbimning toʻyi. Juma kuni kimning toʻyi — bilmayman, lekin boraman."
+},
+{
+"ko": "일주일에 결혼식이 다섯 번?! 토요일은?",
+"tl": "Bir haftada beshta toʻy?! Shanba kuni-chi?"
+},
+{
+"ko": "토요일엔 잘 거야. 플롭이라면 이제 질렸어.",
+"tl": "Shanba kuni uxlayman. Oshdan bezdim."
+},
+{
+"ko": "다음 주 일요일은?",
+"tl": "Kelasi yakshanba-chi?"
+},
+{
+"ko": "일요일은 한가해! 갈까?",
+"tl": "Yakshanba kuni boʻshman! Boramizmi?"
+},
+{
+"ko": "아… 일요일엔 내가 결혼식에 가.",
+"tl": "Voy... Yakshanba kuni men toʻyga boraman."
+},
+{
+"ko": "거봐! 우즈베키스탄에 온 걸 환영해.",
+"tl": "Ana! Oʻzbekistonga xush kelibsan."
+},
+{
+"ko": "친구"
+},
+{
+"ko": "sen과 siz · 고양이한테도 높임말?"
+},
+{
+"ko": "친구 닐루파르의 집. {name}이 높임 siz 에서 반말 sen 으로 말을 놓는 법을 배우는데, 친구는 네 살 조카에게 siz 를 쓴다."
+},
+{
+"ko": "어디 출신이세요? / 어디 출신이야?",
+"tl": "Qayerdansiz? / Qayerdansan?"
+},
+{
+"ko": "siz 에는 -siz, sen 에는 -san",
+"tl": "Qayerdansiz? / Qayerdansan?"
+},
+{
+"ko": "말 놓아!",
+"tl": "\"Sen\" de!"
+},
+{
+"ko": "친해져서 반말을 하자고 할 때",
+"tl": "\"Sen\" de!"
+},
+{
+"ko": "이리 오세요.",
+"tl": "Bu yoqqa keling."
+},
+{
+"ko": "siz 로 부를 때(sen 이면 Bu yoqqa kel.)",
+"tl": "Bu yoqqa keling."
+},
+{
+"ko": "닐루파르 씨는 어디 출신이세요?",
+"tl": "Nilufar, siz qayerdansiz?"
+},
+{
+"ko": "사마르칸트. 근데 \"siz\"라고 하지 마. 우리 친구잖아, \"sen\"이라고 해!",
+"tl": "Samarqanddanman. Lekin \"siz\" dema. Doʻstmiz-ku, \"sen\" de!"
+},
+{
+"ko": "알았어. 너는… 어디 출신이세요?",
+"tl": "Xoʻp. Sen... qayerdansiz?"
+},
+{
+"ko": "아니! \"Sen qayerdansan?\" sen 에는 \"-san\", siz 에는 \"-siz\".",
+"tl": "Yoʻq! \"Sen qayerdansan?\" Sen — \"-san\", siz — \"-siz\"."
+},
+{
+"ko": "너는 어디 출신이야? 너는 학생이야. 너는 예뻐.",
+"tl": "Sen qayerdansan? Sen talabasan. Sen chiroylisan."
+},
+{
+"ko": "어머, 고마워! 거봐, 배웠네.",
+"tl": "Voy, rahmat! Ana, oʻrganding."
+},
+{
+"ko": "고마워, 선생님!",
+"tl": "Rahmat, ustoz!"
+},
+{
+"ko": "조카야, 이리 오세요. 손님께 인사하세요.",
+"tl": "Jiyanim, bu yoqqa keling. Mehmonga salom bering."
+},
+{
+"ko": "잠깐. 조카한테 \"keling(오세요)\"이라고 했잖아. 몇 살인데?",
+"tl": "Shoshma. Jiyaningga \"keling\" deding. U necha yoshda?"
+},
+{
+"ko": "네 살.",
+"tl": "Toʻrt yoshda."
+},
+{
+"ko": "네 살짜리 애한테는 \"siz\", 나한테는 \"sen\"이야?",
+"tl": "Toʻrt yoshli bolaga \"siz\", menga \"sen\"mi?"
+},
+{
+"ko": "응. 아이한테 \"siz\"라고 해 줘야 걔도 \"siz\"라고 하는 걸 배우거든.",
+"tl": "Ha. Bolaga \"siz\" deymiz, shunda u ham \"siz\" deyishni oʻrganadi."
+},
+{
+"ko": "신기하네. 네 고양이한테는? \"sen\"이야?",
+"tl": "Qiziq. Mushugingga-chi? \"Sen\"mi?"
+},
+{
+"ko": "아니, 고양이한테도 \"siz\". 쟤가 바로 이 집 주인이거든.",
+"tl": "Yoʻq, mushukka ham \"siz\". U shu uyning xoʻjayini."
+},
+{
+"ko": "부엌"
+},
+{
+"ko": "시제 · 기다렸어, 기다리고 있어, 기다릴게"
+},
+{
+"ko": "친구 셰르조드의 부엌. 친구가 플롭을 하는 동안 {name}은 배고픈 채로 기다린다."
+},
+{
+"ko": "뭐 하고 있어?",
+"tl": "Nima qilyapsan?"
+},
+{
+"ko": "지금 하는 일을 물을 때(-yap-)",
+"tl": "Nima qilyapsan?"
+},
+{
+"ko": "아직 안 됐어.",
+"tl": "Hali pishmadi."
+},
+{
+"ko": "아직 끝나지 않았을 때: hali + -ma-di",
+"tl": "Hali pishmadi."
+},
+{
+"ko": "배고파. / 배불러.",
+"tl": "Qornim och. / Qornim toʻq."
+},
+{
+"ko": "배고프거나 배부를 때",
+"tl": "Qornim och. / Qornim toʻq."
+},
+{
+"ko": "셰르조드, 뭐 하고 있어?",
+"tl": "Sherzod, nima qilyapsan?"
+},
+{
+"ko": "플롭 만들고 있어. 오늘은 내가 요리사야!",
+"tl": "Osh pishiryapman. Bugun men oshpazman!"
+},
+{
+"ko": "좋다! 당근은 썰었어?",
+"tl": "Zoʻr! Sabzini toʻgʻradingmi?"
+},
+{
+"ko": "썰었지. 지금 고기 볶고 있어. 그다음에 쌀 넣을 거야.",
+"tl": "Toʻgʻradim. Hozir goʻshtni qovuryapman. Keyin guruch solaman."
+},
+{
+"ko": "나는 뭐 해?",
+"tl": "Men nima qilaman?"
+},
+{
+"ko": "넌 기다려.",
+"tl": "Sen kutasan."
+},
+{
+"ko": "알았어, 기다릴게. …한 시간 기다렸어. 플롭 다 됐어?",
+"tl": "Xoʻp, kutaman. ... Bir soat kutdim. Osh pishdimi?"
+},
+{
+"ko": "아직 안 됐어. 되고 있어.",
+"tl": "Hali pishmadi. Pishyapti."
+},
+{
+"ko": "두 시간 기다렸어. 아직도 기다리고 있어. 언제 돼?",
+"tl": "Ikki soat kutdim. Hali ham kutyapman. Qachon pishadi?"
+},
+{
+"ko": "금방 돼. 조금만 더 기다려.",
+"tl": "Hozir pishadi. Yana ozgina kut."
+},
+{
+"ko": "기다렸어, 기다리고 있어, 기다릴 거야… 배고파!",
+"tl": "Kutdim, kutyapman, kutaman... Qornim och!"
+},
+{
+"ko": "자, 플롭 다 됐다! 와, 먹자!",
+"tl": "Mana, osh pishdi! Kel, yeymiz!"
+},
+{
+"ko": "아… 나 안 먹을래.",
+"tl": "Voy... Men yemayman."
+},
+{
+"ko": "왜?!",
+"tl": "Nega?!"
+},
+{
+"ko": "기다리고 기다리다가 빵 한 판을 통째로 먹어 버렸어. 지금 배불러.",
+"tl": "Kutdim-kutdim, bitta butun non yeb qoʻydim. Hozir qornim toʻq."
+},
+{
 "ko": "집"
 },
 {
@@ -768,6 +1039,529 @@
 "tl": "Har kuni! Shuning uchun har kuni yuguraman-da."
 },
 {
+"ko": "수리점"
+},
+{
+"ko": "숫자 · 번호 좀 불러 주세요"
+},
+{
+"ko": "휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다."
+},
+{
+"ko": "번호 불러 주세요.",
+"tl": "Raqamingizni ayting."
+},
+{
+"ko": "전화번호를 물을 때",
+"tl": "Raqamingizni ayting."
+},
+{
+"ko": "천천히요!",
+"tl": "Sekinroq!"
+},
+{
+"ko": "상대 말이 너무 빠를 때",
+"tl": "Sekinroq!"
+},
+{
+"ko": "적어 두세요.",
+"tl": "Yozib oling."
+},
+{
+"ko": "번호나 주소를 받아 적게 할 때",
+"tl": "Yozib oling."
+},
+{
+"ko": "안녕하세요. 휴대폰이 고장 났어요.",
+"tl": "Assalomu alaykum. Telefonim buzildi."
+},
+{
+"ko": "안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.",
+"tl": "Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting."
+},
+{
+"ko": "구십, 일이삼, 사오, 육칠이요.",
+"tl": "Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti."
+},
+{
+"ko": "천천히요! 하나씩 불러 주세요.",
+"tl": "Sekinroq! Bitta-bitta ayting."
+},
+{
+"ko": "구십. 일, 이, 삼.",
+"tl": "Toʻqson. Bir, ikki, uch."
+},
+{
+"ko": "일, 이, 삼. 그다음은요?",
+"tl": "Bir, ikki, uch. Keyin?"
+},
+{
+"ko": "사, 오. 육, 칠.",
+"tl": "Toʻrt, besh. Olti, yetti."
+},
+{
+"ko": "사, 오, 육, 팔?",
+"tl": "Toʻrt, besh, olti, sakkiz?"
+},
+{
+"ko": "아니요, 팔 아니에요. 칠! 육, 칠.",
+"tl": "Yoʻq, sakkiz emas. Yetti! Olti, yetti."
+},
+{
+"ko": "네. 다 되면 이 번호로 전화드릴게요.",
+"tl": "Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman."
+},
+{
+"ko": "전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.",
+"tl": "Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki."
+},
+{
+"ko": "어머, 그러네요! 그럼 제 번호를 적어 가세요. 구십구, 팔, 칠, 육, 오, 사, 삼, 영.",
+"tl": "Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol."
+},
+{
+"ko": "어디다 적어요? 제 휴대폰은 거기 있잖아요!",
+"tl": "Qayerga yozaman? Telefonim sizda-ku!"
+},
+{
+"ko": "시계방"
+},
+{
+"ko": "시간 읽기 · 시계방은 몇 시예요?"
+},
+{
+"ko": "시계 수리점. 약속에 늦을까 봐 {name}이 들어가 시간을 묻는데, 걸린 시계마다 시간이 다르다."
+},
+{
+"ko": "지금 몇 시예요?",
+"tl": "Soat necha boʻldi?"
+},
+{
+"ko": "시간을 물을 때",
+"tl": "Soat necha boʻldi?"
+},
+{
+"ko": "세 시 반",
+"tl": "uch yarim"
+},
+{
+"ko": "「~시 반」은 숫자 뒤에 yarim",
+"tl": "uch yarim"
+},
+{
+"ko": "네 시 십 분 전",
+"tl": "oʻnta kam toʻrt"
+},
+{
+"ko": "「~시 몇 분 전」: 분+ta kam+시",
+"tl": "oʻnta kam toʻrt"
+},
+{
+"ko": "안녕하세요. 실례지만 지금 몇 시예요?",
+"tl": "Assalomu alaykum. Kechirasiz, soat necha boʻldi?"
+},
+{
+"ko": "안녕하세요. 이 시계로는 세 시요.",
+"tl": "Vaalaykum assalom. Mana bu soatda — uch."
+},
+{
+"ko": "세 시요? 저 시계는 세 시 반인데요.",
+"tl": "Uch? Anavi soatda uch yarim-ku."
+},
+{
+"ko": "네, 저건 삼십 분 빨라요. 이쪽 건 세 시 십 분이고요.",
+"tl": "Ha, u yarim soat oldinda. Bunisida esa uchdan oʻn daqiqa oʻtdi."
+},
+{
+"ko": "벽에 걸린 큰 시계는요?",
+"tl": "Devordagi katta soatda-chi?"
+},
+{
+"ko": "저건 네 시 십 분 전이에요.",
+"tl": "Unda oʻnta kam toʻrt."
+},
+{
+"ko": "세 시, 세 시 십 분, 세 시 반, 네 시 십 분 전… 어느 게 맞아요?",
+"tl": "Uch, uchdan oʻn daqiqa oʻtdi, uch yarim, oʻnta kam toʻrt... Qaysi biri toʻgʻri?"
+},
+{
+"ko": "다 틀려요. 전부 고장 난 거라 고치는 중이에요.",
+"tl": "Hech qaysi. Hammasi buzuq, tuzatyapman."
+},
+{
+"ko": "저 네 시에 약속이 있어요. 늦은 건가요?",
+"tl": "Soat toʻrtda uchrashuvim bor. Kech qolyapmanmi?"
+},
+{
+"ko": "글쎄요. 휴대폰을 보세요.",
+"tl": "Bilmadim. Telefoningizga qarang."
+},
+{
+"ko": "시계 고치는 분이잖아요! 본인 시계는 없으세요?",
+"tl": "Siz soatsozsiz-ku! Oʻzingizning soatingiz yoʻqmi?"
+},
+{
+"ko": "있죠. 근데 그게 이틀째 여섯 시에 멈춰 있어요.",
+"tl": "Bor. Lekin u ikki kundan beri soat oltida turibdi."
+},
+{
+"ko": "알았어요, 제 휴대폰 볼게요… 네 시 오 분 전! 저 갈게요!",
+"tl": "Mayli, telefonimga qarayman... Beshta kam toʻrt! Men ketdim!"
+},
+{
+"ko": "고마워요! 네 시 오 분 전 — 이제 시계를 전부 맞춰야겠네요.",
+"tl": "Rahmat! Beshta kam toʻrt — endi hamma soatni toʻgʻrilayman."
+},
+{
+"ko": "돈 · 흥정을 거꾸로 했어요"
+},
+{
+"ko": "초르수 시장 과일 가게. {name}이 처음으로 값을 깎아 보는데 숫자가 헷갈린다."
+},
+{
+"ko": "좀 깎아 주세요.",
+"tl": "Arzonroq qiling."
+},
+{
+"ko": "시장에서 흥정할 때",
+"tl": "Arzonroq qiling."
+},
+{
+"ko": "여기 거스름돈이요.",
+"tl": "Mana qaytimi."
+},
+{
+"ko": "거스름돈을 내줄 때",
+"tl": "Mana qaytimi."
+},
+{
+"ko": "안녕하세요. 사과 얼마예요?",
+"tl": "Assalomu alaykum. Olma necha pul?"
+},
+{
+"ko": "어서 와요! 1킬로에 만 오천 숨이에요.",
+"tl": "Keling, keling! Kilosi oʻn besh ming soʻm."
+},
+{
+"ko": "만 오천요? 비싼데요! 좀 깎아 주세요.",
+"tl": "Oʻn besh ming? Qimmat-ku! Arzonroq qiling."
+},
+{
+"ko": "좋아요, 직접 불러 봐요. 얼마 줄래요?",
+"tl": "Mayli, oʻzingiz ayting. Qancha berasiz?"
+},
+{
+"ko": "이만 숨!",
+"tl": "Yigirma ming!"
+},
+{
+"ko": "이만 숨요? …좋아요, 가져가요!",
+"tl": "Yigirma ming? ... Boʻpti, oling!"
+},
+{
+"ko": "됐다! 저 흥정 좀 하죠?",
+"tl": "Zoʻr! Savdolashishni bilaman-a?"
+},
+{
+"ko": "아주 잘하네요! 포도도 있어요, 1킬로에 삼만.",
+"tl": "Juda yaxshi bilasiz! Uzum ham bor, kilosi oʻttiz ming."
+},
+{
+"ko": "삼만은 비싸요. 사만 드릴게요!",
+"tl": "Oʻttiz ming qimmat. Qirq ming beraman!"
+},
+{
+"ko": "잠깐만요. 세어 봐요. 십, 이십, 삼십, 사십, 오십.",
+"tl": "Shoshmang. Sanang: oʻn, yigirma, oʻttiz, qirq, ellik."
+},
+{
+"ko": "십, 이십, 삼십, 사십… 어! 사십이 삼십보다 많잖아요!",
+"tl": "Oʻn, yigirma, oʻttiz, qirq... Voy! Qirq oʻttizdan koʻp-ku!"
+},
+{
+"ko": "하하! 됐어요, 손님한테는 사과 만 이천, 포도 이만 오천 숨에 줄게요.",
+"tl": "Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming soʻm."
+},
+{
+"ko": "다 해서 삼만 칠천. 여기 오만 숨이요.",
+"tl": "Jami oʻttiz yetti ming. Mana ellik ming."
+},
+{
+"ko": "여기 거스름돈 만 삼천. 내일도 와요, 값은 또 손님이 불러요!",
+"tl": "Mana qaytimi — oʻn uch ming. Ertaga ham keling, narxni yana oʻzingiz ayting!"
+},
+{
+"ko": "부동산"
+},
+{
+"ko": "큰 숫자 · 저 백만장자예요!"
+},
+{
+"ko": "부동산 중개소. 방을 구하러 온 {name}이 백만 단위 숫자에 놀랐다가 우쭐해진다."
+},
+{
+"ko": "한 달에 얼마예요?",
+"tl": "Oyiga qancha?"
+},
+{
+"ko": "월세·요금을 물을 때",
+"tl": "Oyiga qancha?"
+},
+{
+"ko": "다 해서 얼마예요?",
+"tl": "Jami qancha?"
+},
+{
+"ko": "합계를 물을 때",
+"tl": "Jami qancha?"
+},
+{
+"ko": "속상해하지 마세요.",
+"tl": "Xafa boʻlmang."
+},
+{
+"ko": "상대를 달랠 때",
+"tl": "Xafa boʻlmang."
+},
+{
+"ko": "안녕하세요. 월세 아파트를 구하고 있어요.",
+"tl": "Assalomu alaykum. Ijaraga kvartira qidiryapman."
+},
+{
+"ko": "어서 오세요. 여기 방 하나짜리 있어요. 한 달에 오백만 숨이에요.",
+"tl": "Keling. Mana, bir xonali kvartira. Oyiga besh million soʻm."
+},
+{
+"ko": "오백만요?! 일, 십, 백, 천, 만, 십만, 백만… 너무 비싸요!",
+"tl": "Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimmat!"
+},
+{
+"ko": "안 비싸요. 오백만 숨이면 사백 달러쯤이에요.",
+"tl": "Qimmat emas. Besh million — toʻrt yuz dollar atrofida."
+},
+{
+"ko": "사백 달러요? 그럼 괜찮네요. 제 월급이 천오백만 숨이거든요.",
+"tl": "Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm."
+},
+{
+"ko": "천오백만요? 좋네요.",
+"tl": "Oʻn besh million? Yaxshi-ku."
+},
+{
+"ko": "네! 저 여기서는 백만장자예요!",
+"tl": "Ha! Men bu yerda millionerman!"
+},
+{
+"ko": "여기선 다 백만장자예요. 저도요.",
+"tl": "Bu yerda hamma millioner. Men ham."
+},
+{
+"ko": "공과금은요?",
+"tl": "Kommunal toʻlovlar-chi?"
+},
+{
+"ko": "한 달에 사십만 숨이에요.",
+"tl": "Oyiga toʻrt yuz ming soʻm."
+},
+{
+"ko": "또 어떤 비용이 있어요?",
+"tl": "Yana qanday xarajat bor?"
+},
+{
+"ko": "보증금이 오백만. 제 수수료가 이백오십만.",
+"tl": "Depozit — besh million. Mening xizmat haqim — ikki yarim million."
+},
+{
+"ko": "오백만, 또 오백만, 이백오십만, 사십만…",
+"tl": "Besh million, yana besh million, ikki yarim million, toʻrt yuz ming..."
+},
+{
+"ko": "다 해서 천이백구십만 숨이에요.",
+"tl": "Jami oʻn ikki million toʻqqiz yuz ming soʻm."
+},
+{
+"ko": "제 월급이 천오백만인데… 백만장자 생활이 하루 만에 끝났네요.",
+"tl": "Oyligim oʻn besh million... Millionerlik bir kunda tugadi."
+},
+{
+"ko": "속상해하지 마세요. 이백십만이 남잖아요 — 아직도 백만장자예요!",
+"tl": "Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!"
+},
+{
+"ko": "삼사"
+},
+{
+"ko": "호칭 · 아주머니 아니에요!"
+},
+{
+"ko": "길가 삼사 가게. {name}이 젊은 주인을 책에서 배운 대로 「xola(아주머니)」라고 부른다."
+},
+{
+"ko": "저기요!(손위 남자 / 손위 여자에게)",
+"tl": "Aka! / Opa!"
+},
+{
+"ko": "가게·택시·길에서 사람을 부를 때",
+"tl": "Aka! / Opa!"
+},
+{
+"ko": "죄송해요!",
+"tl": "Kechirasiz!"
+},
+{
+"ko": "실수했을 때, 말을 걸 때",
+"tl": "Kechirasiz!"
+},
+{
+"ko": "외웠어요, 기억나요.",
+"tl": "Esimda qoldi."
+},
+{
+"ko": "배운 것이 머리에 남았을 때",
+"tl": "Esimda qoldi."
+},
+{
+"ko": "아주머니! 삼사 두 개 주세요.",
+"tl": "Xola! Ikkita somsa bering."
+},
+{
+"ko": "아주머니요? 저 스물세 살이에요!",
+"tl": "Xola? Men yigirma uch yoshdaman!"
+},
+{
+"ko": "어, 죄송해요! 그럼… opa(언니·누나)?",
+"tl": "Voy, kechirasiz! Unda... opa?"
+},
+{
+"ko": "opa 는 자기보다 나이 많은 여자예요. 전 손님보다 어려요. \"singlim(동생)\"이라고 하세요.",
+"tl": "Opa — oʻzingizdan katta ayol. Men sizdan kichikman. \"Singlim\" deng."
+},
+{
+"ko": "singlim. 알겠어요. 우리 어머니뻘 여자분은요?",
+"tl": "Singlim. Xoʻp. Onam tengi ayol-chi?"
+},
+{
+"ko": "어머니뻘이면 xola 예요.",
+"tl": "Onangiz tengi ayol — xola."
+},
+{
+"ko": "남자는요?",
+"tl": "Erkaklar-chi?"
+},
+{
+"ko": "자기보다 위면 aka. 아래면 uka. 아버지뻘이면 amaki.",
+"tl": "Oʻzingizdan katta — aka. Kichik — uka. Otangiz tengi — amaki."
+},
+{
+"ko": "aka, uka, amaki. opa, singil, xola. 외웠어요!",
+"tl": "Aka, uka, amaki. Opa, singil, xola. Esimda qoldi!"
+},
+{
+"ko": "잘했어요! 삼사는 저기 저 청년이 줘요. 불러 보세요.",
+"tl": "Barakalla! Somsani anavi yigit beradi. Chaqiring."
+},
+{
+"ko": "수염이 있네… 아저씨! 삼사 두 개요!",
+"tl": "Uning soqoli bor... Amaki! Ikkita somsa!"
+},
+{
+"ko": "하하! 쟤 제 남동생이에요. 열아홉 살!",
+"tl": "Ha-ha! U mening ukam. Oʻn toʻqqiz yoshda!"
+},
+{
+"ko": "앗! 미안해요, uka!",
+"tl": "Voy! Kechirasiz, uka!"
+},
+{
+"ko": "괜찮아요. 이제 일주일 동안 쟤를 \"아저씨\"라고 부를 거예요.",
+"tl": "Mayli. Endi uni bir hafta \"amaki\" deb chaqiramiz."
+},
+{
+"ko": "아파트"
+},
+{
+"ko": "있다·없다 · 누가 있긴 있어요"
+},
+{
+"ko": "아파트 마당 긴 의자. 이웃 무니라 아주머니가 새로 이사 온 {name}에게 이것저것 있는지 캐묻는다."
+},
+{
+"ko": "시간 있어요?",
+"tl": "Vaqtingiz bormi?"
+},
+{
+"ko": "상대에게 무엇이 있는지 물을 때: 낱말+ingiz bormi?",
+"tl": "Vaqtingiz bormi?"
+},
+{
+"ko": "시간 있어요. / 시간 없어요.",
+"tl": "Vaqtim bor. / Vaqtim yoʻq."
+},
+{
+"ko": "내게 있고 없음을 말할 때: 낱말+im bor/yoʻq",
+"tl": "Vaqtim bor. / Vaqtim yoʻq."
+},
+{
+"ko": "왜 물으세요?",
+"tl": "Nega soʻrayapsiz?"
+},
+{
+"ko": "질문의 속뜻이 궁금할 때",
+"tl": "Nega soʻrayapsiz?"
+},
+{
+"ko": "새로 온 이웃 양반, 하나만 물어봅시다. 직장은 있어요?",
+"tl": "Yangi qoʻshni, bir savolim bor. Ishingiz bormi?"
+},
+{
+"ko": "네, 아주머니, 직장 있어요.",
+"tl": "Ha, xola, ishim bor."
+},
+{
+"ko": "좋아요. 시간은 있어요?",
+"tl": "Yaxshi. Vaqtingiz bormi?"
+},
+{
+"ko": "저녁에는 시간 있어요.",
+"tl": "Kechqurun vaqtim bor."
+},
+{
+"ko": "집은 커요? 베란다는 있어요?",
+"tl": "Uyingiz kattami? Balkoningiz bormi?"
+},
+{
+"ko": "집은 작은데 베란다는 있어요.",
+"tl": "Uyim kichkina, lekin balkonim bor."
+},
+{
+"ko": "아주 좋아요! 결혼은 했어요? 아이들은요?",
+"tl": "Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi?"
+},
+{
+"ko": "아니요, 아직 결혼 안 했어요. 아이도 없고요. 혼자 살아요.",
+"tl": "Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Bir oʻzim yashayman."
+},
+{
+"ko": "혼자예요? 어머, 잘됐네!",
+"tl": "Bir oʻzingizmi? Voy, zoʻr!"
+},
+{
+"ko": "아주머니, 왜 물으세요? 누가 있어요?",
+"tl": "Xola, nega soʻrayapsiz? Kimdir bormi?"
+},
+{
+"ko": "있지! 아주 예쁘고, 눈이 초록색이야.",
+"tl": "Bor! Juda chiroyli, koʻzlari yashil."
+},
+{
+"ko": "정말요? 이름이 뭐예요? 나이는요?",
+"tl": "Rostdanmi? Ismi nima? Yoshi nechada?"
+},
+{
+"ko": "이름은 아직 없어요. 두 달 됐고. 우리 고양이가 새끼가 여섯인데 — 한 마리는 그쪽 거예요!",
+"tl": "Ismi hali yoʻq. Ikki oylik. Mushugimning oltita bolasi bor — bittasi sizniki!"
+},
+{
 "ko": "카페"
 },
 {
@@ -1035,10 +1829,6 @@
 "tl": "Qancha vaqt ketadi?"
 },
 {
-"ko": "시간을 물을 때",
-"tl": "Qancha vaqt ketadi?"
-},
-{
 "ko": "…래요, …라고들 해요",
 "tl": "… deyishadi"
 },
@@ -1085,6 +1875,91 @@
 {
 "ko": "본인한테도 행복이 필요하죠. 아주 잘하셨어요!",
 "tl": "Oʻzingizga ham baxt kerak-da. Juda toʻgʻri!"
+},
+{
+"ko": "초르수"
+},
+{
+"ko": "-ga · -da · -dan · 초르수로? 초르수에? 초르수에서?"
+},
+{
+"ko": "전화 통화. {name}이 택시를 불렀는데 「~로·~에·~에서」 어미가 뒤섞여 기사가 헷갈린다."
+},
+{
+"ko": "어디 계세요?",
+"tl": "Qayerdasiz?"
+},
+{
+"ko": "지금 있는 곳을 물을 때(-da)",
+"tl": "Qayerdasiz?"
+},
+{
+"ko": "어디로 가세요?",
+"tl": "Qayerga borasiz?"
+},
+{
+"ko": "가는 곳을 물을 때(-ga)",
+"tl": "Qayerga borasiz?"
+},
+{
+"ko": "초르수에서 기차역으로",
+"tl": "Chorsudan vokzalga"
+},
+{
+"ko": "출발 -dan, 도착 -ga",
+"tl": "Chorsudan vokzalga"
+},
+{
+"ko": "여보세요, 택시입니다. 어디 계세요?",
+"tl": "Allo, taksi. Qayerdasiz?"
+},
+{
+"ko": "여보세요! 저 초르수로요.",
+"tl": "Allo! Men Chorsuga."
+},
+{
+"ko": "초르수로 가신다고요? 네. 지금은 어디 계세요?",
+"tl": "Chorsuga borasizmi? Xoʻp. Hozir qayerdasiz?"
+},
+{
+"ko": "초르수로요! …아니, 초르수에서부터요!",
+"tl": "Chorsuga! ... Yoʻq, Chorsudan!"
+},
+{
+"ko": "초르수에서부터요? 초르수에서 어디로요?",
+"tl": "Chorsudan? Chorsudan qayerga?"
+},
+{
+"ko": "죄송해요. 저 지금 초르수에 있어요. 초르수 「다」!",
+"tl": "Kechirasiz. Men hozir Chorsuda. Chorsu-da!"
+},
+{
+"ko": "아, 초르수에 계시군요! 어디로 가세요?",
+"tl": "Ha, Chorsudasiz! Qayerga borasiz?"
+},
+{
+"ko": "기차역으로요. 초르수에서 기차역으로.",
+"tl": "Vokzalga. Chorsudan vokzalga."
+},
+{
+"ko": "알겠습니다. 초르수에서 기다리시고, 초르수에서 기차역으로 가시는 거죠.",
+"tl": "Tushundim: Chorsuda kutasiz, Chorsudan vokzalga borasiz."
+},
+{
+"ko": "맞아요! 기사님은 지금 어디세요?",
+"tl": "Toʻgʻri! Siz hozir qayerdasiz?"
+},
+{
+"ko": "저는… 기차역에 있어요.",
+"tl": "Men... vokzaldaman."
+},
+{
+"ko": "기차역에요? 그럼 기차역에서 초르수로 오셨다가, 다시 기차역으로 가시는 거예요?",
+"tl": "Vokzalda? Unda vokzaldan Chorsuga kelasiz, keyin yana vokzalga borasizmi?"
+},
+{
+"ko": "네. 아니면 지하철로 오세요. 초르수에서 기차역까지 십오 분이에요. 제가 여기서 기다릴게요!",
+"tl": "Ha. Yoki metroda keling: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman!"
 },
 {
 "ko": "회사"

@@ -1,0 +1,116 @@
+<!-- Gemini 모델: 모드 선택 도구 열기, 현재 자동 모드 모드 사용 중 Gemini
+자동 모드 -->
+1. 자연스러움 검수 및 수정 (고칠 줄만 기재)
+6편
+6-8: Jiyanim, bu yoqqa kel. Mehmonga salom ber. — 타슈켄트 실생활에서 네 살 조카에게 siz를 쓰는 장난/교육적 맥락이 있더라도, 9줄에서 「Jiyaningga "keling" deding」이라고 짚는 설정과 맞물려 있긴 하나 실제로는 kel/ber를 쓰는 것이 자연스럽다. (단, 2번 지침에 따라 6편 전체 설정상 의도된 부분이라 아래 고친 판에서는 9줄과 맞추기 위해 조율 여부를 함께 검토한다.)
+6-12: Ha. Bolaga "siz" deymiz, shunda u ham "siz" deyishni oʻrganadi. → Ha. Bolaga "siz" deymiz, shunda u ham "siz"lashni oʻrganadi. 또는 ...shunda u ham "siz" deyishni oʻrganadi. — 문법적으로 틀리진 않으나 구어에서는 sizlashni가 더 자연스럽다.
+6-14: Yoʻq, mushukka ham "siz". U bu uyning xoʻjayini. → Yoʻq, mushukka ham "siz". U shu uyning xoʻjayini. — bu도 가능하지만 집 주인 느낌을 강조할 때 shu가 더 착 붙는다.
+7편
+7-4: Opa — oʻzingizdan katta ayol. Men sizdan kichikman. "Singlim" deng. → Opa — oʻzingizdan katta ayol. Men sizdan kichikman. "Singlim" deng. — 손님에게 직접 부르는 호칭으로 singlim은 자연스럽지만, 낯선 손님에게 쓰기엔 다소 친근·가부장적일 수 있어 singil 또는 singlim 맥락 안내가 필요하다.
+7-5: Singlim. Xoʻp. Onam tengi ayol-chi? → Singil? Xoʻp. Onam tengi ayol-chi? — 4줄에서 singlim을 들었더라도 초급자가 따라 할 때는 singil 쪽이 9줄과 연결된다.
+7-9: Aka, uka, amaki. Opa, singil, xola. Esimda qoldi! → Aka, uka, amaki. Opa, singil, xola. Esda qoldi! — 타슈켄트 구어에서는 esimda보다 esda가 훨씬 자연스럽다.
+7-14: Mayli. Endi uni bir hafta "amaki" deymiz. → Mayli. Endi uni bir hafta "amaki" deymiz. — deymiz 대신 deb chaqiramiz가 조금 더 자연스럽다.
+8편
+8-1: Yangi qoʻshni, bir savolim bor. Ishingiz bormi? → Yangi qoʻshni, bir savolim bor. Ishlaysizmi? — 직장 유무를 물을 때 Ishingiz bormi?도 쓰지만 Ishlaysizmi?가 더 자연스럽다.
+8-7: Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi? → Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi? — 결혼 여부를 묻는 관용적 표현으로 통하지만, 타슈켄트에서는 Oilali-misiz?나 Uylanganmisiz / Turmushga chiqqanmisiz?가 더 직접적이다.
+8-8: Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Bir oʻzim yashayman. → Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Yolgʻiz yashayman. — Bir oʻzim도 이해되지만 yolgʻiz가 더 자연스럽다.
+8-9: Voy, zoʻr! Bir oʻzingiz! → Voy, zoʻr! Yolgʻiz oʻzingizmi? — 감탄사로 Bir oʻzingiz!는 어색하다.
+9편
+9-13: Ha. Yoki metroga tushing: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman! → Ha. Yoki metroda boring: Chorsudan vokzalgacha oʻn besh daqiqa. Men shu yerda kutaman! — metroga tushing은 직역투에 가깝고, 이동 경로·소요 시간에는 metroda boring과 vokzalgacha가 자연스럽다.
+10편
+10-6: Sen kutasan. → Sen kutasan. — 명령/지시 맥락에서는 Kutib tur. 또는 Kut.가 더 자연스럽다.
+10-15: Kutdim-kutdim, bir butun non yedim. Hozir toʻqman. → Kutib-kutib, bitta butun non yeb qoʻydim. Hozir qornim toʻq. — bir butun보다 bitta butun, yedim보다 yeb qoʻydim, toʻqman보다 qornim toʻq이 자연스럽다.
+2. 우즈베키스탄 현실·관행·특정 지목 항목 검토
+6편 8줄(네 살 조카에게 siz/keling/bering): 실제 타슈켄트 가정에서도 아이에게 예의를 가르치며 장난스레 siz를 쓰는 경우가 아주 없진 않지만, 9줄에서 「Jiyaningga "keling" deding」이라는 대사가 이어지므로 반전/설정 유지 차원에서 살려 두되 학습자 노트에는 구어 관행과 다르다고 적어 두는 편이 좋다.
+7편 4·9줄(singlim vs singil): singlim은 「내 여동생」이라는 소유격이 붙은 형태라 낯선 손님에게 쓰기엔 다소 친근하거나 어색할 수 있고, 호칭 목록을 정리할 때는 singil이 맞다.
+7편 5·6줄(Onam tengi ayol / Onangiz tengi ayol): 뜻은 통하지만 구어에서는 Onam qatori ayol 또는 Onangiz yoshidagi ayol이 더 자연스럽다.
+8편 7·8줄(Oilangiz bormi? / hali oilam yoʻq): 결혼 여부를 묻고 답하는 말로 충분히 통한다.
+8편 9줄(Bir oʻzingiz!): 감탄사로 쓰기엔 어색하다. Yolgʻiz oʻzingizmi?처럼 묻는 형태가 자연스럽다.
+9편 13줄(metroga tushing): 지하철역으로 내려가라는 뜻으로는 가능하지만, 기사 안내 맥락에서는 metroda boring이나 metroga oʻting이 자연스럽다.
+10편 15줄(Kutdim-kutdim, bir butun non yedim): 의미는 통하나 Kutib-kutib, bitta butun non yeb qoʻydim처럼 완료·결과 뉘앙스를 살리는 편이 자연스럽다.
+3. 초급 학습자 어휘 대안
+xoʻjayini (6편) → egasi (집/물건의 주인)
+barakalla (7편) → ofarin 또는 yaxshi
+teng / tengi (7편) → yoshdagi 또는 qatori
+butun (10편) → bitta (상황에 따라 yarimta 등과 대비)
+4. 반전(끝줄) 평가
+6편: 고양이에게 siz를 쓰는 결말은 타슈켄트 사람에게도 꽤 웃긴 편이다.
+7편: 남동생을 amaki로 일주일 부르자는 벌칙은 가볍고 유쾌하다.
+8편: 이웃이 소개해 주는 「예쁜 초록 눈」이 고양이 새끼라는 반전은 한국·우즈베키스탄 모두 통한다.
+9편: 택시 기사가 역에서 출발해 역으로 돌아오는 동선 꼬임은 무난하게 웃긴다.
+10편: 기다리다 빵을 다 먹어 배가 부르다는 결말은 직관적이고 공감된다.
+고친 판 (우즈베크어만, 줄 번호 유지)
+6편
+나: Nilufar, siz qayerdansiz?
+Nilufar: Samarqanddanman. Lekin "siz" dema. Doʻstmiz-ku, "sen" de!
+나: Xoʻp. Sen... qayerdansiz?
+Nilufar: Yoʻq! "Sen qayerdansan?" Sen — "-san", siz — "-siz".
+나: Sen qayerdansan? Sen talabasan. Sen chiroylisan.
+Nilufar: Voy, rahmat! Ana, oʻrganding.
+나: Rahmat, ustoz!
+Nilufar: Jiyanim, bu yoqqa keling. Mehmonga salom bering.
+나: Shoshma. Jiyaningga "keling" deding. U necha yoshda?
+Nilufar: Toʻrt yoshda.
+나: Toʻrt yoshli bolaga "siz", menga "sen"mi?
+Nilufar: Ha. Bolaga "siz" deymiz, shunda u ham "siz"lashni oʻrganadi.
+나: Qiziq. Mushugingga-chi? "Sen"mi?
+Nilufar: Yoʻq, mushukka ham "siz". U shu uyning xoʻjayini.
+7편
+나: Xola! Ikkita somsa bering.
+Zarina: Xola? Men yigirma uch yoshdaman!
+나: Voy, kechirasiz! Unda... opa?
+Zarina: Opa — oʻzingizdan katta ayol. Men sizdan kichikman. "Singlim" deng.
+나: Singil? Xoʻp. Onam tengi ayol-chi?
+Zarina: Onangiz tengi ayol — xola.
+나: Erkaklar-chi?
+Zarina: Oʻzingizdan katta — aka. Kichik — uka. Otangiz tengi — amaki.
+나: Aka, uka, amaki. Opa, singil, xola. Esda qoldi!
+Zarina: Barakalla! Somsani anavi yigit beradi. Chaqiring.
+나: Uning soqoli bor... Amaki! Ikkita somsa!
+Zarina: Ha-ha! U mening ukam. Oʻn toʻqqiz yoshda!
+나: Voy! Kechirasiz, uka!
+Zarina: Mayli. Endi uni bir hafta "amaki" deb chaqiramiz.
+8편
+Munira: Yangi qoʻshni, bir savolim bor. Ishlaysizmi?
+나: Ha, xola, ishim bor.
+Munira: Yaxshi. Vaqtingiz bormi?
+나: Kechqurun vaqtim bor.
+Munira: Uyingiz kattami? Balkoningiz bormi?
+나: Uyim kichkina, lekin balkonim bor.
+Munira: Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi?
+나: Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Yolgʻiz yashayman.
+Munira: Voy, zoʻr! Yolgʻiz oʻzingizmi?
+나: Xola, nega soʻrayapsiz? Kimdir bormi?
+Munira: Bor! Juda chiroyli, koʻzlari yashil.
+나: Rostdanmi? Ismi nima? Yoshi nechada?
+Munira: Ismi hali yoʻq. Ikki oylik. Mushugimning oltita bolasi bor — bittasi sizniki!
+9편
+Otabek: Allo, taksi. Qayerdasiz?
+나: Allo! Men Chorsuga.
+Otabek: Chorsuga borasizmi? Xoʻp. Hozir qayerdasiz?
+나: Chorsuga! ... Yoʻq, Chorsudan!
+Otabek: Chorsudan? Chorsudan qayerga?
+나: Kechirasiz. Men hozir Chorsuda. Chorsu-da!
+Otabek: Ha, Chorsudasiz! Qayerga borasiz?
+나: Vokzalga. Chorsudan vokzalga.
+Otabek: Tushundim: Chorsuda kutasiz, Chorsudan vokzalga borasiz.
+나: Toʻgʻri! Siz hozir qayerdasiz?
+Otabek: Men... vokzaldaman.
+나: Vokzalda? Unda vokzaldan Chorsuga kelasiz, keyin yana vokzalga borasizmi?
+Otabek: Ha. Yoki metroda boring: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman!
+10편
+나: Sherzod, nima qilyapsan?
+Sherzod: Osh pishiryapman. Bugun men oshpazman!
+나: Zoʻr! Sabzini toʻgʻradingmi?
+Sherzod: Toʻgʻradim. Hozir goʻshtni qovuryapman. Keyin guruch solaman.
+나: Men nima qilaman?
+Sherzod: Kutib tur.
+나: Xoʻp, kutaman. ... Bir soat kutdim. Osh pishdimi?
+Sherzod: Hali pishmadi. Pishyapti.
+나: Ikki soat kutdim. Hali ham kutyapman. Qachon pishadi?
+Sherzod: Hozir pishadi. Yana ozgina kut.
+나: Kutdim, kutyapman, kutaman... Qornim och!
+Sherzod: Mana, osh pishdi! Kel, yeymiz!
+나: Voy... Men yemayman.
+Sherzod: Nega?!
+나: Kutib-kutib, bitta butun non yeb qoʻydim. Hozir qornim toʻq.

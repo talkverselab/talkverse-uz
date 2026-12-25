@@ -1,0 +1,122 @@
+@tv_06|Nilufar|sen과 siz · 고양이한테도 높임말?|친구 닐루파르의 집. {name}이 높임 siz 에서 반말 sen 으로 말을 놓는 법을 배우는데, 친구는 네 살 조카에게 siz 를 쓴다.
+# 주제: sen/siz 와 동사·서술 어미(-san/-siz, de/deng, kel/keling) — 고른 까닭: 높임이 낱말이 아니라 대명사와 어미 한 쌍으로 갈리고, 아이에게 siz 를 쓰는 관습이 한국어 높임과 어긋난다.
+# B성별 f · 분야 friends · 장소 친구 집
+A|Nilufar, siz qayerdansiz?|닐루파르 씨는 어디 출신이세요?
+B|Samarqanddanman. Lekin "siz" dema. Doʻstmiz-ku, "sen" de!|사마르칸트. 근데 "siz"라고 하지 마. 우리 친구잖아, "sen"이라고 해!
+A|Xoʻp. Sen... qayerdansiz?|알았어. 너는… 어디 출신이세요?
+B|Yoʻq! "Sen qayerdansan?" Sen — "-san", siz — "-siz".|아니! "Sen qayerdansan?" sen 에는 "-san", siz 에는 "-siz".
+A|Sen qayerdansan? Sen talabasan. Sen chiroylisan.|너는 어디 출신이야? 너는 학생이야. 너는 예뻐.
+B|Voy, rahmat! Ana, oʻrganding.|어머, 고마워! 거봐, 배웠네.
+A|Rahmat, ustoz!|고마워, 선생님!
+B|Jiyanim, bu yoqqa keling. Mehmonga salom bering.|조카야, 이리 오세요. 손님께 인사하세요.
+A|Shoshma. Jiyaningga "keling" deding. U necha yoshda?|잠깐. 조카한테 "keling(오세요)"이라고 했잖아. 몇 살인데?
+B|Toʻrt yoshda.|네 살.
+A|Toʻrt yoshli bolaga "siz", menga "sen"mi?|네 살짜리 애한테는 "siz", 나한테는 "sen"이야?
+B|Ha. Bolaga "siz" deymiz, shunda u ham "siz" deyishni oʻrganadi.|응. 아이한테 "siz"라고 해 줘야 걔도 "siz"라고 하는 걸 배우거든.
+A|Qiziq. Mushugingga-chi? "Sen"mi?|신기하네. 네 고양이한테는? "sen"이야?
+B|Yoʻq, mushukka ham "siz". U shu uyning xoʻjayini.|아니, 고양이한테도 "siz". 쟤가 바로 이 집 주인이거든.
++|Qayerdansiz? / Qayerdansan?|어디 출신이세요? / 어디 출신이야?|siz 에는 -siz, sen 에는 -san
++|"Sen" de!|말 놓아!|친해져서 반말을 하자고 할 때
++|Bu yoqqa keling.|이리 오세요.|siz 로 부를 때(sen 이면 Bu yoqqa kel.)
+@tv_07|Zarina|호칭 · 아주머니 아니에요!|길가 삼사 가게. {name}이 젊은 주인을 책에서 배운 대로 「xola(아주머니)」라고 부른다.
+# 주제: 모르는 사람을 부르는 친족 호칭(aka·uka·amaki / opa·singil·xola) — 고른 까닭: 가게·택시·길에서 사람을 부를 때마다 나이를 가늠해 골라야 하고, 잘못 고르면 바로 실례가 된다.
+# B성별 f · 분야 life · 장소 삼사 가게
+A|Xola! Ikkita somsa bering.|아주머니! 삼사 두 개 주세요.
+B|Xola? Men yigirma uch yoshdaman!|아주머니요? 저 스물세 살이에요!
+A|Voy, kechirasiz! Unda... opa?|어, 죄송해요! 그럼… opa(언니·누나)?
+B|Opa — oʻzingizdan katta ayol. Men sizdan kichikman. "Singlim" deng.|opa 는 자기보다 나이 많은 여자예요. 전 손님보다 어려요. "singlim(동생)"이라고 하세요.
+A|Singlim. Xoʻp. Onam tengi ayol-chi?|singlim. 알겠어요. 우리 어머니뻘 여자분은요?
+B|Onangiz tengi ayol — xola.|어머니뻘이면 xola 예요.
+A|Erkaklar-chi?|남자는요?
+B|Oʻzingizdan katta — aka. Kichik — uka. Otangiz tengi — amaki.|자기보다 위면 aka. 아래면 uka. 아버지뻘이면 amaki.
+A|Aka, uka, amaki. Opa, singil, xola. Esimda qoldi!|aka, uka, amaki. opa, singil, xola. 외웠어요!
+B|Barakalla! Somsani anavi yigit beradi. Chaqiring.|잘했어요! 삼사는 저기 저 청년이 줘요. 불러 보세요.
+A|Uning soqoli bor... Amaki! Ikkita somsa!|수염이 있네… 아저씨! 삼사 두 개요!
+B|Ha-ha! U mening ukam. Oʻn toʻqqiz yoshda!|하하! 쟤 제 남동생이에요. 열아홉 살!
+A|Voy! Kechirasiz, uka!|앗! 미안해요, uka!
+B|Mayli. Endi uni bir hafta "amaki" deb chaqiramiz.|괜찮아요. 이제 일주일 동안 쟤를 "아저씨"라고 부를 거예요.
++|Aka! / Opa!|저기요!(손위 남자 / 손위 여자에게)|가게·택시·길에서 사람을 부를 때
++|Kechirasiz!|죄송해요!|실수했을 때, 말을 걸 때
++|Esimda qoldi.|외웠어요, 기억나요.|배운 것이 머리에 남았을 때
+@tv_08|Munira|있다·없다 · 누가 있긴 있어요|아파트 마당 긴 의자. 이웃 무니라 아주머니가 새로 이사 온 {name}에게 이것저것 있는지 캐묻는다.
+# 주제: 소유 어미(-m · -ngiz · -i)와 bor/yoʻq 로 말하는 「있다·없다」 — 고른 까닭: 「저는 집이 있어요」가 「Uyim bor(내 집 있다)」 한 낱말+bor 로 바뀌어, 가진 것을 말할 때마다 어미를 붙여야 한다.
+# B성별 f · 분야 life · 장소 아파트 마당
+B|Yangi qoʻshni, bir savolim bor. Ishingiz bormi?|새로 온 이웃 양반, 하나만 물어봅시다. 직장은 있어요?
+A|Ha, xola, ishim bor.|네, 아주머니, 직장 있어요.
+B|Yaxshi. Vaqtingiz bormi?|좋아요. 시간은 있어요?
+A|Kechqurun vaqtim bor.|저녁에는 시간 있어요.
+B|Uyingiz kattami? Balkoningiz bormi?|집은 커요? 베란다는 있어요?
+A|Uyim kichkina, lekin balkonim bor.|집은 작은데 베란다는 있어요.
+B|Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi?|아주 좋아요! 결혼은 했어요? 아이들은요?
+A|Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Bir oʻzim yashayman.|아니요, 아직 결혼 안 했어요. 아이도 없고요. 혼자 살아요.
+B|Bir oʻzingizmi? Voy, zoʻr!|혼자예요? 어머, 잘됐네!
+A|Xola, nega soʻrayapsiz? Kimdir bormi?|아주머니, 왜 물으세요? 누가 있어요?
+B|Bor! Juda chiroyli, koʻzlari yashil.|있지! 아주 예쁘고, 눈이 초록색이야.
+A|Rostdanmi? Ismi nima? Yoshi nechada?|정말요? 이름이 뭐예요? 나이는요?
+B|Ismi hali yoʻq. Ikki oylik. Mushugimning oltita bolasi bor — bittasi sizniki!|이름은 아직 없어요. 두 달 됐고. 우리 고양이가 새끼가 여섯인데 — 한 마리는 그쪽 거예요!
++|Vaqtingiz bormi?|시간 있어요?|상대에게 무엇이 있는지 물을 때: 낱말+ingiz bormi?
++|Vaqtim bor. / Vaqtim yoʻq.|시간 있어요. / 시간 없어요.|내게 있고 없음을 말할 때: 낱말+im bor/yoʻq
++|Nega soʻrayapsiz?|왜 물으세요?|질문의 속뜻이 궁금할 때
+@tv_09|Otabek|-ga · -da · -dan · 초르수로? 초르수에? 초르수에서?|전화 통화. {name}이 택시를 불렀는데 「~로·~에·~에서」 어미가 뒤섞여 기사가 헷갈린다.
+# 주제: 격 어미 -ga(~로)·-da(~에 있다)·-dan(~에서부터) — 고른 까닭: 한국어 「에」 하나가 -ga 와 -da 로 갈리고 「에서」가 -da 와 -dan 으로 갈려, 길을 말할 때 가장 자주 틀린다.
+# B성별 m · 분야 travel · 장소 초르수 시장 앞
+B|Allo, taksi. Qayerdasiz?|여보세요, 택시입니다. 어디 계세요?
+A|Allo! Men Chorsuga.|여보세요! 저 초르수로요.
+B|Chorsuga borasizmi? Xoʻp. Hozir qayerdasiz?|초르수로 가신다고요? 네. 지금은 어디 계세요?
+A|Chorsuga! ... Yoʻq, Chorsudan!|초르수로요! …아니, 초르수에서부터요!
+B|Chorsudan? Chorsudan qayerga?|초르수에서부터요? 초르수에서 어디로요?
+A|Kechirasiz. Men hozir Chorsuda. Chorsu-da!|죄송해요. 저 지금 초르수에 있어요. 초르수 「다」!
+B|Ha, Chorsudasiz! Qayerga borasiz?|아, 초르수에 계시군요! 어디로 가세요?
+A|Vokzalga. Chorsudan vokzalga.|기차역으로요. 초르수에서 기차역으로.
+B|Tushundim: Chorsuda kutasiz, Chorsudan vokzalga borasiz.|알겠습니다. 초르수에서 기다리시고, 초르수에서 기차역으로 가시는 거죠.
+A|Toʻgʻri! Siz hozir qayerdasiz?|맞아요! 기사님은 지금 어디세요?
+B|Men... vokzaldaman.|저는… 기차역에 있어요.
+A|Vokzalda? Unda vokzaldan Chorsuga kelasiz, keyin yana vokzalga borasizmi?|기차역에요? 그럼 기차역에서 초르수로 오셨다가, 다시 기차역으로 가시는 거예요?
+B|Ha. Yoki metroda keling: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman!|네. 아니면 지하철로 오세요. 초르수에서 기차역까지 십오 분이에요. 제가 여기서 기다릴게요!
++|Qayerdasiz?|어디 계세요?|지금 있는 곳을 물을 때(-da)
++|Qayerga borasiz?|어디로 가세요?|가는 곳을 물을 때(-ga)
++|Chorsudan vokzalga|초르수에서 기차역으로|출발 -dan, 도착 -ga
+@tv_10|Sherzod|시제 · 기다렸어, 기다리고 있어, 기다릴게|친구 셰르조드의 부엌. 친구가 플롭을 하는 동안 {name}은 배고픈 채로 기다린다.
+# 주제: 시제 세 꼴 -di(했다)·-yap-(하고 있다)·-a-/-y-(한다·할 것이다) — 고른 까닭: 동사 줄기에 시제와 인칭이 차례로 붙는 틀(kut-di-m · kut-yap-man · kut-a-man)만 잡으면 모든 동사를 굴릴 수 있다.
+# B성별 m · 분야 friends · 장소 부엌
+A|Sherzod, nima qilyapsan?|셰르조드, 뭐 하고 있어?
+B|Osh pishiryapman. Bugun men oshpazman!|플롭 만들고 있어. 오늘은 내가 요리사야!
+A|Zoʻr! Sabzini toʻgʻradingmi?|좋다! 당근은 썰었어?
+B|Toʻgʻradim. Hozir goʻshtni qovuryapman. Keyin guruch solaman.|썰었지. 지금 고기 볶고 있어. 그다음에 쌀 넣을 거야.
+A|Men nima qilaman?|나는 뭐 해?
+B|Sen kutasan.|넌 기다려.
+A|Xoʻp, kutaman. ... Bir soat kutdim. Osh pishdimi?|알았어, 기다릴게. …한 시간 기다렸어. 플롭 다 됐어?
+B|Hali pishmadi. Pishyapti.|아직 안 됐어. 되고 있어.
+A|Ikki soat kutdim. Hali ham kutyapman. Qachon pishadi?|두 시간 기다렸어. 아직도 기다리고 있어. 언제 돼?
+B|Hozir pishadi. Yana ozgina kut.|금방 돼. 조금만 더 기다려.
+A|Kutdim, kutyapman, kutaman... Qornim och!|기다렸어, 기다리고 있어, 기다릴 거야… 배고파!
+B|Mana, osh pishdi! Kel, yeymiz!|자, 플롭 다 됐다! 와, 먹자!
+A|Voy... Men yemayman.|아… 나 안 먹을래.
+B|Nega?!|왜?!
+A|Kutdim-kutdim, bitta butun non yeb qoʻydim. Hozir qornim toʻq.|기다리고 기다리다가 빵 한 판을 통째로 먹어 버렸어. 지금 배불러.
++|Nima qilyapsan?|뭐 하고 있어?|지금 하는 일을 물을 때(-yap-)
++|Hali pishmadi.|아직 안 됐어.|아직 끝나지 않았을 때: hali + -ma-di
++|Qornim och. / Qornim toʻq.|배고파. / 배불러.|배고프거나 배부를 때
+=====CHANGES=====
+[받음] 6편 14줄: U bu uyning → U shu uyning. 「바로 이 집」이라는 강조가 살아 끝줄 웃음이 더 또렷하다. 한국어 뜻에도 「바로」를 넣었다.
+[받음] 7편 14줄: "amaki" deymiz → "amaki" deb chaqiramiz. 「~라고 부르다」에 더 맞는 말이고, 한국어 뜻은 이미 「부를 거예요」라 그대로 두었다.
+[다듬어 받음] 8편 9줄: 감탄 Bir oʻzingiz! 가 어색하다는 지적을 받아 물음꼴로 바꾸었다. 다만 8줄의 Bir oʻzim 과 짝이 맞도록 Yolgʻiz 대신 Bir oʻzingizmi? 로 하고, 되묻고 나서 반기는 순서로 옮겼다.
+[다듬어 받음] 9편 13줄: metroga tushing → metroda keling. metroda 는 받되, 기사가 기차역에서 기다리는 상황이라 boring(가세요) 대신 keling(오세요)으로 했다.
+[받음] 10편 15줄: bir butun non yedim → bitta butun non yeb qoʻydim. 「먹어 버렸다」는 느낌이 살고 과거 -di-m 꼴도 유지된다.
+[받음] 10편 15줄: toʻqman → qornim toʻq. 11줄 Qornim och 와 짝이 맞으며, 통째 표현도 Qornim och. / Qornim toʻq. 로 맞추었다.
+[받지 않음] 6편 8줄: kel / ber 로 바꾸는 안. 조카에게 siz 를 쓰는 것이 이 편의 핵심이고 9줄이 이 말을 받는다(검수자도 고친 판에서는 유지).
+[받지 않음] 6편 8줄 관련: 구어 관행과 다르다는 학습자 노트를 다는 안. 원고 형식에 노트 자리가 없고, 12줄이 아이에게 siz 를 쓰는 까닭을 이미 설명한다.
+[받지 않음] 6편 12줄: "siz"lashni. 원문이 문법에 맞고, "siz" deymiz 와 "siz" deyish 가 되풀이되는 편이 초급자에게 쉽다.
+[받지 않음] 6편 14줄: xoʻjayini → egasi. 고양이가 집안의 주인 노릇을 한다는 웃음은 xoʻjayin 쪽이 더 잘 산다.
+[받지 않음] 7편 4줄: singlim 에 맥락 안내를 더하는 안. 부를 때는 소유 어미가 붙은 singlim 이 자연스럽고, 검수자도 문장은 고치지 않았다.
+[받지 않음] 7편 5줄: Singlim → Singil?. 바로 앞에서 배운 부름말을 따라 하는 줄이고, 직접 부를 때는 singlim 이 맞다. 9줄 목록은 원래대로 singil 이다.
+[받지 않음] 7편 5·6줄(8줄도 같은 표현): tengi → qatori / yoshidagi / yoshdagi. 원문도 자연스럽고, 「어머니뻘·아버지뻘」을 한 낱말로 되풀이하는 편이 익히기 쉽다.
+[받지 않음] 7편 9줄: Esimda qoldi → Esda qoldi. 「내 기억에 남았다」로 문법과 쓰임이 모두 맞고, 통째 표현으로도 가르치는 말이다.
+[받지 않음] 7편 10줄: Barakalla → Ofarin / Yaxshi. 칭찬할 때 널리 쓰는 말이라 바꿀 까닭이 없다.
+[받지 않음] 8편 1줄: Ishingiz bormi? → Ishlaysizmi?. 「소유 어미 + bormi」가 이 편의 학습 목표이고, 2줄 ishim bor 와 짝을 이룬다.
+[받지 않음] 8편 7줄: Oilalimisiz? / Uylanganmisiz? / Turmushga chiqqanmisiz?. Oilangiz bormi? 로도 통한다고 검수자가 확인했고, 학습 목표에도 맞다. 뒤의 두 표현은 학습자의 성별까지 정해 버린다.
+[받지 않음] 8편 8줄: Bir oʻzim → Yolgʻiz. 원문도 자연스러운 구어이고, 이 편에서 배우는 소유 어미 -m 이 한 번 더 나온다.
+[받지 않음] 9편 13줄: vokzalga → vokzalgacha. 더 자연스러울 수는 있으나 이 편에서 가르치는 -dan … -ga 짝과 통째 표현을 지키려고 두었다(검수자의 고친 판도 vokzalga 유지).
+[받지 않음] 10편 6줄: Sen kutasan → Kutib tur / Kut. 5줄 nima qilaman? 과 7줄 kutaman 사이에서 -a- 시제를 되풀이하는 줄이고, 할 일을 정해 주는 말로도 자연스럽다.
+[받지 않음] 10편 15줄: Kutdim-kutdim → Kutib-kutib. 이 편에서 되풀이하는 과거 꼴 kutdim 을 끝줄에서 다시 쓰는 것이 웃음 포인트이다.
+[받지 않음] 10편 15줄: 어휘 대안에서 butun 을 빼고 bitta 만 쓰는 안. 「통째로 다 먹었다」는 과장이 있어야 반전이 살아 bitta butun 으로 두었다.

@@ -1,0 +1,205 @@
+# 토크버스 필수 회화 10편 — Fable 작성 원고 2026-12-21. 표기: 우즈베크 라틴 문자(oʻ gʻ = U+02BB, 끊는 소리 ʼ = U+02BC).
+# 줄: 화자|우즈베크어|한국어. 편 머리: @id|B 이름|한국어 제목|장면. 통째 표현: +|우즈베크어|한국어 뜻|언제 쓰는지
+# {name} = 학습자(A) 이름 자리 — 어미를 붙이지 않는다. A 를 성별이 드러나는 호칭(aka·opa·uka·singil)으로 부르지 않는다.
+# tv_01~05 = 전 언어 공통 주제(숫자·시간·요일·돈·큰 숫자), tv_06~10 = 우즈베크어를 배울 때 꼭 걸리는 다섯(sen/siz · 호칭 · 소유 어미+bor/yoʻq · 격 -ga/-da/-dan · 시제 -di/-yap-/-a-).
+# 전화번호는 지어낸 것, 값은 2026년 타슈켄트 어림값. 제미나이 검수 반영(2026-12-25, 검수 주고받기는 Opus 5.6 — data/newconv/gemini/tv/).
+@tv_01|Kamola|숫자 · 번호 좀 불러 주세요|휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다.
+# 주제: 숫자 0~9와 전화번호 부르기 — 고른 까닭: 번호를 주고받는 일은 첫 주에 겪고, 숫자는 한 자씩 또박또박 불러야 통한다.
+# B성별 f · 분야 life · 장소 수리점
+A|Assalomu alaykum. Telefonim buzildi.|안녕하세요. 휴대폰이 고장 났어요.
+B|Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.|안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.
+A|Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti.|구십, 일이삼, 사오, 육칠이요.
+B|Sekinroq! Bitta-bitta ayting.|천천히요! 하나씩 불러 주세요.
+A|Toʻqson. Bir, ikki, uch.|구십. 일, 이, 삼.
+B|Bir, ikki, uch. Keyin?|일, 이, 삼. 그다음은요?
+A|Toʻrt, besh. Olti, yetti.|사, 오. 육, 칠.
+B|Toʻrt, besh, olti, sakkiz?|사, 오, 육, 팔?
+A|Yoʻq, sakkiz emas. Yetti! Olti, yetti.|아니요, 팔 아니에요. 칠! 육, 칠.
+B|Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.|네. 다 되면 이 번호로 전화드릴게요.
+A|Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.|전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.
+B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol.|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구십구, 팔, 칠, 육, 오, 사, 삼, 영.
+A|Qayerga yozaman? Telefonim sizda-ku!|어디다 적어요? 제 휴대폰은 거기 있잖아요!
++|Raqamingizni ayting.|번호 불러 주세요.|전화번호를 물을 때
++|Sekinroq!|천천히요!|상대 말이 너무 빠를 때
++|Yozib oling.|적어 두세요.|번호나 주소를 받아 적게 할 때
+@tv_02|Anvar|시간 읽기 · 시계방은 몇 시예요?|시계 수리점. 약속에 늦을까 봐 {name}이 들어가 시간을 묻는데, 걸린 시계마다 시간이 다르다.
+# 주제: 시간 읽기(soat uch · uch yarim · uchdan oʻn daqiqa oʻtdi · oʻnta kam toʻrt · soat toʻrtda) — 고른 까닭: 「반」「몇 분 지남」「몇 분 전」을 말하는 틀이 한국어와 달라 통째로 외워야 한다.
+# B성별 m · 분야 life · 장소 시계방
+A|Assalomu alaykum. Kechirasiz, soat necha boʻldi?|안녕하세요. 실례지만 지금 몇 시예요?
+B|Vaalaykum assalom. Mana bu soatda — uch.|안녕하세요. 이 시계로는 세 시요.
+A|Uch? Anavi soatda uch yarim-ku.|세 시요? 저 시계는 세 시 반인데요.
+B|Ha, u yarim soat oldinda. Bunisida esa uchdan oʻn daqiqa oʻtdi.|네, 저건 삼십 분 빨라요. 이쪽 건 세 시 십 분이고요.
+A|Devordagi katta soatda-chi?|벽에 걸린 큰 시계는요?
+B|Unda oʻnta kam toʻrt.|저건 네 시 십 분 전이에요.
+A|Uch, uchdan oʻn daqiqa oʻtdi, uch yarim, oʻnta kam toʻrt... Qaysi biri toʻgʻri?|세 시, 세 시 십 분, 세 시 반, 네 시 십 분 전… 어느 게 맞아요?
+B|Hech qaysi. Hammasi buzuq, tuzatyapman.|다 틀려요. 전부 고장 난 거라 고치는 중이에요.
+A|Soat toʻrtda uchrashuvim bor. Kech qolyapmanmi?|저 네 시에 약속이 있어요. 늦은 건가요?
+B|Bilmadim. Telefoningizga qarang.|글쎄요. 휴대폰을 보세요.
+A|Siz soatsozsiz-ku! Oʻzingizning soatingiz yoʻqmi?|시계 고치는 분이잖아요! 본인 시계는 없으세요?
+B|Bor. Lekin u ikki kundan beri soat oltida turibdi.|있죠. 근데 그게 이틀째 여섯 시에 멈춰 있어요.
+A|Mayli, telefonimga qarayman... Beshta kam toʻrt! Men ketdim!|알았어요, 제 휴대폰 볼게요… 네 시 오 분 전! 저 갈게요!
+B|Rahmat! Beshta kam toʻrt — endi hamma soatni toʻgʻrilayman.|고마워요! 네 시 오 분 전 — 이제 시계를 전부 맞춰야겠네요.
++|Soat necha boʻldi?|지금 몇 시예요?|시간을 물을 때
++|uch yarim|세 시 반|「~시 반」은 숫자 뒤에 yarim
++|oʻnta kam toʻrt|네 시 십 분 전|「~시 몇 분 전」: 분+ta kam+시
+@tv_03|Bekzod|요일 · 이번 주는 결혼식만 다섯 번|일요일 저녁. {name}이 친구에게 영화 보러 가자고 하는데, 친구는 요일마다 결혼식 잔치에 가야 한다.
+# 주제: 요일(dushanba~yakshanba)과 kecha·bugun·ertaga·indinga — 고른 까닭: 약속을 잡으려면 요일 일곱 개와 「~ kuni」를 바로 말할 수 있어야 한다.
+# B성별 m · 분야 friends · 장소 찻집
+A|Bekzod, bugun yakshanba. Ertaga, dushanba kuni boʻshmisan? Kinoga boraylik.|베크조드, 오늘 일요일이잖아. 내일 월요일에 시간 돼? 영화 보러 가자.
+B|Dushanba kuni boʻlmaydi. Doʻstimning toʻyi bor. Kecha ham toʻyda edim.|월요일은 안 돼. 친구 결혼식이 있어. 어제도 결혼식 갔었어.
+A|Indinga-chi? Seshanba kuni?|모레는? 화요일?
+B|Seshanba kuni qoʻshnimning toʻyi.|화요일은 이웃집 결혼식.
+A|Chorshanba-chi?|수요일은?
+B|Chorshanba kuni sinfdoshim uylanyapti.|수요일엔 동창이 장가가.
+A|Payshanba-chi? Juma-chi?|목요일은? 금요일은?
+B|Payshanba kuni hamkasbimning toʻyi. Juma kuni kimning toʻyi — bilmayman, lekin boraman.|목요일은 직장 동료 결혼식. 금요일은 누구 결혼식인지 모르겠는데, 아무튼 가.
+A|Bir haftada beshta toʻy?! Shanba kuni-chi?|일주일에 결혼식이 다섯 번?! 토요일은?
+B|Shanba kuni uxlayman. Oshdan bezdim.|토요일엔 잘 거야. 플롭이라면 이제 질렸어.
+A|Kelasi yakshanba-chi?|다음 주 일요일은?
+B|Yakshanba kuni boʻshman! Boramizmi?|일요일은 한가해! 갈까?
+A|Voy... Yakshanba kuni men toʻyga boraman.|아… 일요일엔 내가 결혼식에 가.
+B|Ana! Oʻzbekistonga xush kelibsan.|거봐! 우즈베키스탄에 온 걸 환영해.
++|Boʻshmisan?|시간 돼?|약속을 잡으려고 물을 때(높임은 Boʻshmisiz?)
++|dushanba kuni|월요일에|요일 뒤에 kuni 를 붙여 「~요일에」
++|Boʻlmaydi.|안 돼.|제안을 거절할 때
+@tv_04|Gulnora|돈 · 흥정을 거꾸로 했어요|초르수 시장 과일 가게. {name}이 처음으로 값을 깎아 보는데 숫자가 헷갈린다.
+# 주제: 돈(soʻm·ming)과 값 묻기, 십 단위 oʻn·yigirma·oʻttiz·qirq·ellik — 고른 까닭: 십 단위 낱말이 규칙 없이 다 달라서 시장에서 가장 먼저 틀린다.
+# B성별 f · 분야 life · 장소 시장
+A|Assalomu alaykum. Olma necha pul?|안녕하세요. 사과 얼마예요?
+B|Keling, keling! Kilosi oʻn besh ming soʻm.|어서 와요! 1킬로에 만 오천 숨이에요.
+A|Oʻn besh ming? Qimmat-ku! Arzonroq qiling.|만 오천요? 비싼데요! 좀 깎아 주세요.
+B|Mayli, oʻzingiz ayting. Qancha berasiz?|좋아요, 직접 불러 봐요. 얼마 줄래요?
+A|Yigirma ming!|이만 숨!
+B|Yigirma ming? ... Boʻpti, oling!|이만 숨요? …좋아요, 가져가요!
+A|Zoʻr! Savdolashishni bilaman-a?|됐다! 저 흥정 좀 하죠?
+B|Juda yaxshi bilasiz! Uzum ham bor, kilosi oʻttiz ming.|아주 잘하네요! 포도도 있어요, 1킬로에 삼만.
+A|Oʻttiz ming qimmat. Qirq ming beraman!|삼만은 비싸요. 사만 드릴게요!
+B|Shoshmang. Sanang: oʻn, yigirma, oʻttiz, qirq, ellik.|잠깐만요. 세어 봐요. 십, 이십, 삼십, 사십, 오십.
+A|Oʻn, yigirma, oʻttiz, qirq... Voy! Qirq oʻttizdan koʻp-ku!|십, 이십, 삼십, 사십… 어! 사십이 삼십보다 많잖아요!
+B|Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming soʻm.|하하! 됐어요, 손님한테는 사과 만 이천, 포도 이만 오천 숨에 줄게요.
+A|Jami oʻttiz yetti ming. Mana ellik ming.|다 해서 삼만 칠천. 여기 오만 숨이요.
+B|Mana qaytimi — oʻn uch ming. Ertaga ham keling, narxni yana oʻzingiz ayting!|여기 거스름돈 만 삼천. 내일도 와요, 값은 또 손님이 불러요!
++|Necha pul?|얼마예요?|값을 물을 때
++|Arzonroq qiling.|좀 깎아 주세요.|시장에서 흥정할 때
++|Mana qaytimi.|여기 거스름돈이요.|거스름돈을 내줄 때
+@tv_05|Rustam|큰 숫자 · 저 백만장자예요!|부동산 중개소. 방을 구하러 온 {name}이 백만 단위 숫자에 놀랐다가 우쭐해진다.
+# 주제: 큰 숫자(yuz ming·million)와 집세 — 고른 까닭: 숨은 단위가 커서 월세·월급이 다 백만 단위라 million 을 못 읽으면 계약을 못 한다.
+# B성별 m · 분야 life · 장소 부동산
+A|Assalomu alaykum. Ijaraga kvartira qidiryapman.|안녕하세요. 월세 아파트를 구하고 있어요.
+B|Keling. Mana, bir xonali kvartira. Oyiga besh million soʻm.|어서 오세요. 여기 방 하나짜리 있어요. 한 달에 오백만 숨이에요.
+A|Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimmat!|오백만요?! 일, 십, 백, 천, 만, 십만, 백만… 너무 비싸요!
+B|Qimmat emas. Besh million — toʻrt yuz dollar atrofida.|안 비싸요. 오백만 숨이면 사백 달러쯤이에요.
+A|Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm.|사백 달러요? 그럼 괜찮네요. 제 월급이 천오백만 숨이거든요.
+B|Oʻn besh million? Yaxshi-ku.|천오백만요? 좋네요.
+A|Ha! Men bu yerda millionerman!|네! 저 여기서는 백만장자예요!
+B|Bu yerda hamma millioner. Men ham.|여기선 다 백만장자예요. 저도요.
+A|Kommunal toʻlovlar-chi?|공과금은요?
+B|Oyiga toʻrt yuz ming soʻm.|한 달에 사십만 숨이에요.
+A|Yana qanday xarajat bor?|또 어떤 비용이 있어요?
+B|Depozit — besh million. Mening xizmat haqim — ikki yarim million.|보증금이 오백만. 제 수수료가 이백오십만.
+A|Besh million, yana besh million, ikki yarim million, toʻrt yuz ming...|오백만, 또 오백만, 이백오십만, 사십만…
+B|Jami oʻn ikki million toʻqqiz yuz ming soʻm.|다 해서 천이백구십만 숨이에요.
+A|Oyligim oʻn besh million... Millionerlik bir kunda tugadi.|제 월급이 천오백만인데… 백만장자 생활이 하루 만에 끝났네요.
+B|Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!|속상해하지 마세요. 이백십만이 남잖아요 — 아직도 백만장자예요!
++|Oyiga qancha?|한 달에 얼마예요?|월세·요금을 물을 때
++|Jami qancha?|다 해서 얼마예요?|합계를 물을 때
++|Xafa boʻlmang.|속상해하지 마세요.|상대를 달랠 때
+@tv_06|Nilufar|sen과 siz · 고양이한테도 높임말?|친구 닐루파르의 집. {name}이 높임 siz 에서 반말 sen 으로 말을 놓는 법을 배우는데, 친구는 네 살 조카에게 siz 를 쓴다.
+# 주제: sen/siz 와 동사·서술 어미(-san/-siz, de/deng, kel/keling) — 고른 까닭: 높임이 낱말이 아니라 대명사와 어미 한 쌍으로 갈리고, 아이에게 siz 를 쓰는 관습이 한국어 높임과 어긋난다.
+# B성별 f · 분야 friends · 장소 친구 집
+A|Nilufar, siz qayerdansiz?|닐루파르 씨는 어디 출신이세요?
+B|Samarqanddanman. Lekin "siz" dema. Doʻstmiz-ku, "sen" de!|사마르칸트. 근데 "siz"라고 하지 마. 우리 친구잖아, "sen"이라고 해!
+A|Xoʻp. Sen... qayerdansiz?|알았어. 너는… 어디 출신이세요?
+B|Yoʻq! "Sen qayerdansan?" Sen — "-san", siz — "-siz".|아니! "Sen qayerdansan?" sen 에는 "-san", siz 에는 "-siz".
+A|Sen qayerdansan? Sen talabasan. Sen chiroylisan.|너는 어디 출신이야? 너는 학생이야. 너는 예뻐.
+B|Voy, rahmat! Ana, oʻrganding.|어머, 고마워! 거봐, 배웠네.
+A|Rahmat, ustoz!|고마워, 선생님!
+B|Jiyanim, bu yoqqa keling. Mehmonga salom bering.|조카야, 이리 오세요. 손님께 인사하세요.
+A|Shoshma. Jiyaningga "keling" deding. U necha yoshda?|잠깐. 조카한테 "keling(오세요)"이라고 했잖아. 몇 살인데?
+B|Toʻrt yoshda.|네 살.
+A|Toʻrt yoshli bolaga "siz", menga "sen"mi?|네 살짜리 애한테는 "siz", 나한테는 "sen"이야?
+B|Ha. Bolaga "siz" deymiz, shunda u ham "siz" deyishni oʻrganadi.|응. 아이한테 "siz"라고 해 줘야 걔도 "siz"라고 하는 걸 배우거든.
+A|Qiziq. Mushugingga-chi? "Sen"mi?|신기하네. 네 고양이한테는? "sen"이야?
+B|Yoʻq, mushukka ham "siz". U shu uyning xoʻjayini.|아니, 고양이한테도 "siz". 쟤가 바로 이 집 주인이거든.
++|Qayerdansiz? / Qayerdansan?|어디 출신이세요? / 어디 출신이야?|siz 에는 -siz, sen 에는 -san
++|"Sen" de!|말 놓아!|친해져서 반말을 하자고 할 때
++|Bu yoqqa keling.|이리 오세요.|siz 로 부를 때(sen 이면 Bu yoqqa kel.)
+@tv_07|Zarina|호칭 · 아주머니 아니에요!|길가 삼사 가게. {name}이 젊은 주인을 책에서 배운 대로 「xola(아주머니)」라고 부른다.
+# 주제: 모르는 사람을 부르는 친족 호칭(aka·uka·amaki / opa·singil·xola) — 고른 까닭: 가게·택시·길에서 사람을 부를 때마다 나이를 가늠해 골라야 하고, 잘못 고르면 바로 실례가 된다.
+# B성별 f · 분야 life · 장소 삼사 가게
+A|Xola! Ikkita somsa bering.|아주머니! 삼사 두 개 주세요.
+B|Xola? Men yigirma uch yoshdaman!|아주머니요? 저 스물세 살이에요!
+A|Voy, kechirasiz! Unda... opa?|어, 죄송해요! 그럼… opa(언니·누나)?
+B|Opa — oʻzingizdan katta ayol. Men sizdan kichikman. "Singlim" deng.|opa 는 자기보다 나이 많은 여자예요. 전 손님보다 어려요. "singlim(동생)"이라고 하세요.
+A|Singlim. Xoʻp. Onam tengi ayol-chi?|singlim. 알겠어요. 우리 어머니뻘 여자분은요?
+B|Onangiz tengi ayol — xola.|어머니뻘이면 xola 예요.
+A|Erkaklar-chi?|남자는요?
+B|Oʻzingizdan katta — aka. Kichik — uka. Otangiz tengi — amaki.|자기보다 위면 aka. 아래면 uka. 아버지뻘이면 amaki.
+A|Aka, uka, amaki. Opa, singil, xola. Esimda qoldi!|aka, uka, amaki. opa, singil, xola. 외웠어요!
+B|Barakalla! Somsani anavi yigit beradi. Chaqiring.|잘했어요! 삼사는 저기 저 청년이 줘요. 불러 보세요.
+A|Uning soqoli bor... Amaki! Ikkita somsa!|수염이 있네… 아저씨! 삼사 두 개요!
+B|Ha-ha! U mening ukam. Oʻn toʻqqiz yoshda!|하하! 쟤 제 남동생이에요. 열아홉 살!
+A|Voy! Kechirasiz, uka!|앗! 미안해요, uka!
+B|Mayli. Endi uni bir hafta "amaki" deb chaqiramiz.|괜찮아요. 이제 일주일 동안 쟤를 "아저씨"라고 부를 거예요.
++|Aka! / Opa!|저기요!(손위 남자 / 손위 여자에게)|가게·택시·길에서 사람을 부를 때
++|Kechirasiz!|죄송해요!|실수했을 때, 말을 걸 때
++|Esimda qoldi.|외웠어요, 기억나요.|배운 것이 머리에 남았을 때
+@tv_08|Munira|있다·없다 · 누가 있긴 있어요|아파트 마당 긴 의자. 이웃 무니라 아주머니가 새로 이사 온 {name}에게 이것저것 있는지 캐묻는다.
+# 주제: 소유 어미(-m · -ngiz · -i)와 bor/yoʻq 로 말하는 「있다·없다」 — 고른 까닭: 「저는 집이 있어요」가 「Uyim bor(내 집 있다)」 한 낱말+bor 로 바뀌어, 가진 것을 말할 때마다 어미를 붙여야 한다.
+# B성별 f · 분야 life · 장소 아파트 마당
+B|Yangi qoʻshni, bir savolim bor. Ishingiz bormi?|새로 온 이웃 양반, 하나만 물어봅시다. 직장은 있어요?
+A|Ha, xola, ishim bor.|네, 아주머니, 직장 있어요.
+B|Yaxshi. Vaqtingiz bormi?|좋아요. 시간은 있어요?
+A|Kechqurun vaqtim bor.|저녁에는 시간 있어요.
+B|Uyingiz kattami? Balkoningiz bormi?|집은 커요? 베란다는 있어요?
+A|Uyim kichkina, lekin balkonim bor.|집은 작은데 베란다는 있어요.
+B|Juda yaxshi! Oilangiz bormi? Bolalaringiz-chi?|아주 좋아요! 결혼은 했어요? 아이들은요?
+A|Yoʻq, hali oilam yoʻq. Bolalarim ham yoʻq. Bir oʻzim yashayman.|아니요, 아직 결혼 안 했어요. 아이도 없고요. 혼자 살아요.
+B|Bir oʻzingizmi? Voy, zoʻr!|혼자예요? 어머, 잘됐네!
+A|Xola, nega soʻrayapsiz? Kimdir bormi?|아주머니, 왜 물으세요? 누가 있어요?
+B|Bor! Juda chiroyli, koʻzlari yashil.|있지! 아주 예쁘고, 눈이 초록색이야.
+A|Rostdanmi? Ismi nima? Yoshi nechada?|정말요? 이름이 뭐예요? 나이는요?
+B|Ismi hali yoʻq. Ikki oylik. Mushugimning oltita bolasi bor — bittasi sizniki!|이름은 아직 없어요. 두 달 됐고. 우리 고양이가 새끼가 여섯인데 — 한 마리는 그쪽 거예요!
++|Vaqtingiz bormi?|시간 있어요?|상대에게 무엇이 있는지 물을 때: 낱말+ingiz bormi?
++|Vaqtim bor. / Vaqtim yoʻq.|시간 있어요. / 시간 없어요.|내게 있고 없음을 말할 때: 낱말+im bor/yoʻq
++|Nega soʻrayapsiz?|왜 물으세요?|질문의 속뜻이 궁금할 때
+@tv_09|Otabek|-ga · -da · -dan · 초르수로? 초르수에? 초르수에서?|전화 통화. {name}이 택시를 불렀는데 「~로·~에·~에서」 어미가 뒤섞여 기사가 헷갈린다.
+# 주제: 격 어미 -ga(~로)·-da(~에 있다)·-dan(~에서부터) — 고른 까닭: 한국어 「에」 하나가 -ga 와 -da 로 갈리고 「에서」가 -da 와 -dan 으로 갈려, 길을 말할 때 가장 자주 틀린다.
+# B성별 m · 분야 travel · 장소 초르수 시장 앞
+B|Allo, taksi. Qayerdasiz?|여보세요, 택시입니다. 어디 계세요?
+A|Allo! Men Chorsuga.|여보세요! 저 초르수로요.
+B|Chorsuga borasizmi? Xoʻp. Hozir qayerdasiz?|초르수로 가신다고요? 네. 지금은 어디 계세요?
+A|Chorsuga! ... Yoʻq, Chorsudan!|초르수로요! …아니, 초르수에서부터요!
+B|Chorsudan? Chorsudan qayerga?|초르수에서부터요? 초르수에서 어디로요?
+A|Kechirasiz. Men hozir Chorsuda. Chorsu-da!|죄송해요. 저 지금 초르수에 있어요. 초르수 「다」!
+B|Ha, Chorsudasiz! Qayerga borasiz?|아, 초르수에 계시군요! 어디로 가세요?
+A|Vokzalga. Chorsudan vokzalga.|기차역으로요. 초르수에서 기차역으로.
+B|Tushundim: Chorsuda kutasiz, Chorsudan vokzalga borasiz.|알겠습니다. 초르수에서 기다리시고, 초르수에서 기차역으로 가시는 거죠.
+A|Toʻgʻri! Siz hozir qayerdasiz?|맞아요! 기사님은 지금 어디세요?
+B|Men... vokzaldaman.|저는… 기차역에 있어요.
+A|Vokzalda? Unda vokzaldan Chorsuga kelasiz, keyin yana vokzalga borasizmi?|기차역에요? 그럼 기차역에서 초르수로 오셨다가, 다시 기차역으로 가시는 거예요?
+B|Ha. Yoki metroda keling: Chorsudan vokzalga oʻn besh daqiqa. Men shu yerda kutaman!|네. 아니면 지하철로 오세요. 초르수에서 기차역까지 십오 분이에요. 제가 여기서 기다릴게요!
++|Qayerdasiz?|어디 계세요?|지금 있는 곳을 물을 때(-da)
++|Qayerga borasiz?|어디로 가세요?|가는 곳을 물을 때(-ga)
++|Chorsudan vokzalga|초르수에서 기차역으로|출발 -dan, 도착 -ga
+@tv_10|Sherzod|시제 · 기다렸어, 기다리고 있어, 기다릴게|친구 셰르조드의 부엌. 친구가 플롭을 하는 동안 {name}은 배고픈 채로 기다린다.
+# 주제: 시제 세 꼴 -di(했다)·-yap-(하고 있다)·-a-/-y-(한다·할 것이다) — 고른 까닭: 동사 줄기에 시제와 인칭이 차례로 붙는 틀(kut-di-m · kut-yap-man · kut-a-man)만 잡으면 모든 동사를 굴릴 수 있다.
+# B성별 m · 분야 friends · 장소 부엌
+A|Sherzod, nima qilyapsan?|셰르조드, 뭐 하고 있어?
+B|Osh pishiryapman. Bugun men oshpazman!|플롭 만들고 있어. 오늘은 내가 요리사야!
+A|Zoʻr! Sabzini toʻgʻradingmi?|좋다! 당근은 썰었어?
+B|Toʻgʻradim. Hozir goʻshtni qovuryapman. Keyin guruch solaman.|썰었지. 지금 고기 볶고 있어. 그다음에 쌀 넣을 거야.
+A|Men nima qilaman?|나는 뭐 해?
+B|Sen kutasan.|넌 기다려.
+A|Xoʻp, kutaman. ... Bir soat kutdim. Osh pishdimi?|알았어, 기다릴게. …한 시간 기다렸어. 플롭 다 됐어?
+B|Hali pishmadi. Pishyapti.|아직 안 됐어. 되고 있어.
+A|Ikki soat kutdim. Hali ham kutyapman. Qachon pishadi?|두 시간 기다렸어. 아직도 기다리고 있어. 언제 돼?
+B|Hozir pishadi. Yana ozgina kut.|금방 돼. 조금만 더 기다려.
+A|Kutdim, kutyapman, kutaman... Qornim och!|기다렸어, 기다리고 있어, 기다릴 거야… 배고파!
+B|Mana, osh pishdi! Kel, yeymiz!|자, 플롭 다 됐다! 와, 먹자!
+A|Voy... Men yemayman.|아… 나 안 먹을래.
+B|Nega?!|왜?!
+A|Kutdim-kutdim, bitta butun non yeb qoʻydim. Hozir qornim toʻq.|기다리고 기다리다가 빵 한 판을 통째로 먹어 버렸어. 지금 배불러.
++|Nima qilyapsan?|뭐 하고 있어?|지금 하는 일을 물을 때(-yap-)
++|Hali pishmadi.|아직 안 됐어.|아직 끝나지 않았을 때: hali + -ma-di
++|Qornim och. / Qornim toʻq.|배고파. / 배불러.|배고프거나 배부를 때

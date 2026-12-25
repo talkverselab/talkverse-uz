@@ -1,0 +1,161 @@
+{
+ "id": "tv_01",
+ "cliff": "L1",
+ "variant": "south",
+ "place": "수리점",
+ "domain": [
+  "life"
+ ],
+ "title": "숫자 · 번호 좀 불러 주세요",
+ "scene": "휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다.",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kamola"
+ },
+ "register": "polite",
+ "free": true,
+ "series": "토크버스 필수 회화",
+ "written_by": "c",
+ "expressions": [
+  "Raqamingizni ayting.",
+  "Sekinroq!",
+  "Yozib oling."
+ ],
+ "expression_notes": [
+  {
+   "tl": "Raqamingizni ayting.",
+   "ko": "번호 불러 주세요.",
+   "use": "전화번호를 물을 때"
+  },
+  {
+   "tl": "Sekinroq!",
+   "ko": "천천히요!",
+   "use": "상대 말이 너무 빠를 때"
+  },
+  {
+   "tl": "Yozib oling.",
+   "ko": "적어 두세요.",
+   "use": "번호나 주소를 받아 적게 할 때"
+  }
+ ],
+ "b_gender": "female",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "tl": "Assalomu alaykum. Telefonim buzildi.",
+   "rd": "아스살러무 알라이쿰. 텔레퍼님 부질디.",
+   "ko": "안녕하세요. 휴대폰이 고장 났어요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "tl": "Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.",
+   "rd": "바알라이쿰 아스살럼. 비르 서아트다 투자타만. 라카밍기즈니 아이팅.",
+   "ko": "안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "tl": "Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti.",
+   "rd": "토크선, 비르-이크키-우치, 토르트-베시, 얼티-예트티.",
+   "ko": "구십, 일이삼, 사오, 육칠이요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "tl": "Sekinroq! Bitta-bitta ayting.",
+   "rd": "세킨러크! 비트타-비트타 아이팅.",
+   "ko": "천천히요! 하나씩 불러 주세요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "tl": "Toʻqson. Bir, ikki, uch.",
+   "rd": "토크선. 비르, 이크키, 우치.",
+   "ko": "구십. 일, 이, 삼.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "tl": "Bir, ikki, uch. Keyin?",
+   "rd": "비르, 이크키, 우치. 케인?",
+   "ko": "일, 이, 삼. 그다음은요?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "tl": "Toʻrt, besh. Olti, yetti.",
+   "rd": "토르트, 베시. 얼티, 예트티.",
+   "ko": "사, 오. 육, 칠.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "tl": "Toʻrt, besh, olti, sakkiz?",
+   "rd": "토르트, 베시, 얼티, 사크키즈?",
+   "ko": "사, 오, 육, 팔?",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "tl": "Yoʻq, sakkiz emas. Yetti! Olti, yetti.",
+   "rd": "요크, 사크키즈 에마스. 예트티! 얼티, 예트티.",
+   "ko": "아니요, 팔 아니에요. 칠! 육, 칠.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "tl": "Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.",
+   "rd": "호프. 타이여르 볼간다 슈 라캄가 콩ʻ이러크 킬라만.",
+   "ko": "네. 다 되면 이 번호로 전화드릴게요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "tl": "Qoʻngʻiroq qilsangiz, oʻzingizga tushadi. Bu raqam shu telefonniki.",
+   "rd": "콩ʻ이러크 킬상기즈, 오징기즈가 투샤디. 부 라캄 슈 텔레펀니키.",
+   "ko": "전화하시면 본인한테 걸릴걸요. 그 번호가 이 휴대폰 번호예요.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "tl": "Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol.",
+   "rd": "버이, 러스트-아! 운다 메닝 라카밈니 여지브 얼링: 토크선 토크키즈, 사크키즈, 예트티, 얼티, 베시, 토르트, 우치, 널.",
+   "ko": "어머, 그러네요! 그럼 제 번호를 적어 가세요. 구십구, 팔, 칠, 육, 오, 사, 삼, 영.",
+   "twist": false,
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "tl": "Qayerga yozaman? Telefonim sizda-ku!",
+   "rd": "카예르가 여자만? 텔레퍼님 시즈다-쿠!",
+   "ko": "어디다 적어요? 제 휴대폰은 거기 있잖아요!",
+   "twist": true,
+   "lemmas": []
+  }
+ ]
+}

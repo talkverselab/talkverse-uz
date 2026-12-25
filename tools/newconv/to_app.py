@@ -124,5 +124,23 @@ if __name__ == '__main__':
             os.makedirs(os.path.dirname(f'{OUT}/{rel}'), exist_ok=True)
             json.dump(j, open(f'{OUT}/{rel}', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             index.append(rel)
+    # 토크버스 필수 회화(review/tv.txt) — L1 맨 앞, 편 파일의 series 태그로 앱이 맨 위 줄·★ 필수 뱃지(07ba9f2). 전부 무료.
+    # 분야·장소·B 성별은 편 머리 다음의 「# B성별 m · 분야 life · 장소 수리점」 줄에서 읽는다(분야는 옛 앱 판이 아는 주제라 그 판에서도 깨지지 않음).
+    tvp = f'{R}/data/newconv/review/tv.txt'
+    if os.path.exists(tvp):
+        tvm = {m[0]: m[1:] for m in re.findall(r'(?m)^@(tv_\d+)\|[^\n]*\n(?:#[^\n]*\n)*?# B성별 (\w) · 분야 (\w+) · 장소 (\S+)', open(tvp, encoding='utf-8').read())}
+        tv = []
+        for e in episodes(tvp):
+            g, dom, place = tvm[e['id']]
+            n = len(e['turns'])
+            j = {'id': e['id'], 'cliff': 'L1', 'variant': 'south', 'place': place, 'domain': [dom], 'title': e['title'], 'scene': e['scene'],
+                 'speakers': {'A': '{name}', 'B': e['b']}, 'register': 'polite', 'free': True, 'series': '토크버스 필수 회화', 'written_by': 'c',
+                 'expressions': [x['tl'] for x in e['expr']], 'expression_notes': e['expr'], 'b_gender': 'female' if g == 'f' else 'male',
+                 'turns': [{'num': k, 'speaker': s, 'tl': uz, 'rd': hangul(uz), 'ko': ko, 'twist': k == n, 'lemmas': []} for k, (s, uz, ko) in enumerate(e['turns'], 1)]}
+            rel = f'L1/{dom}/{e["id"]}.json'
+            os.makedirs(os.path.dirname(f'{OUT}/{rel}'), exist_ok=True)
+            json.dump(j, open(f'{OUT}/{rel}', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            tv.append(rel)
+        index = tv + index
     json.dump({'episodes': index}, open(f'{OUT}/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(len(index), '편')

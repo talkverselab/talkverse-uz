@@ -25,8 +25,9 @@ void main() {
     expect([for (final l in DialogueLevel.all) l.code], ['L1', 'L2', 'L3', 'L4']);
     final all = [for (final l in DialogueLevel.all) await loadDomains(l)];
     int fresh(Map<String, List<DomainItem>> by) => by.values.expand((x) => x).where((x) => x.repo == DialogueRepository.fresh).length;
-    expect(all.map(fresh).reduce((a, b) => a + b), 20); // 새 회화 전체가 어느 한 단계에 들어 있다(지금은 L1 20편)
-    expect(fresh(all[0]), 20);
+    expect(all.map(fresh).reduce((a, b) => a + b), 30); // 새 회화 전체가 어느 한 단계에 들어 있다(지금은 L1 20편 + 토크버스 필수 회화 10편)
+    expect(fresh(all[0]), 30);
+    expect(all[0][kEssential]!.length, 10); // 필수 회화는 series 태그로 맨 위 줄에 모인다
     // 주제는 다섯 개(여행·생활·연애·친구·문화·일·공부)로만 — 채팅 편은 친구·문화에 묶인다
     for (final by in all) {
       expect(by.keys.toSet().difference({'travel', 'life', 'love', 'friends', 'work', kEssential}), isEmpty); // 필수 회화(series 태그)는 맨 위 줄

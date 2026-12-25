@@ -1,0 +1,148 @@
+아래 「본보기」(중국어 앱용 제미나이 검수 프롬프트)와 같은 꼴로, 우즈베크어 앱용 검수 프롬프트 한 편을 한국어로 써 주세요. 답은 프롬프트 본문만(설명·코드블록 표시 없이).
+- 역할: 우즈베키스탄(타슈켄트) 표준 우즈베크어(라틴 문자) 원어민 편집자. 독자: 한국인 초급 학습자. 목적: 기초 하나를 웃기는 장면 하나로 외우게 하는 짧은 회화, 끝줄 반전. A 는 학습자 본인({name} 은 학습자 이름 자리 — 그대로 둘 것).
+- 검수 항목 넷은 본보기 그대로. 2번 「특히 …」에는 아래 「자신 없는 곳」 가운데 이 다섯 편에 해당하는 것만 넣으세요. tv_09 의 일부러 틀리는 줄은 고치지 말라고 적으세요.
+- 표기 규칙도 알려 주세요: oʻ gʻ 는 U+02BB, 끊는 소리는 U+02BC.
+- 「고칠 것이 없는 줄은 적지 마세요」와 「마지막에 다섯 편 전체를 고친 판으로(우즈베크어만, 줄 번호 유지)」를 넣으세요.
+- 원고는 편마다 「## N편 제목」 다음 줄마다 「번호. 화자: 우즈베크어 (한국어 뜻)」 꼴로 다 옮겨 넣으세요(통째 표현 + 줄과 주석 # 줄은 빼고). 화자는 A 는 「나」, B 는 그 이름.
+
+원고 작성자가 자신 없다고 짚은 곳(편 번호는 tv_NN, 줄 번호는 1부터):
+tv_01 3·12줄 번호를 한 자씩 부름(실제로는 묶어 읽음), 11줄 「oʻzingiz javob berasiz」, 13줄 「Nimaga yozaman?」 · tv_02 4줄 「yarim soat oldinga ketgan」, 6·13줄 「oʻnta kam toʻrt」 구어형, 12줄 「soat oltida turibdi」 · tv_03 10줄 「Oshdan charchadim」 · tv_04 값(사과 1kg 15,000→12,000숨, 포도 30,000→25,000숨) · tv_05 월세 500만 숨·공과금 40만·중개 수수료 · tv_06 8줄 조카에게 siz · tv_07 4·9줄 singlim/singil, 5·6줄 「Onam tengi ayol」 · tv_08 7·8줄 「Oilangiz bormi / hali oilam yoʻq」(결혼 뜻), 9줄 「Bir oʻzingiz!」 · tv_09 2·4·6줄은 학습자가 일부러 틀리는 줄(고치지 말 것), 13줄 「metroga tushing」 · tv_10 15줄 「Kutdim-kutdim, bir butun non yedim」
+
+본보기:
+# 필수 회화 제미나이 검수 프롬프트 (zh 세션, 2026-12-14 — 사용자 「니 프롬프터가 좋아보여, 다른 언어 세션에 전달」)
+
+중국어 필수 회화 5편을 제미나이에 검수받을 때 쓴 프롬프트입니다. 틀린 줄 없이 다섯 군데 수정과 현실성·반전 평가, 고친 전문까지 한 번에 받았습니다.
+언어·나라 이름과 2번 항목의 「특히 …」 부분만 자기 언어 원고에 맞게 바꿔 쓰면 됩니다.
+
+## 프롬프트 (그대로)
+```
+당신은 중국 본토 표준 중국어(普通话) 원어민 편집자입니다. 아래는 외국인 초급(HSK1~2) 학습 앱의 짧은 회화 5편 초안입니다. 각 편은 한 가지 기초(숫자·시간·요일·돈·큰 숫자)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「我」는 학습자 본인입니다. 괄호 안은 한국어 뜻입니다.
+
+검수해 주세요:
+1. 각 줄이 실제 중국인이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 중국 현실과 안 맞는 것(가격·관행·호칭·말장난)이 있으면 지적해 주세요. 특히 1편 손님이 직원에게 手机号를 묻는 것과 幺幺零 농담, 3편 「星期七」 실수와 끝줄, 4편 块/元 설명·가격·현금 100块, 5편 押一付三·一千万·一个亿·끝줄 「网吧」가 자연스러운지.
+3. 초급 학습자에게 너무 어려운 낱말이 있으면 쉬운 대안을 주세요.
+4. 반전(끝줄)이 중국인에게도 웃긴지 짧게 평가해 주세요.
+고칠 것이 없는 줄은 적지 마세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(중국어만, 줄 번호 유지).
+
+## 1편 <제목>
+1. <화자>：<원문> (한국어 뜻은 있어도 되고 없어도 됨)
+2. …
+```
+
+## 왜 잘 먹혔나
+- 역할을 「그 나라 표준어 원어민 편집자」로 정하고, 독자(초급)와 시리즈 목적(기초 하나를 웃기는 장면으로, 끝줄 반전)을 먼저 알려 줌.
+- 검수 항목을 넷으로 나눔: ① 줄별 자연스러움(번호·고친 문장·이유 한 줄) ② 그 나라 현실(가격·관행·호칭·말장난) ③ 초급에게 어려운 낱말과 쉬운 대안 ④ 반전이 현지인에게도 웃긴지.
+- 내가 불안한 곳을 편·줄로 짚어 「특히 …가 자연스러운지」 물음 — 답이 그 자리를 하나씩 확인해 줌.
+- 「고칠 것이 없는 줄은 적지 마세요」로 답을 짧게, 「마지막에 전체를 고친 판으로(원문만, 줄 번호 유지)」로 바로 옮겨 쓸 수 있게.
+
+## 받을 때 주의 (vi tools/gemini_send.py)
+- 답 꼴이 ①~⑤ 가 아니라서 `GEMINI_RAW=1`(꼴 검사 끔), 구독이 없으니 `GEMINI_AUTO=1`.
+- **지금 도구는 답을 첫 문장만 읽어 옵니다**: 백그라운드 탭에서 `model-response` 의 innerText 가 첫 단락만 나옴(세 번 연속, 기다리는 시간을 늘려도 같음). 읽는 식을 p·li·h1~h4·td·th·pre 의 textContent 를 줄바꿈으로 잇는 것으로 바꾸니 전문(11KB)이 왔습니다:
+  `ANS = "[...document.querySelectorAll('model-response')].map(e=>{const out=[];e.querySelectorAll('p,li,h1,h2,h3,h4,td,th,pre').forEach(x=>{if(!x.querySelector('p,li'))out.push(x.textContent.trim())});return out.join(String.fromCharCode(10))})"`
+  zh 는 vi 원본을 건드리지 않고 사본으로 받았습니다. 원본을 고칠지는 vi·uk 가 정하세요.
+- 예시(보낸 프롬프트 전문·받은 답): talkverse-zh `data/newdlg/TV/gemini_review_20261213.txt`(답), 프롬프트는 위와 같음.
+
+
+원고(이 다섯 편):
+@tv_01|Kamola|숫자 · 번호 좀 불러 주세요|휴대폰 수리점. {name}이 고장 난 휴대폰을 맡기고 직원에게 전화번호를 불러 준다.
+# 주제: 숫자 0~9와 전화번호 부르기 — 고른 까닭: 번호를 주고받는 일은 첫 주에 겪고, 숫자는 한 자씩 또박또박 불러야 통한다.
+# B성별 f · 분야 life · 장소 수리점
+A|Assalomu alaykum. Telefonim buzildi.|안녕하세요. 휴대폰이 고장 났어요.
+B|Vaalaykum assalom. Bir soatda tuzataman. Raqamingizni ayting.|안녕하세요. 한 시간이면 고쳐요. 번호 불러 주세요.
+A|Toʻqson, bir-ikki-uch, toʻrt-besh, olti-yetti.|구십, 일이삼, 사오, 육칠이요.
+B|Sekinroq! Bitta-bitta ayting.|천천히요! 하나씩 불러 주세요.
+A|Toʻqson. Bir, ikki, uch.|구십. 일, 이, 삼.
+B|Bir, ikki, uch. Keyin?|일, 이, 삼. 그다음은요?
+A|Toʻrt, besh. Olti, yetti.|사, 오. 육, 칠.
+B|Toʻrt, besh, olti, sakkiz?|사, 오, 육, 팔?
+A|Yoʻq, sakkiz emas. Yetti! Olti, yetti.|아니요, 팔 아니에요. 칠! 육, 칠.
+B|Xoʻp. Tayyor boʻlganda shu raqamga qoʻngʻiroq qilaman.|네. 다 되면 이 번호로 전화드릴게요.
+A|Qoʻngʻiroq qilsangiz, oʻzingiz javob berasiz. Bu raqam shu telefonniki.|전화하시면 직접 받으시게 될걸요. 그 번호가 이 휴대폰 번호예요.
+B|Voy, rost-a! Unda mening raqamimni yozib oling: toʻqson toʻqqiz, sakkiz, yetti, olti, besh, toʻrt, uch, nol.|어머, 그러네요! 그럼 제 번호를 적어 가세요. 구십구, 팔, 칠, 육, 오, 사, 삼, 영.
+A|Nimaga yozaman? Telefonim sizda-ku!|어디다 적어요? 제 휴대폰은 거기 있잖아요!
++|Raqamingizni ayting.|번호 불러 주세요.|전화번호를 물을 때
++|Sekinroq!|천천히요!|상대 말이 너무 빠를 때
++|Yozib oling.|적어 두세요.|번호나 주소를 받아 적게 할 때
+@tv_02|Anvar|시간 읽기 · 시계방은 몇 시예요?|시계 수리점. 약속에 늦을까 봐 {name}이 들어가 시간을 묻는데, 걸린 시계마다 시간이 다르다.
+# 주제: 시간 읽기(soat uch · uch yarim · uchdan oʻn daqiqa oʻtdi · oʻnta kam toʻrt · soat toʻrtda) — 고른 까닭: 「반」「몇 분 지남」「몇 분 전」을 말하는 틀이 한국어와 달라 통째로 외워야 한다.
+# B성별 m · 분야 life · 장소 시계방
+A|Assalomu alaykum. Kechirasiz, soat necha boʻldi?|안녕하세요. 실례지만 지금 몇 시예요?
+B|Vaalaykum assalom. Mana bu soatda — uch.|안녕하세요. 이 시계로는 세 시요.
+A|Uch? Anavi soatda uch yarim-ku.|세 시요? 저 시계는 세 시 반인데요.
+B|Ha, u yarim soat oldinga ketgan. Bunisida esa uchdan oʻn daqiqa oʻtdi.|네, 저건 삼십 분 빨라요. 이쪽 건 세 시 십 분이고요.
+A|Devordagi katta soatda-chi?|벽에 걸린 큰 시계는요?
+B|Unda oʻnta kam toʻrt.|저건 네 시 십 분 전이에요.
+A|Uch, uchdan oʻn daqiqa oʻtdi, uch yarim, oʻnta kam toʻrt... Qaysi biri toʻgʻri?|세 시, 세 시 십 분, 세 시 반, 네 시 십 분 전… 어느 게 맞아요?
+B|Hech qaysi. Hammasi buzuq, tuzatyapman.|다 틀려요. 전부 고장 난 거라 고치는 중이에요.
+A|Soat toʻrtda uchrashuvim bor. Kech qolyapmanmi?|저 네 시에 약속이 있어요. 늦은 건가요?
+B|Bilmadim. Telefoningizga qarang.|글쎄요. 휴대폰을 보세요.
+A|Siz soatsozsiz-ku! Oʻzingizning soatingiz yoʻqmi?|시계 고치는 분이잖아요! 본인 시계는 없으세요?
+B|Bor. Lekin u ikki kundan beri soat oltida turibdi.|있죠. 근데 그게 이틀째 여섯 시에 멈춰 있어요.
+A|Mayli, telefonimga qarayman... Beshta kam toʻrt! Men ketdim!|알았어요, 제 휴대폰 볼게요… 네 시 오 분 전! 저 갈게요!
+B|Rahmat! Beshta kam toʻrt — endi hamma soatni toʻgʻrilayman.|고마워요! 네 시 오 분 전 — 이제 시계를 전부 맞춰야겠네요.
++|Soat necha boʻldi?|지금 몇 시예요?|시간을 물을 때
++|uch yarim|세 시 반|「~시 반」은 숫자 뒤에 yarim
++|oʻnta kam toʻrt|네 시 십 분 전|「~시 몇 분 전」: 분+ta kam+시
+@tv_03|Bekzod|요일 · 이번 주는 결혼식만 다섯 번|일요일 저녁. {name}이 친구에게 영화 보러 가자고 하는데, 친구는 요일마다 결혼식 잔치에 가야 한다.
+# 주제: 요일(dushanba~yakshanba)과 kecha·bugun·ertaga·indinga — 고른 까닭: 약속을 잡으려면 요일 일곱 개와 「~ kuni」를 바로 말할 수 있어야 한다.
+# B성별 m · 분야 friends · 장소 찻집
+A|Bekzod, bugun yakshanba. Ertaga, dushanba kuni boʻshmisan? Kinoga boraylik.|베크조드, 오늘 일요일이잖아. 내일 월요일에 시간 돼? 영화 보러 가자.
+B|Dushanba kuni boʻlmaydi. Doʻstimning toʻyi bor. Kecha ham toʻyda edim.|월요일은 안 돼. 친구 결혼식이 있어. 어제도 결혼식 갔었어.
+A|Indinga-chi? Seshanba kuni?|모레는? 화요일?
+B|Seshanba kuni qoʻshnimning toʻyi.|화요일은 이웃집 결혼식.
+A|Chorshanba-chi?|수요일은?
+B|Chorshanba kuni sinfdoshim uylanyapti.|수요일엔 동창이 장가가.
+A|Payshanba-chi? Juma-chi?|목요일은? 금요일은?
+B|Payshanba kuni hamkasbimning toʻyi. Juma kuni kimning toʻyi — bilmayman, lekin boraman.|목요일은 직장 동료 결혼식. 금요일은 누구 결혼식인지 모르겠는데, 아무튼 가.
+A|Bir haftada beshta toʻy?! Shanba kuni-chi?|일주일에 결혼식이 다섯 번?! 토요일은?
+B|Shanba kuni uxlayman. Oshdan charchadim.|토요일엔 잘 거야. 플롭에 질렸어.
+A|Kelasi yakshanba-chi?|다음 주 일요일은?
+B|Yakshanba kuni boʻshman! Boramizmi?|일요일은 한가해! 갈까?
+A|Voy... Yakshanba kuni men toʻyga boraman.|아… 일요일엔 내가 결혼식에 가.
+B|Ana! Oʻzbekistonga xush kelibsan.|거봐! 우즈베키스탄에 온 걸 환영해.
++|Boʻshmisan?|시간 돼?|약속을 잡으려고 물을 때(높임은 Boʻshmisiz?)
++|dushanba kuni|월요일에|요일 뒤에 kuni 를 붙여 「~요일에」
++|Boʻlmaydi.|안 돼.|제안을 거절할 때
+@tv_04|Gulnora|돈 · 흥정을 거꾸로 했어요|초르수 시장 과일 가게. {name}이 처음으로 값을 깎아 보는데 숫자가 헷갈린다.
+# 주제: 돈(soʻm·ming)과 값 묻기, 십 단위 oʻn·yigirma·oʻttiz·qirq·ellik — 고른 까닭: 십 단위 낱말이 규칙 없이 다 달라서 시장에서 가장 먼저 틀린다.
+# B성별 f · 분야 life · 장소 시장
+A|Assalomu alaykum. Olma necha pul?|안녕하세요. 사과 얼마예요?
+B|Keling, keling! Kilosi oʻn besh ming soʻm.|어서 와요! 1킬로에 만 오천 숨이에요.
+A|Oʻn besh ming? Qimmat-ku! Arzonroq qiling.|만 오천요? 비싼데요! 좀 깎아 주세요.
+B|Mayli, oʻzingiz ayting. Qancha berasiz?|좋아요, 직접 불러 봐요. 얼마 줄래요?
+A|Yigirma ming!|이만 숨!
+B|Yigirma ming? ... Boʻpti, oling!|이만 숨요? …좋아요, 가져가요!
+A|Zoʻr! Savdolashishni bilaman-a?|됐다! 저 흥정 좀 하죠?
+B|Juda yaxshi bilasiz! Uzum ham bor, kilosi oʻttiz ming.|아주 잘하네요! 포도도 있어요, 1킬로에 삼만.
+A|Oʻttiz ming qimmat. Qirq ming beraman!|삼만은 비싸요. 사만 드릴게요!
+B|Shoshmang. Sanang: oʻn, yigirma, oʻttiz, qirq, ellik.|잠깐만요. 세어 봐요. 십, 이십, 삼십, 사십, 오십.
+A|Oʻn, yigirma, oʻttiz, qirq... Voy! Qirq oʻttizdan koʻp-ku!|십, 이십, 삼십, 사십… 어! 사십이 삼십보다 많잖아요!
+B|Ha-ha! Mayli, sizga olma oʻn ikki ming, uzum yigirma besh ming.|하하! 됐어요, 손님한테는 사과 만 이천, 포도 이만 오천.
+A|Jami oʻttiz yetti ming. Mana ellik ming.|다 해서 삼만 칠천. 여기 오만 숨이요.
+B|Mana qaytimi — oʻn uch ming. Ertaga ham keling, narxni yana oʻzingiz ayting!|여기 거스름돈 만 삼천. 내일도 와요, 값은 또 손님이 불러요!
++|Necha pul?|얼마예요?|값을 물을 때
++|Arzonroq qiling.|좀 깎아 주세요.|시장에서 흥정할 때
++|Mana qaytimi.|여기 거스름돈이요.|거스름돈을 내줄 때
+@tv_05|Rustam|큰 숫자 · 저 백만장자예요!|부동산 중개소. 방을 구하러 온 {name}이 백만 단위 숫자에 놀랐다가 우쭐해진다.
+# 주제: 큰 숫자(yuz ming·million)와 집세 — 고른 까닭: 숨은 단위가 커서 월세·월급이 다 백만 단위라 million 을 못 읽으면 계약을 못 한다.
+# B성별 m · 분야 life · 장소 부동산
+A|Assalomu alaykum. Ijaraga kvartira qidiryapman.|안녕하세요. 월세 아파트를 구하고 있어요.
+B|Keling. Mana, bir xonali kvartira. Oyiga besh million soʻm.|어서 오세요. 여기 방 하나짜리 있어요. 한 달에 오백만 숨이에요.
+A|Besh million?! Bir, oʻn, yuz, ming, oʻn ming, yuz ming, million... Juda qimmat!|오백만요?! 일, 십, 백, 천, 만, 십만, 백만… 너무 비싸요!
+B|Qimmat emas. Besh million — toʻrt yuz dollar atrofida.|안 비싸요. 오백만 숨이면 사백 달러쯤이에요.
+A|Toʻrt yuz dollar? Unda boʻladi. Mening oyligim oʻn besh million soʻm.|사백 달러요? 그럼 괜찮네요. 제 월급이 천오백만 숨이거든요.
+B|Oʻn besh million? Yaxshi-ku.|천오백만요? 좋네요.
+A|Ha! Men bu yerda millionerman!|네! 저 여기서는 백만장자예요!
+B|Bu yerda hamma millioner. Men ham.|여기선 다 백만장자예요. 저도요.
+A|Kommunal toʻlovlar-chi?|공과금은요?
+B|Oyiga toʻrt yuz ming soʻm.|한 달에 사십만 숨이에요.
+A|Yana nima bor?|또 뭐가 있어요?
+B|Depozit — besh million. Mening xizmat haqim — ikki yarim million.|보증금이 오백만. 제 수수료가 이백오십만.
+A|Besh million, yana besh million, ikki yarim million, toʻrt yuz ming...|오백만, 또 오백만, 이백오십만, 사십만…
+B|Jami oʻn ikki million toʻqqiz yuz ming soʻm.|다 해서 천이백구십만 숨이에요.
+A|Oyligim oʻn besh million... Millionerlik bir kunda tugadi.|제 월급이 천오백만인데… 백만장자 생활이 하루 만에 끝났네요.
+B|Xafa boʻlmang. Ikki million bir yuz ming qoladi — hali ham millionersiz!|속상해하지 마세요. 이백십만이 남잖아요 — 아직도 백만장자예요!
++|Oyiga qancha?|한 달에 얼마예요?|월세·요금을 물을 때
++|Jami qancha?|다 해서 얼마예요?|합계를 물을 때
++|Xafa boʻlmang.|속상해하지 마세요.|상대를 달랠 때
