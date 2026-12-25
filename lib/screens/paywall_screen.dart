@@ -100,7 +100,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
                   // 우즈베크어는 지금 L1 회화뿐 — 베트남어 앱의 채팅·플러팅 팩·언어감각 줄은 뺐다(심사 준비 12-08)
                   // 지금 있는 것만 편 수와 함께(아직 없는 회화를 약속하지 않음, 외부 리뷰 12-13)
-                  _row('회화 L1 20편 전부(무료는 10편)'),
+                  _row('회화 L1 30편 전부(무료는 20편)'),
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),
                   _row('로그인하면 다른 기기에서도'),
                   const SizedBox(height: 8),

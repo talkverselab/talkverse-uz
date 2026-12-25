@@ -9,7 +9,7 @@
 > 한국어로 배우는 우즈베크어 — 타슈켄트 시장·찻집·택시에서 바로 쓰는 짧은 회화로 시작합니다.
 
 **지금 들어 있는 것**
-- 회화 L1 20편(8줄 짧은 대화, 앞 10편 무료). 대사마다 한국어 뜻·한글 독음, 기기 음성으로 듣기.
+- 회화 L1 30편(20편 무료) — 8줄 짧은 대화 20편 + 숫자·시간·요일·돈·호칭 같은 기초를 하나씩 익히는 필수 회화 10편(모두 무료). 대사마다 한국어 뜻·한글 독음, 기기 음성으로 듣기.
 - 문장 말하기 — 기기 음성 인식으로 대사를 따라 말해 보기(기기에 우즈베크어 인식이 있을 때).
 - 토크버스 커리큘럼 — 오늘 분량·복습·코스 시험.
 - 화면 언어 21개(한국어 + 번역 20개).
@@ -20,7 +20,7 @@ Talkverse 계정은 선택 — 로그인하면 아이폰·아이패드·안드�
 ## 심사 메모(App Review Notes)에 넣을 문단
 
 ```
-This app is one of a family of language-specific apps by Talkverse for Korean speakers learning one language each. The Uzbek app contains 20 original Uzbek conversation episodes (Latin script) written for this language, with Korean glosses and Hangul readings, speaking practice using on-device speech recognition, and a daily curriculum. It does not include features of the other apps (no tone drills, dialect switch or alphabet chart). Content, curriculum and UI language bundles are separate per app.
+This app is one of a family of language-specific apps by Talkverse for Korean speakers learning one language each. The Uzbek app contains 30 original Uzbek conversation episodes (Latin script) written for this language, with Korean glosses and Hangul readings, speaking practice using on-device speech recognition, and a daily curriculum. It does not include features of the other apps (no tone drills, dialect switch or alphabet chart). Content, curriculum and UI language bundles are separate per app.
 ```
 
 ## 스크린샷 순서
