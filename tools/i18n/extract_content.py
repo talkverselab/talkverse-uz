@@ -19,8 +19,7 @@ HAN = re.compile('[가-힣]')
 TL = re.compile('[a-zA-Z]')
 SKIP = {'rd', 'rd_n', 'rd_f', 'read', 'reading', '_meta', 'lemmas', 'lemmas_f', 'x', 'south', 'north'}
 CTX = ('tl', 'word', 'text', 'tl_f', 'phrase', 'q', 'a')
-# 우즈베크어 내용이 든 갈래만 — 나머지(L0 문장·문법·낱말 등)는 아직 베트남어 앱의 것이라 옮기지 않는다
-AREAS = ['curriculum_vi.json', 'dialogues']
+AREAS = ['curriculum_uz.json', 'dialogues']
 
 
 def walk(o, out, key=''):

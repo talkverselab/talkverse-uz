@@ -41,7 +41,7 @@ class EpisodeGrammarIntro extends StatefulWidget {
 
   static Future<List<GrammarPoint>> points() async {
     if (_points != null) return _points!;
-    final j = jsonDecode(await loadAssetString('assets/data/grammar/points_vi.json')) as Map<String, dynamic>;
+    final j = jsonDecode(await loadAssetString('assets/data/grammar/points_uz.json')) as Map<String, dynamic>;
     note = j['note'] as String? ?? '';
     return _points = [
       for (final p in (j['points'] as List).cast<Map<String, dynamic>>())
@@ -51,7 +51,6 @@ class EpisodeGrammarIntro extends StatefulWidget {
 
   static final _clause = RegExp(r'[.!?…,;:]+');
   static final _tok = RegExp(r'[\p{L}\p{M}]+', unicode: true);
-  static const _voc = {'anh', 'chị', 'em', 'con', 'cô', 'chú', 'bà', 'ông', 'bác', 'bạn', 'mày'};
 
   /// 이 편의 문법 사항 — 나온 횟수가 많은 것부터, 같으면 표의 차례대로.
   static List<GrammarHit> hitsOf(Dialogue d, List<GrammarPoint> points) {
@@ -65,8 +64,7 @@ class EpisodeGrammarIntro extends StatefulWidget {
           final t = [for (final m in _tok.allMatches(c)) m.group(0)!];
           if (t.isEmpty) continue;
           // 마디 끝 = 마지막 낱말, 또는 호칭 하나를 뺀 마지막 낱말
-          final ends = {t.last, if (t.length > 1 && _voc.contains(t.last)) t[t.length - 2]};
-          final found = p.end ? p.words.where(ends.contains) : p.words.where((w) => p.id == 'khong_neg' ? t.sublist(0, t.length - 1).contains(w) : t.contains(w));
+          final found = p.words.where((w) => p.end ? t.last == w : t.contains(w));
           if (found.isEmpty) continue;
           n++;
           if (first == null) {

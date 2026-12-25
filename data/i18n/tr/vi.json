@@ -597,7 +597,12 @@
 "단어 · 플래시카드": "Từ vựng · Thẻ ghi nhớ",
 "토크버스 필수 회화": "Hội thoại thiết yếu Talkverse",
 "★ 필수": "★ Thiết yếu",
-"회화 L1 30편 전부(무료는 20편)": "Toàn bộ 30 hội thoại L1 (miễn phí 20)"
+"회화 L1 30편 전부(무료는 20편)": "Toàn bộ 30 hội thoại L1 (miễn phí 20)",
+"(앱에 없는 편)": "(Tập không có trong ứng dụng)",
+"사마르칸트행 기차표 사기": "Mua vé tàu đi Samarkand",
+"나브루즈(봄 명절) 인사 배우기": "Học lời chúc Navruz (lễ hội mùa xuân)",
+"아틀라스 원단으로 옷 맞추기": "Đặt may quần áo bằng lụa atlas",
+"플로프 먹는 법 배우기": "Học cách ăn cơm plov"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -721,6 +726,7 @@
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Đạt tỷ lệ hoàn thành {0}%! Bạn nói được nhiều hơn lần trước.",
 "🔥 {0}일 연속": "🔥 {0} ngày liên tiếp",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Bạn đã học mỗi ngày suốt {0} ngày. Tuyệt vời!",
-"그림 {0}장 · 약 {1}MB": "{0} hình · khoảng {1} MB"
+"그림 {0}장 · 약 {1}MB": "{0} hình · khoảng {1} MB",
+"{0}편 · 들은 편 {1}": "{0} tập · đã nghe {1}"
 }
 }

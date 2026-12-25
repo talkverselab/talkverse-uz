@@ -10,7 +10,7 @@ import '../core/theme.dart';
 import '../widgets/legal_links.dart';
 import 'account_login_screen.dart';
 
-/// 이용권 시트 — 상품 고르기 + 인앱 결제(가격표 ~/talkverse/PRICING.md, 2026-11-09 확정. 일본어앱 판을 베트남어앱 톤으로).
+/// 이용권 시트 — 상품 고르기 + 인앱 결제(가격표 ~/talkverse/PRICING.md, 2026-11-09 확정. 일본어앱 판에서 옮김).
 /// 스토어 규정: 가격·기간·자동 갱신·해지 방법을 구매 버튼 가까이, 평생은 「서비스 운영 기간 동안」, 구매 복원, 미리 선택된 상품 없음,
 /// 약관·개인정보처리방침 링크. 앱 안에서 사이트 가격을 안내·유도하지 않는다.
 class PaywallScreen extends StatefulWidget {
@@ -98,7 +98,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                   const Text('이용권 선택', style: TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppTheme.ink)),
                   const SizedBox(height: 10),
                   // 혜택 = 유료 범위(PAYWALL_SPEC §2, 11-23)
-                  // 우즈베크어는 지금 L1 회화뿐 — 베트남어 앱의 채팅·플러팅 팩·언어감각 줄은 뺐다(심사 준비 12-08)
+                  // 우즈베크어는 지금 L1 회화뿐
                   // 지금 있는 것만 편 수와 함께(아직 없는 회화를 약속하지 않음, 외부 리뷰 12-13)
                   _row('회화 L1 30편 전부(무료는 20편)'),
                   if (kCustomScriptLive) _row('나만의 맞춤 회화 만들기'),

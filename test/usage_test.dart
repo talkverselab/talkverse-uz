@@ -15,9 +15,6 @@ void main() {
     // 앱이 보내는 ID 와 같은 꼴
     expect(pages.any((p) => p['page'] == 'l1_sh_01' && p['tier'] == 'free'), isTrue);
     expect(pages.any((p) => p['page'] == 'l1_sh_20' && p['tier'] == 'pro'), isTrue);
-    expect(pages.any((p) => p['page'] == 'sense/L1-talk' && p['tier'] == 'free'), isTrue);
-    expect(pages.any((p) => p['page'] == 'sense/L6-talk' && p['tier'] == 'pro'), isTrue);
-    expect(pages.any((p) => p['page'] == 'l0/day1'), isTrue);
   });
 
   test('환불 기준 문구 — 숫자는 한 곳', () {

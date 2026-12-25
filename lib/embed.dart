@@ -3,8 +3,6 @@ import 'core/display_feature_inset.dart';
 import 'dart:io';
 import 'dart:ui' show PlatformDispatcher;
 
-import 'screens/sense_course_screen.dart' show SenseCourse;
-import 'screens/l0_course_screen.dart' show L0Data;
 import 'package:flutter/material.dart' hide Text;
 import 'core/tr_text.dart';
 import 'package:path_provider/path_provider.dart';
@@ -51,8 +49,6 @@ Future<void> _doInit(bool embedded) async {
   final script = ScriptSync.instance.refresh().then((changed) {
     if (changed) {
       DialogueRepository.clearAll();
-      SenseCourse.clear(); // 언어감각 새 회차
-      L0Data.clear();
     }
     return changed;
   });
@@ -103,12 +99,12 @@ class TalkverseApp extends StatelessWidget {
   }
 }
 
-/// 단독 앱만: 옛 저장 이름(접두 없음) → `vi_` 접두로 한 번 옮긴다(SharedPreferences 키·그림 폴더).
+/// 단독 앱만: 옛 저장 이름(접두 없음) → `uz_` 접두로 한 번 옮긴다(SharedPreferences 키·그림 폴더).
 /// 학습자 이름·성별(learner_*)·로그인(보안 저장소 tv_*)은 언어 공통이라 그대로.
 Future<void> migrateStorage() async {
   final p = await SharedPreferences.getInstance();
   if (p.getBool(pk('storage_migrated_v1')) ?? false) return;
-  final keys = ['dialect', 'show_ko_reading_v2', 'last_episode', 'done_episodes', 'memorized_words', 'art_manifest_vi_v1', 'art_manifest_vi_at',
+  final keys = ['dialect', 'show_ko_reading_v2', 'last_episode', 'done_episodes', 'memorized_words',
     'art_version_v1', 'art_scene_manifest_v1', 'art_audio_manifest_v1_south', 'art_audio_manifest_v1_north', 'iap_owned2', 'iap_owned', 'iap_pending'];
   for (final k in keys) {
     final v = p.get(k);

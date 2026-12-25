@@ -6,6 +6,6 @@ void main() {
     expect(UiLang.tr('저장'), '저장');
   });
   test('한글이 없으면 그대로', () {
-    expect('Xin chào'.tr, 'Xin chào');
+    expect('Salom'.tr, 'Salom');
   });
 }

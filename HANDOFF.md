@@ -2,12 +2,26 @@
 
 _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌드 10(아래 첫 절)** · 2026-12-10 사용자 지시(uk 전달)로 세션 닫음 — 화면 리뷰 통과(uk 판정, 빌드 7) 뒤 심사 4건(빌드 8)·영어 화면 확인(빌드 9)까지, 심사 제출 대기. 다시 열기 = `~/logs/rc/start_uz_lab.sh`._
 
+## 12-25 베트남어 앱 잔재 정리 · 회화 문화 점검 8건 · 안드로이드 구독 넘기기 (사용자 결정, uk 전달 앱 비교)
+- **회화 8건**(l1_sh_01·12·16·19, tv_01·tv_05) 고침 → 제미나이 검수 → 20개 언어 번역 → **서버 원고 rev 10**. 올리기 전 사본 `~/talkverse/READY/backup_uz_script_rev9_20261225/`. 올린 뒤 다시 받아 해시 전부 일치.
+- **숨겨 둔 베트남어 화면·자료 삭제**: 글자와 발음·키보드·언어감각·L0·단어·퀴즈·문장 카드·동네 지도·앱 소개·호칭·성조 팝업·방언 선택, 그 자료(`alphabet`·`cliff`·`freq`·`sentences`·`words`·`wordsets`·`opi`…), 그림(`assets/images`·`character`·`weapons`), 만들던 도구(`tools/*_vi.py`·`tool/`). 되찾을 것이 있으면 커밋 d979d8f 에 있다. 우즈베크어 자료가 생기면 vi 의 지금 화면을 새로 옮겨 온다.
+- 회화의 「누적 단어 포함」 단추도 뺌(베트남어 단어장을 우즈베크어 문장에 대던 것). 회화 앞 「새 단어」는 편 파일에 `lemmas` 가 생기면 나온다. 문장 표시는 `lib/widgets/lemma_text.dart`.
+- 파일 이름: `curriculum_uz.json`·`grammar/points_uz.json`·`turn_lock.json`·`tools/usage_catalog_uz.py`. 폴더 `dialogues/south/` 는 깔린 빌드 10 과 서버가 쓰는 자리 이름이라 그대로.
+- `tools/zealot_push.sh` 앱 이름·서명이 베트남어 앱 값이던 것을 고침(아직 이 도구로 올려 본 적은 없음).
+- **서버에는 아직 옛 자료 26개가 남음**. 지금 `script_publish.py` 를 돌리면 「빠짐 26」 — 올리기와 파일 삭제는 uk 를 거친다. 다음 빌드 때 같이.
+- 빌드 10 이 쓰는 옛 문구 번역은 `data/i18n/compat.json` 에 남겨 묶음에 넣는다(빌드 10 을 쓰는 사람이 없어지면 지움).
+- 안드로이드 구독(5c6ef66): 기간을 바꾸면 옛 구독을 넘김. **실제 스토어 결제로는 시험 안 함**(상품 등록 전).
+- 그림 계획 21건 고침: `~/talkverse/grammar-anim/anim/conv_new/plans_1221/uz.json`(고치기 전 사본 `~/talkverse/READY/backup_uz_plans_20261225/`). 그림은 안 그림.
+- 여자 학습자판 연애 상대: 해당 없음(학습자의 연애 상대가 나오는 편이 없고 여자판 줄도 없음).
+- **아이콘 「Uz」 시안** `assets/icon/uz_icon*.png`(`tools/make_icon_uz.py`) — 사용자 확인 뒤 pubspec `flutter_launcher_icons` 경로를 바꾸고 실행, `ios/Runner.xcodeproj/project.pbxproj` 는 git checkout.
+- `data/` 안의 옛 베트남어 작업 기록(`data/review`·`tts`·`cliff`…)은 앱에 안 들어가 그대로 둠.
+
 ## 12-25 토크버스 필수 회화 10편 서버에 올림 — 원고 rev 9 (사용자 승인, uk 전달 NOTICES 12-25)
 - Fable 밑글 → 제미나이 검수(M6 크롬 9226, `READY/gemini_turn.py`) → 고칠 줄 고르기·반영 Opus 5.6 → **확정본 `data/newconv/review/tv.txt`**. 프롬프트·답·받은/안 받은 수정 = `data/newconv/gemini/tv/`(`revised_*.txt` 끝 CHANGES).
 - 앱 파일: `tools/newconv/to_app.py` 가 확정본을 `south/L1/<분야>/tv_NN.json` 으로(series 태그·전부 무료·목록 맨 앞). 20개 언어 번역 226문장 = `tools/i18n/tv_translate_o56.py`(Opus 5.6, `tools/newconv/o56.sh`) → `pack_content.py --upload`.
 - 올리기 전 서버 사본(rev 8) `~/talkverse/READY/backup_uz_script_rev8_20261225/`. 올린 뒤 서버에서 다시 읽어 파일 해시 전부 일치 확인. 테스트 59개 통과.
 - 빌드 10 은 뱃지 코드(07ba9f2)가 없어 필수 편이 분야 주제(생활·친구·여행)에 섞여 보인다(코드로 본 것, 화면 확인 안 함). 맨 위 줄·★ 필수는 다음 일괄 빌드부터.
-- 남은 것: 그림·음성 없음(이번 승인 밖) · 이용권 문구는 「회화 L1 30편 전부(무료는 20편)」로 고침(uk 판단, 20개 언어, 다음 빌드부터). **다음 빌드 전에 `script_publish.py --publish` 를 하면 서버 화면 묶음에서 옛 문구 번역이 빠져 빌드 10 의 이 한 줄이 외국어 화면에서 번역 없이 나올 수 있다** — 아직 안 올림 · PC `D:\OneDrive\app project\uz` 폴더에 파일 쓰기가 안 됨(12-18 드라이브 정리 뒤, 다음 빌드 백업 전에 확인).
+- 남은 것: 그림·음성 없음(이번 승인 밖) · 이용권 문구는 「회화 L1 30편 전부(무료는 20편)」로 고침(uk 판단, 20개 언어, 다음 빌드부터). 옛 문구 번역은 `compat.json` 으로 묶음에 남김 · PC `D:\OneDrive\app project\uz` 폴더에 파일 쓰기가 안 됨(12-18 드라이브 정리 뒤, 다음 빌드 백업 전에 확인).
 
 ## 12-21 토크버스 필수 회화 10편 밑글 + 아티팩트 (uk 전달 `READY/RELAY_tv_from_ko_20261221.md`)
 - 원고 `data/newconv/draft/tv.txt` — tv_01~10 전부 새로 씀(Fable 하위 에이전트, 140줄). 01 숫자 · 02 시간 · 03 요일 · 04 돈 · 05 큰 숫자 · 06 sen/siz · 07 호칭(aka·opa·xola…) · 08 소유 어미+bor/yoʻq · 09 격 -ga/-da/-dan · 10 시제 -di/-yap-/-a-.
@@ -32,7 +46,7 @@ _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌
 - 빌드 8(커밋 1c2d191) https://apps.talkverse.uk/op1L2/1226 — 빌드 7(op1L2/1017) 위에 uk 12-10 심사 4건: ① 로그인 화면 아래 동의 문구 + 이용약관·개인정보처리방침 링크(`LegalLinks(lead:)`, 20개 언어 번역은 id 앱 것) ② 이용권 창을 열 때 상품을 못 받았으면 그때 받기(겹침 방지·10초 제한, `Purchase.reloadProducts`) → 실패면 「다시 시도/닫기」 ③ 아래 탭 이름은 12-08 부터 `UiLang.tr` 이라 고칠 것 없음 ④ 화면 언어를 바꿔도 내려받기 화면이 다시 안 나옴(`SyncScreen.passed`). 로그인 컷 `READY/shots/uz/22_login_consent_ko.png`(`integration_test/login_shot_test.dart`). · PC 백업 `D:\OneDrive\app project\uz\uz-latest.apk` · `~/talkverse/BUILD_DONE.tsv` 기록. 빌드 6 은 옛 로그인 흐름이라 무시.
 - **iOS 최종 = 0.1.0 (2612081447)** App Store Connect 업로드 성공(커밋 92fd288 기준 — 빌드 8·9 의 고침은 아직 iOS 에 없음, 제출 전에 `bash tools/ios_release.sh` 로 다시 올릴 것). 번들 ID 포털 등록·앱 레코드(사용자) 끝.
 - **uk 화면 리뷰 통과**(빌드 7, 뜻풀이 20/20, 2차 화면). 화면은 `~/talkverse/READY/shots/uz/`(21장 + sheet_1~3 + uk REVIEW.md). 통합 앱 빌드 때까지 대기.
-- **서버 원고 rev 7**(`/art/script/uz`, `assets/data/script_rev.json`). 커리큘럼 `api/curriculum/uz` 는 서버 rev 0 → 앱 안 것 사용.
+- **서버 원고 rev 7**(지금은 10, 맨 위 절)(`/art/script/uz`, `assets/data/script_rev.json`). 커리큘럼 `api/curriculum/uz` 는 서버 rev 0 → 앱 안 것 사용.
 - 내용: 회화 L1 20편(무료 앞 10편). 화면 문구 20개 언어·L1 뜻풀이 335문장 × 20개 언어 다 채움(짝 수 검사 0건 어긋남, `READY/uz.md`). 남은 번역 없음 — 번역 검사에서 언어마다 「빈 것 3개」는 `ui_src.json` 에 잘못 뽑힌 정규식이라 무시.
 - 커밋 안 된 것 없음. 돌고 있는 작업·하위 에이전트·크롬 없음(M4 Gemini 크롬 9274 는 12-10 끔). 시뮬레이터 끔, `flutter clean` 함.
 
@@ -43,18 +57,18 @@ _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌
 
 ## 다시 열면 할 일 (지시가 있을 때만)
 1. L2 회화 30편: 밑글 `data/newconv/draft/l2.txt` 있음 → Claude 검토(줄마다 출처) → `data/newconv/review/l2.txt` → **Gemini 검수 필수** → 커밋. NOTICES 12-03 밤 「젬마 바꿔쓰기를 그만둔다 — 새 본문은 Claude 밑글 그대로」가 옛 젬마 계획보다 우선.
-2. 확정되면 `tools/newconv/to_app.py`(META 에 편 줄 추가, `pubspec.yaml` assets 에 `south/L2/<분야>/`) → 테스트 → `tools/script_publish.py --publish` → 화면 목록(`python3 tools/usage_catalog_vi.py <빌드>`) → `~/talkverse/train/moss_pending/uz.tsv` 다시 → 빌드 8 → Zealot → BUILD_DONE.tsv.
+2. 확정되면 `tools/newconv/to_app.py`(META 에 편 줄 추가, `pubspec.yaml` assets 에 `south/L2/<분야>/`) → 테스트 → `tools/script_publish.py --publish` → 화면 목록(`python3 tools/usage_catalog_uz.py <빌드>`) → `~/talkverse/train/moss_pending/uz.tsv` 다시 → 빌드 8 → Zealot → BUILD_DONE.tsv.
 3. 그 뒤 L3, 목표 150편 다 쓰면 `~/talkverse/CONV_DONE.tsv`. MOSS 음성(지금은 기기 음성 uz-UZ), L0 문장·낱말(1,000위)·글자·언어감각의 우즈베크어 자료.
 
 ## 앱 운영 사실
 - Dart 패키지 `uz_app` · applicationId·번들 ID `com.talkverse.uz` · Team `QP8QRMA9CC` · 폰 이름 「우즈베크어 유니버스」/「Uzbek Universe」 · 로그인 client_id `uz`(통합 모드 `talkverse`) · 딥링크 `talkverse.uz://auth`.
 - Zealot 앱 이름 **「우즈베크어유니버스」**.
 - 서명: M6 debug 키(`~/.android/debug.keystore`, Doppler `ANDROID_DEBUG_KEYSTORE_B64`) — APK SHA-1 `72080258f3b8ebac2c9293fb7dbee3377e77e7bb`. 다른 키면 덮어 설치 안 됨.
-- 안드로이드 빌드: `pubspec.yaml` 빌드 번호 +1 → `flutter build apk --release` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "우즈베크어유니버스" -c "<한 줄>"` → `scp … 'pc:D:/OneDrive/app project/uz/uz-latest.apk'` → `~/talkverse/BUILD_DONE.tsv` 한 줄(`lang\tbuild\tcommit\turl\tYYYY-MM-DD HH:MM`) → `flutter clean`. `tools/zealot_push.sh` 는 vi 값이라 쓰지 말 것.
+- 안드로이드 빌드: `pubspec.yaml` 빌드 번호 +1 → `flutter build apk --release` → `~/bin/zealot-upload build/app/outputs/flutter-apk/app-release.apk "우즈베크어유니버스" -c "<한 줄>"` → `scp … 'pc:D:/OneDrive/app project/uz/uz-latest.apk'` → `~/talkverse/BUILD_DONE.tsv` 한 줄(`lang\tbuild\tcommit\turl\tYYYY-MM-DD HH:MM`) → `flutter clean`.
 - iOS: `bash tools/ios_release.sh [--no-build] [--no-upload] [--build N]`(빌드 번호 기본 = KST yymmddHHMM, 같은 번호 재업로드 불가). `--no-build` 때 끝줄 번호는 그 시각이라 실제(아카이브) 번호와 다르다.
 - 첫 실행 = (내려받기 →) 화면 언어(기본 = 기기 언어) → 홈. 스플래시·로그인 화면 없음(`lib/screens/start_screen.dart`), 로그인은 「설정 및 프로필」에서만. 딸 수 없는 배지는 숨김(`achievements.dart`), 잠긴 편은 말하기 세트·플래시카드에서 뺌.
 - 화면 찍기: `python3 tools/pane_shots.py <UDID> <폴더> integration_test/review_shots_test.dart`(simctl 은 `--display=1` 필요, 스크립트에 들어 있음). 차례: `~/talkverse/READY/shots/.queue` 에 코드 줄 추가 → 맨 윗줄이 내 것이고 `.lock` 이 없을 때만 `mkdir .lock` + owner → 끝나면 owner 지우고 rmdir, 내 줄 삭제.
-- 아직 베트남어 그대로인 자료: L0 문장·낱말·글자와 발음·언어감각·키보드 연습·동네 지도, 파일 이름의 `_vi`. 서버 자리(원고·커리큘럼·그림·음성·상품·기기 음성)는 전부 uz.
+- 아직 없는 자료(메뉴도 없음): L0 문장·낱말·글자와 발음·언어감각·키보드 연습·동네 지도. 서버 자리(원고·커리큘럼·그림·음성·상품·기기 음성)는 전부 uz.
 - 화면 문구: `tools/i18n/extract_ui.py` → `data/i18n/ui_src.json` → `data/i18n/tr/<코드>.json` → `tools/i18n/pack_ui.py`. 뜻풀이: `data/i18n/content_src/` → `content_tr/<언어>/` → 서버 `script/uz/i18n_content/`.
 - GitHub `talkverselab/talkverse-uz` **공개** — 비밀·개인 정보·전자책 본문·written_by 목록(`~/talkverse/train/`) 커밋 금지. Actions 꺼 둠(`release.yml` 은 서명 secret 없이 실패).
 - M6 디스크 여유 30GB 미만이면 빌드 전에 자기 산출물부터 정리(12-10 28GB).

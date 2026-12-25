@@ -8,7 +8,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../core/embed_env.dart';
 
-/// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04(일본어앱 `content_sync.dart` 를 베트남어로 옮김)
+/// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04(일본어앱 `content_sync.dart` 에서 옮김)
 /// "앱 시작할 때 로딩하면서 다운로드 받고, 업데이트 번호가 다르면 갱신".
 ///
 /// - 시작 때 매니페스트 둘(단어 그림 `/art/uz/manifest`, 장면 컷 `/art/uz/scene/manifest`)을 받아
@@ -17,7 +17,7 @@ import '../core/embed_env.dart';
 ///   「나중에」를 누르면 앱을 먼저 열고 뒤에서 계속 받는다 — 아직 없는 그림은 네트워크로 바로 보인다.
 /// - 파일은 앱 지원 폴더 `art/<키>` 에 두고, 색인 `art/index.json`(키 → v) 으로 관리한다.
 /// - 그림을 그리는 쪽은 `artProvider(url)` 로 — 기기에 있으면 파일, 없으면 네트워크.
-/// - 베트남어앱은 회화·단어를 번들 JSON 에서 바로 읽어 DB 버전 번호가 필요 없다.
+/// - 이 앱은 회화·단어를 번들 JSON 에서 바로 읽어 DB 버전 번호가 필요 없다.
 /// - 회화 음성(mp4, 2026-11-07): 남부 `/art/uz/audio/manifest`, 북부 `/art/uz/audio/manifest`. 재생은 `DialogueAudio`.
 ///   둘 다 색인에 넣고, 내려받기는 지금 방언·학습자 성별 판만 한다(다른 판은 주소로 바로 재생).
 
@@ -233,7 +233,7 @@ class ContentSync {
       final client = HttpClient()..connectionTimeout = const Duration(seconds: 10);
       try {
         final req = await client.getUrl(Uri.parse('$_base/$key${v == '0' ? '' : '?v=$v'}'));
-        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-vi/0.1');
+        req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-uz/0.1');
         final res = await req.close().timeout(const Duration(seconds: 40));
         if (res.statusCode != 200) return false;
         final tmp = File('${f.path}.part');
@@ -279,7 +279,7 @@ class ContentSync {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-vi/0.1');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-uz/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
       return await res.transform(utf8.decoder).join();

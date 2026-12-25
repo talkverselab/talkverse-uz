@@ -86,33 +86,13 @@ flutter:
 
   assets:
     # 콘텐츠 데이터 (JSON 직접 로딩)
-    - assets/data/alphabet/
-    - assets/images/ipa/
-    - assets/images/sagittal/
-    - assets/data/sentences/
-    - assets/data/sentences/addr/
-    - assets/data/words/
-    - assets/data/freq/
-    - assets/data/cliff/
     - assets/data/script_rev.json
-    - assets/data/curriculum_vi.json
-    - assets/data/tone_drill.json
+    - assets/data/curriculum_uz.json
     - assets/data/grammar/
     - assets/data/i18n/
-    - assets/data/dialogues/
     - assets/data/dialogues/south/
     - assets/data/dialogues/south/L1/friends/
     - assets/data/dialogues/south/L1/life/
     - assets/data/dialogues/south/L1/love/
     - assets/data/dialogues/south/L1/travel/
     - assets/data/dialogues/south/L1/work/
-    - assets/data/wordsets/
-    - assets/data/opi/
-    - assets/data/map_places.json
-    # 오디오 — 지역/성별 분리. 북부=edge-tts, 남부=vbee. R1=여성, R2 챗=A(anh)남성·B(em)여성.
-    # 브랜딩 이미지 / 아이콘
-    - assets/images/
-    - assets/icon/
-    # 캐릭터/무기 스프라이트 (GPT 생성 → tool/import_assets3.py로 슬라이스)
-    - assets/character/
-    - assets/weapons/

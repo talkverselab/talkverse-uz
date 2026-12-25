@@ -10,7 +10,7 @@ import '../core/embed_env.dart';
 import '../data/models/dialogue.dart';
 
 /// 맞춤 회화(고유 스크립트) — 일본어앱 `custom_script_service.dart`(ja ceb91c3 기준)를 언어 코드만 바꿔 옮김(CURRICULUM_SPEC §11, 2026-11-22).
-/// 계약: ja `docs/CUSTOM_SCRIPT_API.md`. 서버 `https://talkverse.uk/api/script/vi` — 작성기는 uk 공용(아직 꺼짐), 메뉴는 [kCustomScriptLive] 로 숨김.
+/// 계약: ja `docs/CUSTOM_SCRIPT_API.md`. 서버 `https://talkverse.uk/api/script/uz` — 작성기는 uk 공용(아직 꺼짐), 메뉴는 [kCustomScriptLive] 로 숨김.
 ///
 /// 도메인·상황·레벨을 고르면 Cloudflare 에 요청이 ID 로 저장되고, 맥미니 코드 서버(Claude)가 편을 만들어
 /// 같은 ID 에 넣는다. 앱은 ID 목록을 들고 상태를 확인하고, ready 편은 로컬에 보관해 오프라인에서도 연다.
@@ -126,8 +126,8 @@ class CustomScriptService {
     'friends': ['친구 생일 깜짝 파티 준비', '늦게 온 친구 놀리기', '같이 볼 영화 고르기', '첫 룸메이트와 규칙 정하기'],
     'love': ['첫 데이트 장소 정하기', '고백할까 말까 상담', '기념일을 깜빡함', '비 오는 날 우산 하나'],
     'life': ['이웃에게 이사 인사', '세탁기가 고장 남', '편의점 알바 첫날', '병원 예약 전화'],
-    'travel': ['호텔 늦은 체크인', '길거리 음식 추천받기', '시장에서 값 깎기', '오토바이 빌리기'],
-    'culture': ['뗏(설) 인사 배우기', '아오자이 맞추기', '노래방에서 선곡', '쌀국수 먹는 법 배우기'],
+    'travel': ['호텔 늦은 체크인', '길거리 음식 추천받기', '시장에서 값 깎기', '사마르칸트행 기차표 사기'],
+    'culture': ['나브루즈(봄 명절) 인사 배우기', '아틀라스 원단으로 옷 맞추기', '노래방에서 선곡', '플로프 먹는 법 배우기'],
     'work': ['회의에 지각해서 사과', '상사에게 휴가 신청', '거래처 첫 전화', '회식에서 자기소개'],
     'study': ['시험 전날 밤샘 공부', '교수님께 과제 연장 부탁', '동아리 신입 환영회', '유학생 친구와 과제 분담'],
   };
@@ -245,8 +245,8 @@ class CustomScriptService {
     try {
       final req = await client.openUrl(method, Uri.parse(url));
       req.headers.contentType = ContentType.json;
-      req.headers.set('User-Agent', 'talkverse-vi-app/1.0');
-      // 로그인돼 있으면 Talkverse ID 토큰 — Worker 가 이용권(lang vi)을 확인해 2편째부터의 402 를 풀 수 있다(uk 세션에 요청, 2026-11-02)
+      req.headers.set('User-Agent', 'talkverse-uz-app/1.0');
+      // 로그인돼 있으면 Talkverse ID 토큰 — Worker 가 이용권(lang uz)을 확인해 2편째부터의 402 를 풀 수 있다(uk 세션에 요청, 2026-11-02)
       final at = Account.signedIn ? await Account.accessToken() : null;
       if (at != null) req.headers.set('Authorization', 'Bearer $at');
       if (body != null) req.write(json.encode(body));

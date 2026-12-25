@@ -18,10 +18,8 @@ void main() {
     for (final a in s0.areas) {
       expect(a.total, greaterThan(0), reason: a.key);
     }
-    // 우즈베크어 자료가 없는 갈래(글자·키보드·언어감각·L0·절벽 단어)는 숨긴다(lib/core/scope.dart)
     expect(s0.areas.map((a) => a.key).toList(), ['dlg_L1']);
-    expect(s0.badges.any((b) => b.id.startsWith('cliff') || b.id.startsWith('l0')), isFalse);
-    await Achieve.mark('alpha', 'v_aw');
+    await Achieve.touch();
     final s1 = await Achieve.snapshot();
     expect(s1.streak, 1);
     expect(Achieve.streakOf({'2026-12-01', '2026-12-02', '2026-12-03'}, DateTime(2026, 12, 3)), 3);

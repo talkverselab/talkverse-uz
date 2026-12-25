@@ -10,14 +10,14 @@ import '../services/dialogue_audio.dart';
 import '../services/content_sync.dart';
 import 'learner_setup_dialog.dart';
 import 'lemma_chips.dart';
-import 'tone_text.dart';
+import 'lemma_text.dart';
 
-/// 편 화면 = 「모든 문장 듣기」 리더 — Grok UX 시안 01 「만화책 읽기형」 베트남어판(사용자 확정 2026-11-02,
-/// `data/review/uxui/sian_01.md`). 일본어앱 `episode_play_pane.dart` 를 베트남어 모델(sp·vi·ko·read)에 맞춰 옮김.
+/// 편 화면 = 「모든 문장 듣기」 리더 — Grok UX 시안 01 「만화책 읽기형」(사용자 확정 2026-11-02,
+/// `data/review/uxui/sian_01.md`). 일본어앱 `episode_play_pane.dart` 를 이 앱 모델(sp·vi·ko·read)에 맞춰 옮김.
 ///
-/// 넓은 칸(900 이상): 왼쪽 대화 스크립트(번호·화자 점·베트남어·한글 독음·한국어·🔊) + 오른쪽 큰 장면 컷 + 현재 문장 캡션(레마 칩).
+/// 넓은 칸(900 이상): 왼쪽 대화 스크립트(번호·화자 점·우즈베크어·한글 독음·한국어·🔊) + 오른쪽 큰 장면 컷 + 현재 문장 캡션(레마 칩).
 /// 컷 위에 말풍선을 얹지 않는다 — 문장은 아래 캡션이 보여 준다(2026-11-04 사용자 지시, 그림을 덮지 않음).
-/// 좁은 칸·폰: 컷 위(약 44%) · 스크립트 아래. 하단 고정 컨트롤 = ▶ · 진행 슬라이더 · 속도 · 자막 칩(베트남어 고정/독음/한국어).
+/// 좁은 칸·폰: 컷 위(약 44%) · 스크립트 아래. 하단 고정 컨트롤 = ▶ · 진행 슬라이더 · 속도 · 자막 칩(우즈베크어 고정/독음/한국어).
 /// 컷 전환 400ms 페이드. 장면 그림은 아직 없음(장면 카드로 대신) — 들어오면 [SceneCut] 에 URL 을 붙인다.
 /// 음성·독음은 방언별(AppPrefs.dialect) — 위 「남부 | 북부」 버튼으로 바꾸면 그 방언 mp3 로 읽는다.
 class EpisodePlayPane extends StatefulWidget {
@@ -220,7 +220,7 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        ToneText(text: l.viShow, lemmas: l.lemmas, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
+                        LemmaText(text: l.viShow, lemmas: l.lemmas, style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
                         if (showRead && l.read.isNotEmpty) Text(l.readText, style: const TextStyle(fontSize: 11.5, color: AppTheme.muted)),
                         if (showKo) Text(l.koText, style: const TextStyle(fontSize: 12.5, color: AppTheme.ink2, height: 1.35)),
                       ]),
@@ -309,7 +309,7 @@ class _Caption extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              ToneText(text: line.viShow, lemmas: line.lemmas, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
+              LemmaText(text: line.viShow, lemmas: line.lemmas, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppTheme.ink, height: 1.35)),
               if (showRead && line.read.isNotEmpty) Text(line.readText, style: const TextStyle(fontSize: 12.5, color: AppTheme.muted)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(line.koText, style: const TextStyle(fontSize: 13.5, color: AppTheme.ink2, height: 1.35))),
               // 문장 내용어 → 단어장(2026-11-04)
@@ -381,24 +381,6 @@ class _ControlBar extends StatelessWidget {
       chip('우즈베크어', true, null, fixed: true),
       chip('독음', showRead, onRead),
       chip('한국어', showKo, onKo),
-      const SizedBox(width: 8),
-      ValueListenableBuilder<bool>(
-        valueListenable: AppPrefs.showCum,
-        builder: (context, on, _) => InkWell(
-          key: const ValueKey('cum-words'),
-          borderRadius: BorderRadius.circular(999),
-          onTap: AppPrefs.toggleShowCum,
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-            decoration: BoxDecoration(
-              color: on ? const Color(0xFFFFF3C4) : AppTheme.paper,
-              borderRadius: BorderRadius.circular(999),
-              border: Border.all(color: on ? const Color(0xFFF5B800) : AppTheme.line, width: on ? 1.6 : 1),
-            ),
-            child: Text('누적 단어 포함', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: on ? AppTheme.ink : AppTheme.muted)),
-          ),
-        ),
-      ),
     ]);
     final speed = Row(mainAxisSize: MainAxisSize.min, children: [
       const Text('속도', style: TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppTheme.ink)),
@@ -420,7 +402,7 @@ class _ControlBar extends StatelessWidget {
   }
 }
 
-/// 장면 컷: ① 장면 그림(uk `/art/vi/scene`, A·B 한 쌍당 1컷 — 아직 없음) → ② 이 줄 단어의 그림(공용 그림 DB) → ③ 장면 카드.
+/// 장면 컷: ① 장면 그림(uk `/art/uz/scene`, A·B 한 쌍당 1컷 — 아직 없음) → ② 이 줄 단어의 그림(공용 그림 DB) → ③ 장면 카드.
 /// 둥근 틀, 컷 전환 400ms 페이드. `bubble` 이면 현재 대사를 그림 **아래 띠**(화자 이름표 + 한 줄)로 — 그림을 덮지 않는다(2026-11-04 사용자 지시).
 class SceneCut extends StatelessWidget {
   final Dialogue dialogue;

@@ -2,7 +2,7 @@ import '../../core/app_prefs.dart';
 import '../../services/dialogue_audio.dart';
 import '../../services/content_sync.dart' show AudioLine;
 
-/// 문장 내용어 하나 — 표면형(문장 속 철자)·기본형(소문자, 단어장 조회 키)·한글 독음. `tools/add_lemmas_vi.py` 가 채운다(2026-11-04).
+/// 문장 내용어 하나 — 표면형(문장 속 철자)·기본형(소문자, 단어장 조회 키)·한글 독음.
 class Lemma {
   final String surface, base, read;
   const Lemma(this.surface, this.base, this.read);
@@ -11,7 +11,7 @@ class Lemma {
 /// 다이얼로그 한 줄. sp = 화자(A = 학습자, B = 상대).
 /// read = 한글 독음(R1 기초회화). R2는 빈 문자열.
 /// 화면·음성에는 [viText]·[koText]·[readText](`{name}` → 학습자 이름)를 쓴다.
-/// 학습자가 여자면 여자판 줄(viF·koF·readF·lemmasF — `tools/make_female_vi.py`, 호칭 anh→chị·연애편 B 남자)을 먼저 쓴다(2026-11-04 사용자 결정).
+/// 학습자가 여자면 여자판 줄(viF·koF·readF·lemmasF)을 먼저 쓴다(2026-11-04 사용자 결정).
 class DialogueLine {
   final String sp;
   final String vi;
@@ -21,7 +21,7 @@ class DialogueLine {
   final String? viF, koF, readF;
   final List<Lemma>? lemmasF;
 
-  /// 문장 끝 어조사에 맞춘 이모지(`tools/add_emoji_vi.py`). 화면에만 쓴다 — 음성·단어 조회에는 [viText].
+  /// 문장 끝 어조사에 맞춘 이모지. 화면에만 쓴다 — 음성·단어 조회에는 [viText].
   final String? emojiM, emojiF;
 
   /// B 음성 성별(남자판·여자판). A 는 학습자 성별을 따른다.

@@ -1,6 +1,56 @@
 {
- "build": 2,
+ "build": 11,
  "pages": [
+  {
+   "page": "tv_01",
+   "tier": "free",
+   "title": "숫자 · 번호 좀 불러 주세요"
+  },
+  {
+   "page": "tv_02",
+   "tier": "free",
+   "title": "시간 읽기 · 시계방은 몇 시예요?"
+  },
+  {
+   "page": "tv_03",
+   "tier": "free",
+   "title": "요일 · 이번 주는 결혼식만 다섯 번"
+  },
+  {
+   "page": "tv_04",
+   "tier": "free",
+   "title": "돈 · 흥정을 거꾸로 했어요"
+  },
+  {
+   "page": "tv_05",
+   "tier": "free",
+   "title": "큰 숫자 · 저 백만장자예요!"
+  },
+  {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "sen과 siz · 고양이한테도 높임말?"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "호칭 · 아주머니 아니에요!"
+  },
+  {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "있다·없다 · 누가 있긴 있어요"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "-ga · -da · -dan · 초르수로? 초르수에? 초르수에서?"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "시제 · 기다렸어, 기다리고 있어, 기다릴게"
+  },
   {
    "page": "l1_sh_01",
    "tier": "free",
@@ -100,166 +150,6 @@
    "page": "l1_sh_20",
    "tier": "pro",
    "title": "내일이 시험이라고?"
-  },
-  {
-   "page": "sense/L1-talk",
-   "tier": "free",
-   "title": "L1 어순 익히기 (꾸미는 말은 뒤로)"
-  },
-  {
-   "page": "sense/L1-ref",
-   "tier": "free",
-   "title": "L1 어순 익히기 한눈에"
-  },
-  {
-   "page": "sense/L2-talk",
-   "tier": "free",
-   "title": "L2 호칭 익히기 (나·너는 관계로)"
-  },
-  {
-   "page": "sense/L2-ref",
-   "tier": "free",
-   "title": "L2 호칭 익히기 한눈에"
-  },
-  {
-   "page": "sense/L3-talk",
-   "tier": "free",
-   "title": "L3 종결사 익히기 (말끝에 기분을)"
-  },
-  {
-   "page": "sense/L3-ref",
-   "tier": "free",
-   "title": "L3 종결사 익히기 한눈에"
-  },
-  {
-   "page": "sense/L4-talk",
-   "tier": "free",
-   "title": "L4 부정어와 의문사 (không · chưa · đâu · gì · ai · mấy)"
-  },
-  {
-   "page": "sense/L4-ref",
-   "tier": "free",
-   "title": "L4 아니라고, 묻기 한눈에"
-  },
-  {
-   "page": "sense/L5-talk",
-   "tier": "free",
-   "title": "L5 부탁하고 권하기 (cho · giùm · đi · được hông)"
-  },
-  {
-   "page": "sense/L5-ref",
-   "tier": "free",
-   "title": "L5 부탁하고 권하기 한눈에"
-  },
-  {
-   "page": "sense/L6-talk",
-   "tier": "pro",
-   "title": "L6 당하고 받기 (bị · được · xong)"
-  },
-  {
-   "page": "sense/L6-ref",
-   "tier": "pro",
-   "title": "L6 당하고 받기 한눈에"
-  },
-  {
-   "page": "sense/L7-talk",
-   "tier": "pro",
-   "title": "L7 때 말하기 (đang·đã·sẽ·rồi·chưa)"
-  },
-  {
-   "page": "sense/L7-ref",
-   "tier": "pro",
-   "title": "L7 때 말하기 한눈에"
-  },
-  {
-   "page": "sense/L8-talk",
-   "tier": "pro",
-   "title": "L8 이유와 조건 (vì … nên · nếu … thì · mà)"
-  },
-  {
-   "page": "sense/L8-ref",
-   "tier": "pro",
-   "title": "L8 이유와 조건 한눈에"
-  },
-  {
-   "page": "sense/L9-talk",
-   "tier": "pro",
-   "title": "L9 비교와 정도 (quá · hơn · nhất · hơi)"
-  },
-  {
-   "page": "sense/L9-ref",
-   "tier": "pro",
-   "title": "L9 비교와 정도 한눈에"
-  },
-  {
-   "page": "sense/L10-talk",
-   "tier": "pro",
-   "title": "L10 세는 말 익히기 (ly·ổ·tờ·con)"
-  },
-  {
-   "page": "sense/L10-ref",
-   "tier": "pro",
-   "title": "L10 세는 말 익히기 한눈에"
-  },
-  {
-   "page": "l0/day1",
-   "tier": "free",
-   "title": "자주 쓰는 문장 1일차"
-  },
-  {
-   "page": "l0/day2",
-   "tier": "free",
-   "title": "자주 쓰는 문장 2일차"
-  },
-  {
-   "page": "l0/day3",
-   "tier": "free",
-   "title": "자주 쓰는 문장 3일차"
-  },
-  {
-   "page": "l0/day4",
-   "tier": "free",
-   "title": "자주 쓰는 문장 4일차"
-  },
-  {
-   "page": "l0/day5",
-   "tier": "free",
-   "title": "자주 쓰는 문장 5일차"
-  },
-  {
-   "page": "l0/day6",
-   "tier": "free",
-   "title": "자주 쓰는 문장 6일차"
-  },
-  {
-   "page": "l0/day7",
-   "tier": "free",
-   "title": "자주 쓰는 문장 7일차"
-  },
-  {
-   "page": "l0/day8",
-   "tier": "free",
-   "title": "자주 쓰는 문장 8일차"
-  },
-  {
-   "page": "l0/day9",
-   "tier": "free",
-   "title": "자주 쓰는 문장 9일차"
-  },
-  {
-   "page": "l0/day10",
-   "tier": "free",
-   "title": "자주 쓰는 문장 10일차"
-  },
-  {
-   "page": "l0/day11",
-   "tier": "free",
-   "title": "자주 쓰는 문장 11일차"
-  },
-  {
-   "page": "l0/day12",
-   "tier": "free",
-   "title": "자주 쓰는 문장 12일차"
   }
  ]
 }

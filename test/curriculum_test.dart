@@ -125,7 +125,7 @@ void main() {
   });
 
   test('앱 안 단계 JSON 이 앱 편 id 와 맞는다', () {
-    final p = CurriculumConfig.parse(File('assets/data/curriculum_vi.json').readAsStringSync())!;
+    final p = CurriculumConfig.parse(File('assets/data/curriculum_uz.json').readAsStringSync())!;
     final south = File('assets/data/dialogues/south/index.json').readAsStringSync();
     for (final id in p.$2.firstWhere((s) => s.n == 1).dialogueIds) {
       expect(south.contains('/$id.json'), isTrue, reason: id);

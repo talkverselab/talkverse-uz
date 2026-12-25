@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCK = ROOT / 'data/review/turn_lock_vi.json'
+LOCK = ROOT / 'data/review/turn_lock.json'
 
 
 def current():

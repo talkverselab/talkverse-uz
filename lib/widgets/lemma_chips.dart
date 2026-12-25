@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
-import '../core/app_prefs.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
@@ -107,8 +106,6 @@ Future<void> showWordSheet(BuildContext context, WordArt w) => showModalBottomSh
               ),
             ]),
             if (w.ko.isNotEmpty) Text(w.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 16, color: AppTheme.ink2, fontWeight: FontWeight.w700)),
-            const SizedBox(height: 6),
-            Text(AppPrefs.label, style: const TextStyle(fontSize: 11, color: AppTheme.muted)),
           ]),
         ),
       ),

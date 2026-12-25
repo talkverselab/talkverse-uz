@@ -1,5 +1,4 @@
 import '../account/locks.dart';
-import '../core/scope.dart';
 import '../services/achievements.dart';
 import 'dart:async';
 
@@ -17,20 +16,6 @@ import '../services/dialogue_audio.dart';
 import '../services/speak_match.dart';
 import '../services/stt_service.dart';
 import 'dialogue_home_screen.dart' show domainEmoji, domainLabel;
-
-/// 학습한 회화가 없을 때의 예시 10문장 — 자주 쓰는 문장(L0)에서 고른, 남부·북부가 같은 말.
-const _samples = [
-  SpeakLine(1, 'Anh tên là gì?', '안 뗀 라 이?', '이름이 뭐예요?'),
-  SpeakLine(2, 'Anh muốn ăn gì?', '안 무온 안 이?', '뭐 먹고 싶어요?'),
-  SpeakLine(3, 'Nhà vệ sinh ở đâu?', '냐 베 씬 어 더우?', '화장실 어디예요?'),
-  SpeakLine(4, 'Cái này ăn được không?', '까이 나이 안 득 콩?', '이거 먹어도 돼요?'),
-  SpeakLine(5, 'Cho em thêm chút nữa.', '쪼 엠 템 쭛 느어.', '조금만 더 주세요.'),
-  SpeakLine(6, 'Có ai ở nhà không?', '꼬 아이 어 냐 콩?', '집에 사람 있어요?'),
-  SpeakLine(7, 'Nói chậm chút được không?', '노이 쩜 쭛 득 콩?', '좀 천천히 말해 줄래요?'),
-  SpeakLine(8, 'Em là người nước ngoài.', '엠 라 응어이 느억 응오아이.', '저는 외국 사람이에요.'),
-  SpeakLine(9, 'Em không biết nói tiếng Việt.', '엠 콩 비엣 노이 띠엥 비엣.', '저 베트남어 못 해요.'),
-  SpeakLine(10, 'Anh nói tiếng Anh được không?', '안 노이 띠엥 안 득 콩?', '영어 하실 수 있어요?'),
-];
 
 /// 단계별 제한 시간(초).
 const _stageSeconds = {1: 10, 2: 5, 3: 3};
@@ -76,7 +61,7 @@ class SpeakMedals {
 }
 
 /// 문장 말하기 — 한국어앱의 같은 화면을 옮김(2026-12-02 사용자 지시).
-/// 한국어 뜻을 보고 베트남어로 말한다. 세트 = 내가 학습한 회화(끝까지 들은 편 + 마지막으로 연 편)마다 하나.
+/// 한국어 뜻을 보고 우즈베크어로 말한다. 세트 = 내가 학습한 회화(끝까지 들은 편 + 마지막으로 연 편)마다 하나.
 class SpeakingPracticeScreen extends StatefulWidget {
   /// 회화를 막 끝내고 들어왔을 때 그 편(`저장소키:id`)을 맨 위에 둔다.
   final String? focus;
@@ -189,16 +174,6 @@ class _SpeakingPracticeScreenState extends State<SpeakingPracticeScreen> {
                     padding: EdgeInsets.symmetric(vertical: 16),
                     child: Text('아직 학습한 회화가 없습니다. 회화를 끝까지 들으면 여기에 그 회화의 세트가 생깁니다.',
                         textAlign: TextAlign.center, style: TextStyle(color: AppTheme.muted, height: 1.5)),
-                  ),
-                  if (Scope.shows('l0')) // 예시 10문장은 베트남어 문장이라 숨김
-                  _tile(
-                    key: const ValueKey('speak-sample'),
-                    emoji: '🎙',
-                    title: '예시 10문장',
-                    sub: '회화를 학습하기 전 미리 해 보기',
-                    trailing: const Icon(Icons.mic, color: AppTheme.accent),
-                    tint: true,
-                    onTap: () => _open(SpeakingTestScreen.lines(title: '예시 10문장', keyId: 'sample', lines: _samples, stage: _stage)),
                   ),
                 ],
                 for (final e in _items)
@@ -409,7 +384,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       _pass = pass;
       _phase = _Phase.judged;
     });
-    _delay = Timer(const Duration(seconds: 3), _next); // 판정 문구와 베트남어 문장을 3초 보여 준다
+    _delay = Timer(const Duration(seconds: 3), _next); // 판정 문구와 우즈베크어 문장을 3초 보여 준다
   }
 
   /// 건너뛰기 — 이 문장은 틀린 것으로 적고 바로 다음 문장으로.
@@ -499,7 +474,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         Text('${_i + 1} / ${_lines.length}', style: const TextStyle(fontWeight: FontWeight.w800, color: AppTheme.muted)),
         const SizedBox(height: 24),
-        // 말하는 동안에는 한국어 뜻만 — 베트남어 문장은 판정 문구가 뜨는 3초 동안만 보인다(사용자 2026-12-02).
+        // 말하는 동안에는 한국어 뜻만 — 우즈베크어 문장은 판정 문구가 뜨는 3초 동안만 보인다(사용자 2026-12-02).
         Text(l.ko, textAlign: TextAlign.center, style: const TextStyle(fontSize: 24, height: 1.4, fontWeight: FontWeight.w800, color: AppTheme.ink)),
         const SizedBox(height: 14),
         if (judged) ...[

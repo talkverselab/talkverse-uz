@@ -10,8 +10,8 @@ import '../services/dialogue_audio.dart';
 import '../widgets/dream_sky.dart';
 
 /// 다이얼로그 1개를 플래시카드로 연습.
-/// 앞=한국어(뜻) → 탭 플립 → 뒤=베트남어 + 한글 독음(+발음).
-/// "한글을 보고 베트남어를 말할 수 있나" 산출형 연습.
+/// 앞=한국어(뜻) → 탭 플립 → 뒤=우즈베크어 + 한글 독음(+발음).
+/// "한글을 보고 우즈베크어를 말할 수 있나" 산출형 연습.
 class DialogueFlashcardScreen extends StatefulWidget {
   final Dialogue dialogue;
   /// 있으면 아래에 「다음: 문장 말하기」 버튼을 둔다(회화 → 플래시카드 → 말하기 차례).

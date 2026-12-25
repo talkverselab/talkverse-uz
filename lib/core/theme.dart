@@ -21,13 +21,13 @@ class AppTheme {
     colors: [Color(0xFF00B3FF), Color(0xFF635BFF)], // 강조선: 하늘색 → 인디고
   );
 
-  /// 베트남어 카드색 — talkverse.uk 언어 카드의 `--c`(언어 배지 한 곳에만).
+  /// 언어 카드색 — talkverse.uk 언어 카드의 `--c`(언어 배지 한 곳에만).
   static const langVi = Color(0xFF2FB37F);
 
   // ── 파스텔 (아이콘 타일·하이라이트) — 사이트 메시 색을 옅게 ──
   static const sky = Color(0xFFD6F4FF); // 하늘 #8fe3ff
   static const blue = Color(0xFFDCE8FF);
-  static const green = Color(0xFFD5F2E6); // 베트남어 카드색 계열
+  static const green = Color(0xFFD5F2E6); // 언어 카드색 계열
   static const green2 = Color(0xFFE4F7EE);
   static const orange = Color(0xFFFFE9CC); // 복숭아 #ffd39b
   static const orange2 = Color(0xFFFFD39B);
@@ -40,7 +40,7 @@ class AppTheme {
   static const rLg = 14.0;
   static const rXl = 18.0;
 
-  /// 제목·본문 = Be Vietnam Pro(베트남어 전용 설계, 2026-11-02). 한국어는 폴백(Noto)이 처리.
+  /// 제목·본문 = Inter. 한국어는 폴백(Noto)이 처리.
   static String get fontFamily => fontName('Inter');
 
   /// 모노 강조(키커·카운트·칩) = Source Code Pro.

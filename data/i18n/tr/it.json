@@ -597,7 +597,12 @@
 "단어 · 플래시카드": "Parole · Flashcard",
 "토크버스 필수 회화": "Dialoghi essenziali Talkverse",
 "★ 필수": "★ Essenziale",
-"회화 L1 30편 전부(무료는 20편)": "Tutti i 30 dialoghi di L1 (20 gratuiti)"
+"회화 L1 30편 전부(무료는 20편)": "Tutti i 30 dialoghi di L1 (20 gratuiti)",
+"(앱에 없는 편)": "(Episodio non presente nell'app)",
+"사마르칸트행 기차표 사기": "Comprare un biglietto del treno per Samarcanda",
+"나브루즈(봄 명절) 인사 배우기": "Imparare gli auguri di Navruz (festa di primavera)",
+"아틀라스 원단으로 옷 맞추기": "Farsi confezionare un abito in seta atlas",
+"플로프 먹는 법 배우기": "Imparare a mangiare il plov"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -721,6 +726,7 @@
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Progressi al {0}%! Hai detto più frasi dell'ultima volta.",
 "🔥 {0}일 연속": "🔥 {0} giorni di fila",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Lo fai ogni giorno da {0} giorni. Fantastico!",
-"그림 {0}장 · 약 {1}MB": "{0} immagini · circa {1} MB"
+"그림 {0}장 · 약 {1}MB": "{0} immagini · circa {1} MB",
+"{0}편 · 들은 편 {1}": "{0} episodi · {1} ascoltati"
 }
 }

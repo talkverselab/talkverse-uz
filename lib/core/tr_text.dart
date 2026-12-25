@@ -5,7 +5,7 @@ import 'ui_lang.dart';
 export 'ui_lang.dart';
 
 /// 화면 언어를 따라가는 Text — material 의 Text 를 가리고 쓴다(`hide Text`).
-/// 한국어 문장은 [UiLang.tr] 로 옮기고, 그 밖의 글자(베트남어 등)는 그대로 둔다.
+/// 한국어 문장은 [UiLang.tr] 로 옮기고, 그 밖의 글자(우즈베크어 등)는 그대로 둔다.
 class Text extends m.StatelessWidget {
   const Text(
     String this.data, {

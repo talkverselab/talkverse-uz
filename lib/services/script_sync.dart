@@ -8,7 +8,7 @@ import 'package:path_provider/path_provider.dart';
 
 import '../core/embed_env.dart';
 
-/// 원고 덮어쓰기(일본어앱 2026-11-17 구현을 베트남어판으로, 2026-11-18 사용자 지시 「다이얼로그까지 모두 DB에서 끌어오는게 가장 중요」).
+/// 원고 덮어쓰기(일본어앱 2026-11-17 구현에서 옮김, 2026-11-18 사용자 지시 「다이얼로그까지 모두 DB에서 끌어오는게 가장 중요」).
 ///
 /// 앱 안 원고(`assets/data/…`)가 바탕이고, 서버에 그보다 새 판이 있으면 바뀐 파일만 받아 기기에 두고 그것을 먼저 읽는다.
 /// - 서버: `GET <root>/index.json` → `{"rev": 7, "files": {"dialogues/south/R1/friends/r1_cafe_s1.json": "<sha1 앞 12자리>", …}}`,
@@ -173,7 +173,7 @@ class ScriptSync {
     final client = HttpClient()..connectionTimeout = const Duration(seconds: 8);
     try {
       final req = await client.getUrl(Uri.parse(url));
-      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-vi/0.1');
+      req.headers.set(HttpHeaders.userAgentHeader, 'talkverse-uz/0.1');
       final res = await req.close().timeout(const Duration(seconds: 12));
       if (res.statusCode != 200) return null;
       return await res.transform(utf8.decoder).join();

@@ -4,21 +4,10 @@ import 'tr_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'embed_env.dart';
 
-/// 방언 — 모든 화면은 공통, 콘텐츠(DB)만 이 값으로 북/남 열을 골라 참조한다.
-enum Dialect { south, north }
-
-/// 앱 전역 설정(방언·한글독음 표시). shared_preferences로 영속.
+/// 앱 전역 설정(한글독음 표시·이어 읽기·학습자). shared_preferences로 영속.
 class AppPrefs {
   AppPrefs._();
 
-  static Dialect dialect = Dialect.south; // 기본 남부
-
-  /// 방언 변경 알림 — 화면 위 [DialectToggle] 로 언제든 바꾸면 듣고 있는 화면이 다시 그린다.
-  static final ValueNotifier<Dialect> dialectNotifier =
-      ValueNotifier<Dialect>(Dialect.south);
-  static bool dialectChosen = false;
-
-  static final _key = pk('dialect');
   // 2026-11-07 기본값을 미표시로 바꾸면서 키도 새로 뒀다(옛 저장값 true 를 끌고 오지 않게)
   static final _readKey = pk('show_ko_reading_v2');
 
@@ -39,42 +28,14 @@ class AppPrefs {
     await p.setBool(_readKey, showRead.value);
   }
 
-  /// 회화에서 「누적 단어 포함」 — 앞 단계에서 이미 배웠다고 치는 낱말(절벽 낱말)에도 노란 줄을 긋고 누르면 단어 창을 띄운다.
-  /// 자주 쓰는 문장(L0)을 건너뛰고 회화부터 보는 사람을 위한 것(사용자 2026-12-02).
-  static final _cumKey = pk('show_cum_words');
-  static final ValueNotifier<bool> showCum = ValueNotifier<bool>(false);
-  static Future<void> toggleShowCum() async {
-    showCum.value = !showCum.value;
-    (await SharedPreferences.getInstance()).setBool(_cumKey, showCum.value);
-  }
-
   /// 앱 시작 시 1회 로드 (main에서 runApp 전에 호출).
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
     showRead.value = p.getBool(_readKey) ?? false;
-    showCum.value = p.getBool(_cumKey) ?? false;
-    final v = p.getString(_key);
-    if (v == 'north') {
-      dialect = Dialect.north;
-      dialectChosen = true;
-    } else if (v == 'south') {
-      dialect = Dialect.south;
-      dialectChosen = true;
-    }
-    dialectNotifier.value = dialect;
     lastEpisode.value = p.getString(_lastKey);
     learnerName.value = p.getString(_nameKey) ?? '';
     learnerGender.value = p.getString(_genderKey) ?? 'male';
     doneEpisodes.value = {...?p.getStringList(_doneKey)};
-    selfAddr.value = p.getString(_addrKey) ?? '';
-  }
-
-  static Future<void> setDialect(Dialect d) async {
-    dialect = d;
-    dialectChosen = true;
-    dialectNotifier.value = d;
-    final p = await SharedPreferences.getInstance();
-    await p.setString(_key, d == Dialect.north ? 'north' : 'south');
   }
 
   // 마지막으로 연 편(회화) — 홈 「이어서 읽기」용. 값 = '<저장소키>:<id>'
@@ -98,18 +59,6 @@ class AppPrefs {
     final p = await SharedPreferences.getInstance();
     await p.setStringList(_doneKey, doneEpisodes.value.toList());
     Achieve.touch();
-  }
-
-  // 자기 호칭(2026-11-25 사용자 지시 「호칭이 중요하므로 자기 호칭을 미리 정하게 해서 다른 DB로」 「em anh chi 그리고 하나 더, 4개만」).
-  // '' = 아직 안 정함(그동안은 em 판). 자주 쓰는 문장 DB 가 호칭별로 따로 있다(assets/data/sentences/addr/vi_l0_<키>.json).
-  static const selfAddrs = ['em', 'anh', 'chi', 'toi'];
-  static const _addrKey = 'self_addr';
-  static final ValueNotifier<String> selfAddr = ValueNotifier<String>('');
-  static String get addr => selfAddrs.contains(selfAddr.value) ? selfAddr.value : 'em';
-  static Future<void> setSelfAddr(String k) async {
-    if (!selfAddrs.contains(k)) return;
-    selfAddr.value = k;
-    await (await SharedPreferences.getInstance()).setString(_addrKey, k);
   }
 
   // 학습자 이름·성별(2026-11-04, 일본어앱 전달 사용자 지시) — 회화 `{name}` 자리에 들어가고, 성별이 여자면 여자판 장면 컷(`<편id>_f`)을 먼저 쓴다.
@@ -160,10 +109,6 @@ class AppPrefs {
     return 'lmnr'.contains(ch);
   }
 
-  static bool get isSouth => dialect == Dialect.south;
-
-  /// 'south' | 'north' — 콘텐츠 region 필드와 비교용.
-  static String get regionKey => isSouth ? 'south' : 'north';
-
-  static String get label => isSouth ? '남부' : '북부';
+  /// 회화·음성 폴더 이름. 깔린 앱과 서버가 쓰는 자리 이름이라 그대로 둔다(우즈베크어는 방언 구분 없음).
+  static const regionKey = 'south';
 }

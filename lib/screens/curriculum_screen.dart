@@ -43,7 +43,7 @@ CurLevel _levelOf(String? code) => curLevels.firstWhere((l) => l.code == code, o
 /// 편 id = 새 회화는 편 id(r1_cafe_s1), 챗 대화는 r2_<번호>. lineId = `<편id>#<턴번호>`(일본어 기준 §10).
 String dialogueIdOf(DialogueRepository r, Dialogue d) => d.key ?? '${r.key}_${d.id}';
 int turnOf(DialogueLine l, int i) => l.num > 0 ? l.num : i + 1;
-DialogueRepository repoOfDialogueId(String did) => did.startsWith('r2_') ? DialogueRepository.r2 : DialogueRepository.fresh;
+DialogueRepository repoOfDialogueId(String did) => DialogueRepository.fresh;
 
 // ───────────────────────── 문제 ─────────────────────────
 
@@ -117,14 +117,12 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   void initState() {
     super.initState();
     st.changed.addListener(_rebuild);
-    AppPrefs.dialectNotifier.addListener(_reload);
     _init();
   }
 
   @override
   void dispose() {
     st.changed.removeListener(_rebuild);
-    AppPrefs.dialectNotifier.removeListener(_reload);
     super.dispose();
   }
 
@@ -147,7 +145,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
     final l = lv;
     Future<List<Dialogue>> load(DialogueRepository r) => r.load().catchError((_) => <Dialogue>[]);
     if (l.ids == null) {
-      final r = l.code == '2' ? DialogueRepository.r2 : DialogueRepository.fresh;
+      final r = DialogueRepository.fresh;
       for (final d in await load(r)) {
         if (Locks.episode(r, d)) continue;
         all.add(d);
@@ -155,7 +153,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       }
     } else {
       final byId = <String, (DialogueRepository, Dialogue)>{};
-      for (final r in [DialogueRepository.fresh, DialogueRepository.r2]) {
+      for (final r in [DialogueRepository.fresh]) {
         for (final d in await load(r)) {
           byId[dialogueIdOf(r, d)] = (r, d);
         }
@@ -435,7 +433,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(d?.title ?? '(이 방언에 없는 편)', style: const TextStyle(color: AppTheme.ink, fontWeight: FontWeight.w700)),
+                    Text(d?.title ?? '(앱에 없는 편)', style: const TextStyle(color: AppTheme.ink, fontWeight: FontWeight.w700)),
                     if (d != null) Text('${d.topic} · ${d.lines.length}줄', style: const TextStyle(color: AppTheme.muted, fontSize: 12)),
                   ]),
                 ),

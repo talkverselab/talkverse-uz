@@ -1,16 +1,10 @@
-import '../core/scope.dart';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/app_prefs.dart';
 import '../core/embed_env.dart';
-import '../data/repositories/alphabet_repository.dart';
 import '../data/repositories/dialogue_repository.dart';
-import '../screens/keyboard_practice_screen.dart';
-import '../screens/l0_course_screen.dart';
-import '../screens/sense_course_screen.dart';
-import '../screens/word_freq_screen.dart' show cliffUnitCount;
 
 /// 한 갈래의 달성률 — 한 것 / 전체.
 class AchArea {
@@ -47,8 +41,7 @@ class AchSnapshot {
 }
 
 /// 달성률과 배지(사용자 2026-12-03 「많은 부분에 달성률」 「배지를 한 20개」).
-/// 기록은 저마다의 저장소(L0·회화·말하기·키보드·성조·언어감각)를 그대로 읽고,
-/// 저장소가 없던 곳(글자와 발음·절벽 단어 묶음)은 여기 [mark] 로 적는다.
+/// 기록은 저마다의 저장소(회화·말하기)를 그대로 읽는다.
 class Achieve {
   Achieve._();
 
@@ -110,20 +103,6 @@ class Achieve {
 
   static Future<AchSnapshot> snapshot({DateTime? now}) async {
     final p = await SharedPreferences.getInstance();
-    final south = AppPrefs.isSouth;
-
-    // 글자와 발음 — 들어 본 칸
-    final units = await _safe(() async => (await AlphabetRepository.instance.sounds()).$2, const []);
-    final alphaAll = {for (final u in units) if (!(south && u.key == 't_nga')) u.key as String};
-    final alphaSeen = (await marks('alpha')).intersection(alphaAll);
-    final step1 = {for (final u in units) if (u.step == 1) u.key as String};
-
-    // L0 — 본 날, 말할 수 있는 문장
-    final l0 = await _safe(() => L0Data.load(), const <L0Item>[]);
-    final l0Days = l0.isEmpty ? 12 : L0Data.dayCount(l0);
-    final l0Done = (await L0Progress.days()).length.clamp(0, l0Days);
-    final l0Known = (await L0Progress.known()).length.clamp(0, l0.isEmpty ? 235 : l0.length);
-
     // 회화 — 끝까지 본 편(레벨별)
     final done = AppPrefs.doneEpisodes.value;
     final byLv = <String, List<bool>>{};
@@ -142,48 +121,15 @@ class Achieve {
     // 문장 말하기 — 80% 이상으로 받은 메달 수(묶음 × 단계)
     final medals = p.getKeys().where((k) => k.startsWith(pk('speak_rate_')) && (p.getInt(k) ?? -1) >= 80).length;
 
-    // 언어감각
-    // 언어감각 — 회마다 세 번 읽어야 100%
-    final senseIds = await _safe(() async => [for (final x in SenseCourse.flat(await SenseCourse.load())) if (x.$2['kind'] != 'ref' && x.$2['open'] == null) x.$2['id'] as String], const <String>[]);
-    final reads = await _safe(() => SenseCourse.reads(), <String, int>{});
-    final sense = senseIds.length * SenseCourse.readsToFinish;
-    final senseDone = senseIds.fold<int>(0, (s, id) => s + (reads[id] ?? 0).clamp(0, SenseCourse.readsToFinish));
-    final senseOnce = senseIds.where((id) => (reads[id] ?? 0) >= 1).length;
-
-    // 키보드
-    final kb = await _safe(() async => (await KeyboardData.load()).length, 0);
-    final kbDone = (await KeyboardProgress.done()).length.clamp(0, kb == 0 ? 9999 : kb);
-
-    // 절벽 단어 — 플래시카드를 끝낸 묶음
-    final cliffUnits = (await marks('cliff_unit')).length;
-    final cliffAll = await _safe(() => cliffUnitCount(), 145); // 단계·분야별 묶음 수
-
     final days = {...?p.getStringList(_kDays)};
     final streak = streakOf(days, now ?? DateTime.now());
 
     final areas = [
-      AchArea('alpha', '🔤', '글자와 발음', alphaSeen.length, alphaAll.length, '칸'),
-      AchArea('keyboard', '⌨️', '키보드 연습', kbDone, kb, '묶음'),
-      AchArea('sense', '🧠', '언어감각 익히기(3번씩)', senseDone, sense, '번'),
-      AchArea('l0', '🗣️', 'L0 자주 쓰는 문장', l0Done, l0Days, '일'),
       for (final lv in ['L1', 'L2', 'L3', 'L4'])
         if (tt(lv) > 0) AchArea('dlg_$lv', '💬', '$lv 회화', dn(lv), tt(lv), '편'),
-      AchArea('cliff', '⛰️', '절벽 단어', cliffUnits.clamp(0, cliffAll), cliffAll, '묶음'),
     ];
-    areas.removeWhere((a) => !Scope.shows(a.key));
     bool has(String k) => areas.any((a) => a.key == k && a.complete);
     final badges = [
-      AchBadge('alpha1', '🔡', '낯선 글자 7개', '글자와 발음 1단계를 모두 듣기', step1.isNotEmpty && alphaSeen.containsAll(step1)),
-      AchBadge('alpha', '🔤', '글자 박사', '글자와 발음을 모두 듣기', has('alpha')),
-      AchBadge('kb1', '⌨️', '첫 타자', '키보드 연습 한 묶음 끝내기', kbDone >= 1),
-      AchBadge('kb', '🖋️', '타자 완주', '키보드 연습을 모두 끝내기', has('keyboard')),
-      AchBadge('sense1', '🧠', '감각의 시작', '언어감각 한 회 읽기', senseDone >= 1),
-      AchBadge('sense1x', '📖', '언어감각 한 바퀴', '언어감각을 한 번씩 모두 읽기', senseIds.isNotEmpty && senseOnce >= senseIds.length),
-      AchBadge('sense', '🎓', '언어감각 완주', '언어감각을 세 번씩 모두 읽기', has('sense')),
-      AchBadge('l0d1', '🌱', 'L0 첫날', 'L0 첫날 문장 보기', l0Done >= 1),
-      AchBadge('l0half', '🌿', 'L0 절반', 'L0 묶음을 절반 보기', l0Done * 2 >= l0Days),
-      AchBadge('l0', '🌳', 'L0 완주', 'L0 문장을 끝까지 보기', has('l0')),
-      AchBadge('l0k100', '💯', '문장 100개', '말할 수 있는 L0 문장 100개', l0Known >= 100),
       AchBadge('dlg1', '💬', '첫 회화', '회화 한 편 끝까지 보기', dlgDone >= 1),
       AchBadge('dlg10', '🗨️', '회화 10편', '회화 10편 끝까지 보기', dlgDone >= 10),
       AchBadge('dlg50', '📚', '회화 50편', '회화 50편 끝까지 보기', dlgDone >= 50),
@@ -192,15 +138,11 @@ class Achieve {
       AchBadge('speak1', '🎉', '첫 말하기 메달', '문장 말하기에서 80% 넘기기', medals >= 1),
       AchBadge('speak10', '🏅', '말하기 메달 10개', '문장 말하기 메달 10개 모으기', medals >= 10),
       AchBadge('speak30', '🎖️', '말하기 메달 30개', '문장 말하기 메달 30개 모으기', medals >= 30),
-      AchBadge('cliff1', '⛰️', '첫 낱말 묶음', '절벽 단어 플래시카드 한 묶음 끝내기', cliffUnits >= 1),
-      AchBadge('cliff6', '🏔️', '낱말 수집가', '절벽 단어 6묶음 끝내기', cliffUnits >= 6),
-      AchBadge('cliff26', '🗻', '낱말 부자', '절벽 단어 26묶음 끝내기', cliffUnits >= 26),
       AchBadge('streak3', '✨', '3일 연속', '3일 이어서 공부하기', streak >= 3),
       AchBadge('streak7', '🔥', '7일 연속', '7일 이어서 공부하기', streak >= 7),
       AchBadge('streak30', '🌟', '30일 연속', '30일 이어서 공부하기', streak >= 30),
       AchBadge('all', '👑', '우즈베크어 유니버스', '모든 갈래를 100% 채우기', areas.every((a) => a.complete)),
     ];
-    badges.removeWhere((b) => !Scope.badgeShows(b.id));
     // 지금 들어 있는 회화로는 딸 수 없는 배지는 숨긴다(uk 리뷰 12-08 — 회화 20편인데 「회화 50편」). 편이 늘면 저절로 보인다.
     const dlgNeed = {'dlg10': 10, 'dlg50': 50}, speakNeed = {'speak10': 10, 'speak30': 30};
     badges.removeWhere((b) => (dlgNeed[b.id] ?? 0) > dlgAll || (speakNeed[b.id] ?? 0) > dlgAll * 3);

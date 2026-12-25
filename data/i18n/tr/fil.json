@@ -597,7 +597,12 @@
 "단어 · 플래시카드": "Mga salita · Flashcard",
 "토크버스 필수 회화": "Mga Mahahalagang Usapan ng Talkverse",
 "★ 필수": "★ Mahalaga",
-"회화 L1 30편 전부(무료는 20편)": "Lahat ng 30 diyalogo sa L1 (20 libre)"
+"회화 L1 30편 전부(무료는 20편)": "Lahat ng 30 diyalogo sa L1 (20 libre)",
+"(앱에 없는 편)": "(Wala sa app ang episode na ito)",
+"사마르칸트행 기차표 사기": "Pagbili ng tiket ng tren papuntang Samarkand",
+"나브루즈(봄 명절) 인사 배우기": "Pag-aaral ng mga pagbati sa Navruz (pista ng tagsibol)",
+"아틀라스 원단으로 옷 맞추기": "Pagpapatahi ng damit mula sa telang seda na atlas",
+"플로프 먹는 법 배우기": "Pag-aaral kung paano kumain ng plov"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -721,6 +726,7 @@
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Naabot ang {0}% progreso! Mas marami kang nasabi kaysa noong nakaraan.",
 "🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Ika-{0} araw mo nang araw-araw na nag-aaral. Ang galing!",
-"그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB"
+"그림 {0}장 · 약 {1}MB": "{0} larawan · mga {1}MB",
+"{0}편 · 들은 편 {1}": "{0} episode · {1} napakinggan"
 }
 }

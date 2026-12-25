@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -8,62 +6,24 @@ import '../core/speech_service.dart';
 import '../core/theme.dart';
 import '../data/models/dialogue.dart';
 import '../services/art_service.dart';
-import '../services/script_sync.dart';
 
 /// 회화 앞의 「새 단어」 — 이 편에 나오는 새 낱말을 한 칸씩 보여 주고 소리를 자동으로 들려준다(사용자 지시 2026-12-02
 /// 「모든 회화전에 회화에 나오는 새단어들은 한칸씩 보여주고 음성도 자동으로 나오게 … 음성은 끌 수 있음」).
-/// 새 낱말 = 편의 내용어 가운데 L0(자주 쓰는 문장으로 이미 배우는 1~120위)가 아닌 것. 뜻이 없는 낱말은 건너뛴다.
+/// 새 낱말 = 편 파일에 낱말 표시(lemmas)가 있고 그림 DB 에 뜻이 있는 것. 없으면 이 화면은 건너뛴다(지금 우즈베크어 편에는 낱말 표시가 없음).
 class EpisodeWordIntro extends StatefulWidget {
   final Dialogue dialogue;
   final VoidCallback onDone;
-  /// 회화가 아닌 곳(L0 문장 묶음)은 낱말을 직접 넘긴다.
-  final Future<List<WordArt>> Function()? words;
-  const EpisodeWordIntro({super.key, required this.dialogue, required this.onDone, this.words});
+  const EpisodeWordIntro({super.key, required this.dialogue, required this.onDone});
 
   static const _soundKey = 'word_intro_sound';
-  static const l0End = 120;
-  static Map<String, int>? _rank;
-
-  /// 절벽 낱말 순위(낱말 → 순위). 서버 원고가 새것이면 그것을 쓴다.
-  static Future<Map<String, int>> ranks() async {
-    if (_rank != null) return _rank!;
-    final m = <String, int>{};
-    try {
-      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
-      for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
-        m[(w['word'] as String).toLowerCase()] = w['rank'] as int;
-      }
-    } catch (_) {}
-    return _rank = m;
-  }
-
-  static Map<String, WordArt>? _cliff;
-
-  /// 절벽 낱말 전체(낱말 → 뜻·독음) — 회화의 「누적 단어 포함」이 쓴다.
-  static Future<Map<String, WordArt>> cliffWords() async {
-    if (_cliff != null) return _cliff!;
-    final m = <String, WordArt>{};
-    try {
-      final j = jsonDecode(await ScriptSync.instance.load('cliff/words_vi.json')) as Map<String, dynamic>;
-      for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
-        final ko = w['ko'] as String? ?? '';
-        if (ko.isEmpty || w['excluded'] == true) continue;
-        final k = (w['word'] as String).toLowerCase();
-        m[k] = WordArt(k, ko, w['reading'] as String? ?? '', null);
-      }
-    } catch (_) {}
-    return _cliff = m;
-  }
-
   /// 이 편의 새 낱말(나오는 차례, 겹침 없이).
   static Future<List<WordArt>> wordsOf(Dialogue d) async {
-    final rank = await ranks();
     final seen = <String>{};
     final out = <WordArt>[];
     for (final line in d.lines) {
       for (final l in line.lemmas) {
         final base = l.base.toLowerCase();
-        if (base.isEmpty || !seen.add(base) || (rank[base] ?? 99999) <= l0End) continue;
+        if (base.isEmpty || !seen.add(base)) continue;
         final w = await ArtService.instance.word(base);
         if (w == null || w.ko.isEmpty) continue;
         out.add(WordArt(base, w.ko, w.reading.isNotEmpty ? w.reading : l.read, w.url));
@@ -90,7 +50,7 @@ class _EpisodeWordIntroState extends State<EpisodeWordIntro> {
 
   Future<void> _load() async {
     final p = await SharedPreferences.getInstance();
-    final words = widget.words != null ? await widget.words!() : await EpisodeWordIntro.wordsOf(widget.dialogue);
+    final words = await EpisodeWordIntro.wordsOf(widget.dialogue);
     if (!mounted) return;
     if (words.isEmpty) {
       widget.onDone();

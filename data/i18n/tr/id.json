@@ -597,7 +597,12 @@
 "단어 · 플래시카드": "Kata · Kartu kilat",
 "토크버스 필수 회화": "Percakapan Wajib Talkverse",
 "★ 필수": "★ Wajib",
-"회화 L1 30편 전부(무료는 20편)": "Semua 30 dialog L1 (20 gratis)"
+"회화 L1 30편 전부(무료는 20편)": "Semua 30 dialog L1 (20 gratis)",
+"(앱에 없는 편)": "(Episode tidak ada di aplikasi)",
+"사마르칸트행 기차표 사기": "Membeli tiket kereta ke Samarkand",
+"나브루즈(봄 명절) 인사 배우기": "Belajar ucapan selamat Navruz (perayaan musim semi)",
+"아틀라스 원단으로 옷 맞추기": "Menjahitkan baju dari kain sutra atlas",
+"플로프 먹는 법 배우기": "Belajar cara makan plov"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -721,6 +726,7 @@
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Progres mencapai {0}%! Anda mengucapkan lebih banyak dari sebelumnya.",
 "🔥 {0}일 연속": "🔥 {0} hari beruntun",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Sudah {0} hari belajar setiap hari. Hebat!",
-"그림 {0}장 · 약 {1}MB": "{0} gambar · sekitar {1}MB"
+"그림 {0}장 · 약 {1}MB": "{0} gambar · sekitar {1}MB",
+"{0}편 · 들은 편 {1}": "{0} episode · {1} didengarkan"
 }
 }

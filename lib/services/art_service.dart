@@ -13,7 +13,7 @@ import '../core/embed_env.dart';
 ///
 /// - 목록 `GET https://auth.talkverse.uk/art/uz/manifest` (`?level=R1..R4`)
 ///   → `{base, items:[{id, rank, level, word, reading, ko, en, pos, concept, jp, key_1024, key_512}]}`
-/// - 그림 = `base + key`(512·1024 webp). 개념(en)이 겹치는 단어는 일본어 그림을 공유하고, 베트남 전용(음식·인물·장소)은 uk 세션이 새로 그려 같은 매니페스트에 추가.
+/// - 그림 = `base + key`(512·1024 webp). 개념(en)이 겹치는 단어는 일본어 그림을 공유하고, 우즈베크 전용(음식·인물·장소)은 uk 세션이 새로 그려 같은 매니페스트에 추가.
 /// - 회화 장면 컷(아직 없음): `GET …/art/uz/scene/manifest?episode=<편id>` → items[{episode, cut, key_1168, key_584}] — 들어오면 [sceneCut] 이 그대로 쓴다.
 /// 매니페스트는 하루 캐시. 실패해도 화면은 그림 없이 멀쩡해야 한다.
 class ArtService {
@@ -22,8 +22,8 @@ class ArtService {
 
   static const manifestUrl = 'https://auth.talkverse.uk/art/uz/manifest';
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/uz/scene/manifest';
-  static final _prefKey = pk('art_manifest_vi_v1');
-  static final _prefAt = pk('art_manifest_vi_at');
+  static final _prefKey = pk('art_manifest_v1');
+  static final _prefAt = pk('art_manifest_at');
   static const _ttl = Duration(hours: 24);
 
   String _base = '';
@@ -46,14 +46,13 @@ class ArtService {
   }
 
   /// 문장 안의 단어(띄어쓰기 단위, 구두점 제거) 중 그림이 있는 것 — 빈도 순위가 낮은(= 더 구체적인) 단어를 고른다.
-  /// 예: "Cho em cà phê sữa đá nha" → cà phê(음식 그림이 들어오면) 또는 em.
   Future<MapEntry<String, String>?> urlInText(String text) async {
     await _ensure();
     if (_base.isEmpty || text.isEmpty) return null;
     final toks = text.toLowerCase().split(RegExp(r'[\s,.!?…:;"()]+')).where((t) => t.isNotEmpty).toList();
     String? best;
     int bestRank = -1;
-    // 2단어 복합어(cà phê, Việt Nam…) 먼저
+    // 2단어 복합어 먼저
     for (var i = 0; i + 1 < toks.length; i++) {
       final w = '${toks[i]} ${toks[i + 1]}';
       if (_byWord.containsKey(w)) return MapEntry(w, _url(_byWord[w]!));
@@ -70,40 +69,17 @@ class ArtService {
     return best == null ? null : MapEntry(best, _url(_byWord[best]!));
   }
 
-  // 회화 레마용 번들 단어장(그림 없는 단어 포함, uk 세션 제작 2026-11-04) — 그림 DB 에 없을 때 본다
-  Map<String, ({String ko, String reading})>? _conv;
-  Future<Map<String, ({String ko, String reading})>> _convWords() async {
-    if (_conv != null) return _conv!;
-    final m = <String, ({String ko, String reading})>{};
-    try {
-      final j = jsonDecode(await loadAssetString('assets/data/words/vi_conv_words.json')) as Map<String, dynamic>;
-      for (final e in (j['entries'] as List? ?? const [])) {
-        final x = e as Map<String, dynamic>;
-        m[(x['word'] as String).toLowerCase()] = (ko: x['ko'] as String? ?? '', reading: x['reading'] as String? ?? '');
-      }
-    } catch (e) {
-      debugPrint('conv words: $e');
-    }
-    return _conv = m;
-  }
-
-  /// 단어장 항목 — 레마 칩용. 그림 DB(그림 있음) → 번들 회화 단어장(그림 없음) 순. 없으면 null.
+  /// 단어장 항목 — 레마 칩용(그림 DB). 없으면 null.
   Future<WordArt?> word(String base) async {
     await _ensure();
     final w = base.toLowerCase();
     final key = _byWord[w];
-    final c = (await _convWords())[w];
-    if (key == null) {
-      return c == null ? null : WordArt(w, c.ko, c.reading, null);
-    }
-    // 그림 DB 는 뜻이 빈 항목이 많고 독음에 북부식이 섞여 있어 번들 값을 먼저 쓴다
+    if (key == null) return null;
     final g = _glossByWord[w];
-    final ko = (g?.ko.isNotEmpty ?? false) ? g!.ko : (c?.ko ?? '');
-    final reading = (c?.reading.isNotEmpty ?? false) ? c!.reading : (g?.reading ?? '');
-    return WordArt(w, ko, reading, _base.isEmpty ? null : _url(key));
+    return WordArt(w, g?.ko ?? '', g?.reading ?? '', _base.isEmpty ? null : _url(key));
   }
 
-  /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 아직 vi 장면 컷이 없으면 null.
+  /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 장면 컷이 없으면 null.
   /// 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f')을 먼저 — 없으면 기본 컷(2026-11-04).
   Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
     final n = (turnNum + 1) ~/ 2;

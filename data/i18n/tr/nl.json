@@ -597,7 +597,12 @@
 "단어 · 플래시카드": "Woorden · Flashcards",
 "토크버스 필수 회화": "Talkverse essentiële dialogen",
 "★ 필수": "★ Essentieel",
-"회화 L1 30편 전부(무료는 20편)": "Alle 30 L1-dialogen (20 gratis)"
+"회화 L1 30편 전부(무료는 20편)": "Alle 30 L1-dialogen (20 gratis)",
+"(앱에 없는 편)": "(Aflevering niet in de app)",
+"사마르칸트행 기차표 사기": "Een treinkaartje naar Samarkand kopen",
+"나브루즈(봄 명절) 인사 배우기": "Groeten voor Navruz (lentefeest) leren",
+"아틀라스 원단으로 옷 맞추기": "Kleding laten maken van atlaszijde",
+"플로프 먹는 법 배우기": "Leren hoe je plov eet"
 },
 "t": {
 "ContentSync: 매니페스트 실패 {0}": "",
@@ -721,6 +726,7 @@
 "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Voortgang {0}% bereikt! Je hebt meer gezegd dan de vorige keer.",
 "🔥 {0}일 연속": "🔥 {0} dagen op rij",
 "🔥 {0}일째 매일 하고 있어요. 최고예요!": "🔥 Je doet het al {0} dagen elke dag. Top!",
-"그림 {0}장 · 약 {1}MB": "{0} afbeeldingen · ca. {1} MB"
+"그림 {0}장 · 약 {1}MB": "{0} afbeeldingen · ca. {1} MB",
+"{0}편 · 들은 편 {1}": "{0} afleveringen · {1} beluisterd"
 }
 }

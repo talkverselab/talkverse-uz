@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../core/speech_service.dart';
 import '../core/theme.dart';
 
-/// 작은 발음 듣기 버튼 — 베트남어 문장을 탭하면 재생(vbee mp3→기기TTS 폴백).
+/// 작은 발음 듣기 버튼 — 우즈베크어 문장을 탭하면 기기 음성으로 재생.
 class SpeakButton extends StatelessWidget {
   final String vi;
   final double size;

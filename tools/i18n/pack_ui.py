@@ -32,13 +32,14 @@ def main():
         if code in DAYS: s['일(날)'] = DAYS[code]
         old = d.get('s', {}).get('예: Minsu')
         if old and '예: Alex' not in s: s['예: Alex'] = re.sub(r'\S+$', 'Alex', old)
-        s.update(COMPAT.get(code, {}))  # 깔린 옛 빌드만 쓰는 문구(지금 코드에는 없음) — 서버 묶음에서 빠지면 그 빌드에서 번역 없이 나온다
+        s.update({k: v for k, v in COMPAT.get(code, {}).items() if not PH.search(k)})  # 깔린 옛 빌드만 쓰는 문구(지금 코드에는 없음) — 서버 묶음에서 빠지면 그 빌드에서 번역 없이 나온다
         t, bad = [], 0
         for k, v in d.get('t', {}).items():
             if k not in T or not v: continue
             if sorted(PH.findall(k)) != sorted(PH.findall(v)) or HAN.search(v):
                 bad += 1; continue
             t.append([k, v])
+        t += [[k, v] for k, v in COMPAT.get(code, {}).items() if PH.search(k)]
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
         (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')

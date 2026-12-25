@@ -15,20 +15,19 @@ void main() {
     ContentSync.instance.audioIndex = {
       'south': {
         'e': {
-          1: {'m': const AudioLine('audio/vi/e/01_m.mp4?v=1', 1000, 'Chào Min', '짜오 민', '안녕 민'), 'f': const AudioLine('audio/vi/e/01_f.mp4?v=1', 1000, 'Chào Min em', '짜오 민 엠', '안녕')},
+          1: {'m': const AudioLine('audio/uz/e/01_m.mp4?v=1', 1000, 'Salom, Min', '살롬 민', '안녕 민'), 'f': const AudioLine('audio/uz/e/01_f.mp4?v=1', 1000, 'Salom, Min opa', '살롬 민 오파', '안녕')},
         },
       },
     };
-    AppPrefs.dialect = Dialect.south;
     AppPrefs.learnerGender.value = 'male';
-    const l = DialogueLine(ep: 'e', num: 1, sp: 'B', vi: 'Chào {name}', ko: '안녕 {name}');
-    const none = DialogueLine(ep: 'e', num: 2, sp: 'B', vi: 'Dạ {name}', ko: '네');
-    expect(l.viText, 'Chào Min');
+    const l = DialogueLine(ep: 'e', num: 1, sp: 'B', vi: 'Salom, {name}', ko: '안녕 {name}');
+    const none = DialogueLine(ep: 'e', num: 2, sp: 'B', vi: 'Ha, {name}', ko: '네');
+    expect(l.viText, 'Salom, Min');
     expect(l.hasName, false);
     expect(none.hasName, true);
     AppPrefs.learnerGender.value = 'female';
-    expect(l.viText, 'Chào Min em');
-    AppPrefs.dialect = Dialect.north;
+    expect(l.viText, 'Salom, Min opa');
+    ContentSync.instance.audioIndex = {};
     expect(DialogueAudio.line('e', 1), null);
     expect(l.hasName, true);
     expect(jsonEncode(1), '1');

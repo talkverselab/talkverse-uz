@@ -1,62 +1,122 @@
 {
  "de": {
-  "회화 L1 20편 전부(무료는 10편)": "Alle 20 L1-Dialoge (10 kostenlos)"
+  "회화 L1 20편 전부(무료는 10편)": "Alle 20 L1-Dialoge (10 kostenlos)",
+  "누적 단어 포함": "Bisherige Wörter einbeziehen",
+  "(이 방언에 없는 편)": "(Folge in diesem Dialekt nicht vorhanden)",
+  "뜻으로 맞는 것을 고르세요.": "Wähle die passende Bedeutung."
  },
  "en": {
-  "회화 L1 20편 전부(무료는 10편)": "All 20 L1 dialogues (10 free)"
+  "회화 L1 20편 전부(무료는 10편)": "All 20 L1 dialogues (10 free)",
+  "누적 단어 포함": "Include cumulative words",
+  "(이 방언에 없는 편)": "(Episode not available in this dialect)",
+  "뜻으로 맞는 것을 고르세요.": "Choose the correct meaning."
  },
  "es": {
-  "회화 L1 20편 전부(무료는 10편)": "Los 20 diálogos de L1 (10 gratis)"
+  "회화 L1 20편 전부(무료는 10편)": "Los 20 diálogos de L1 (10 gratis)",
+  "누적 단어 포함": "Incluir palabras acumuladas",
+  "(이 방언에 없는 편)": "(episodio no disponible en este dialecto)",
+  "뜻으로 맞는 것을 고르세요.": "Elige el significado correcto."
  },
  "fil": {
-  "회화 L1 20편 전부(무료는 10편)": "Lahat ng 20 diyalogo sa L1 (10 libre)"
+  "회화 L1 20편 전부(무료는 10편)": "Lahat ng 20 diyalogo sa L1 (10 libre)",
+  "누적 단어 포함": "Kasama ang mga naipong salita",
+  "(이 방언에 없는 편)": "(Wala ang episode na ito sa diyalektong ito)",
+  "뜻으로 맞는 것을 고르세요.": "Piliin ang tamang kahulugan."
  },
  "fr": {
-  "회화 L1 20편 전부(무료는 10편)": "Les 20 dialogues de L1 (10 gratuits)"
+  "회화 L1 20편 전부(무료는 10편)": "Les 20 dialogues de L1 (10 gratuits)",
+  "누적 단어 포함": "Inclure les mots cumulés",
+  "(이 방언에 없는 편)": "(épisode absent dans ce dialecte)",
+  "뜻으로 맞는 것을 고르세요.": "Choisissez le bon sens."
  },
  "hi": {
-  "회화 L1 20편 전부(무료는 10편)": "L1 के सभी 20 संवाद (10 मुफ़्त)"
+  "회화 L1 20편 전부(무료는 10편)": "L1 के सभी 20 संवाद (10 मुफ़्त)",
+  "누적 단어 포함": "अब तक के शब्द शामिल",
+  "(이 방언에 없는 편)": "(इस बोली में यह एपिसोड नहीं है)",
+  "뜻으로 맞는 것을 고르세요.": "सही अर्थ चुनें।"
  },
  "id": {
-  "회화 L1 20편 전부(무료는 10편)": "Semua 20 dialog L1 (10 gratis)"
+  "회화 L1 20편 전부(무료는 10편)": "Semua 20 dialog L1 (10 gratis)",
+  "누적 단어 포함": "Termasuk kata kumulatif",
+  "(이 방언에 없는 편)": "(Episode tidak ada di dialek ini)",
+  "뜻으로 맞는 것을 고르세요.": "Pilih yang artinya tepat."
  },
  "it": {
-  "회화 L1 20편 전부(무료는 10편)": "Tutti i 20 dialoghi di L1 (10 gratuiti)"
+  "회화 L1 20편 전부(무료는 10편)": "Tutti i 20 dialoghi di L1 (10 gratuiti)",
+  "누적 단어 포함": "Incluse le parole cumulative",
+  "(이 방언에 없는 편)": "(Episodio assente in questo dialetto)",
+  "뜻으로 맞는 것을 고르세요.": "Scegli la risposta giusta per significato."
  },
  "ja": {
-  "회화 L1 20편 전부(무료는 10편)": "L1 会話20話すべて(無料は10話)"
+  "회화 L1 20편 전부(무료는 10편)": "L1 会話20話すべて(無料は10話)",
+  "누적 단어 포함": "累積単語を含む",
+  "(이 방언에 없는 편)": "(この方言にはない話)",
+  "뜻으로 맞는 것을 고르세요.": "意味が合うものを選んでください。"
  },
  "kk": {
-  "회화 L1 20편 전부(무료는 10편)": "L1 деңгейінің барлық 20 диалогы (10-ы тегін)"
+  "회화 L1 20편 전부(무료는 10편)": "L1 деңгейінің барлық 20 диалогы (10-ы тегін)",
+  "누적 단어 포함": "Жинақталған сөздерді қосу",
+  "(이 방언에 없는 편)": "(бұл диалектіде жоқ эпизод)",
+  "뜻으로 맞는 것을 고르세요.": "Мағынасы дұрысын таңдаңыз."
  },
  "km": {
-  "회화 L1 20편 전부(무료는 10편)": "សន្ទនា L1 ទាំង 20 (ឥតគិតថ្លៃ 10)"
+  "회화 L1 20편 전부(무료는 10편)": "សន្ទនា L1 ទាំង 20 (ឥតគិតថ្លៃ 10)",
+  "누적 단어 포함": "រួមទាំងពាក្យដែលបានប្រមូល",
+  "(이 방언에 없는 편)": "(ភាគដែលគ្មានក្នុងគ្រាមភាសានេះ)",
+  "뜻으로 맞는 것을 고르세요.": "សូមជ្រើសរើសអត្ថន័យដែលត្រូវ។"
  },
  "lo": {
-  "회화 L1 20편 전부(무료는 10편)": "ບົດສົນທະນາ L1 ທັງໝົດ 20 ບົດ (ຟຣີ 10 ບົດ)"
+  "회화 L1 20편 전부(무료는 10편)": "ບົດສົນທະນາ L1 ທັງໝົດ 20 ບົດ (ຟຣີ 10 ບົດ)",
+  "누적 단어 포함": "ລວມຄຳສັບສະສົມ",
+  "(이 방언에 없는 편)": "(ບໍ່ມີຕອນນີ້ໃນສຳນຽງນີ້)",
+  "뜻으로 맞는 것을 고르세요.": "ເລືອກຄວາມໝາຍທີ່ຖືກຕ້ອງ."
  },
  "mn": {
-  "회화 L1 20편 전부(무료는 10편)": "L1-ийн бүх 20 харилцан яриа (10 нь үнэгүй)"
+  "회화 L1 20편 전부(무료는 10편)": "L1-ийн бүх 20 харилцан яриа (10 нь үнэгүй)",
+  "누적 단어 포함": "Хуримтлагдсан үгсийг оруулах",
+  "(이 방언에 없는 편)": "(энэ аялгуунд байхгүй анги)",
+  "뜻으로 맞는 것을 고르세요.": "Утгаар нь зөвийг сонгоно уу."
  },
  "ms": {
-  "회화 L1 20편 전부(무료는 10편)": "Kesemua 20 dialog L1 (10 percuma)"
+  "회화 L1 20편 전부(무료는 10편)": "Kesemua 20 dialog L1 (10 percuma)",
+  "누적 단어 포함": "Termasuk perkataan terkumpul",
+  "(이 방언에 없는 편)": "(Episod tiada dalam dialek ini)",
+  "뜻으로 맞는 것을 고르세요.": "Pilih yang betul maknanya."
  },
  "my": {
-  "회화 L1 20편 전부(무료는 10편)": "L1 စကားပြော ၂၀ ခုလုံး (အခမဲ့ ၁၀ ခု)"
+  "회화 L1 20편 전부(무료는 10편)": "L1 စကားပြော ၂၀ ခုလုံး (အခမဲ့ ၁၀ ခု)",
+  "누적 단어 포함": "စုဆောင်းပြီး စကားလုံးများ ပါဝင်",
+  "(이 방언에 없는 편)": "(ဤဒေသိယစကားတွင် မရှိသော အပိုင်း)",
+  "뜻으로 맞는 것을 고르세요.": "အဓိပ္ပာယ်မှန်ကို ရွေးပါ။"
  },
  "nl": {
-  "회화 L1 20편 전부(무료는 10편)": "Alle 20 L1-dialogen (10 gratis)"
+  "회화 L1 20편 전부(무료는 10편)": "Alle 20 L1-dialogen (10 gratis)",
+  "누적 단어 포함": "Inclusief cumulatieve woorden",
+  "(이 방언에 없는 편)": "(Aflevering ontbreekt in dit dialect)",
+  "뜻으로 맞는 것을 고르세요.": "Kies het juiste antwoord op betekenis."
  },
  "pt": {
-  "회화 L1 20편 전부(무료는 10편)": "Todos os 20 diálogos de L1 (10 grátis)"
+  "회화 L1 20편 전부(무료는 10편)": "Todos os 20 diálogos de L1 (10 grátis)",
+  "누적 단어 포함": "Incluir palavras acumuladas",
+  "(이 방언에 없는 편)": "(episódio indisponível neste dialeto)",
+  "뜻으로 맞는 것을 고르세요.": "Escolha o significado correto."
  },
  "th": {
-  "회화 L1 20편 전부(무료는 10편)": "บทสนทนา L1 ทั้ง 20 บท (ฟรี 10 บท)"
+  "회화 L1 20편 전부(무료는 10편)": "บทสนทนา L1 ทั้ง 20 บท (ฟรี 10 บท)",
+  "누적 단어 포함": "รวมคำสะสม",
+  "(이 방언에 없는 편)": "(ไม่มีตอนนี้ในสำเนียงนี้)",
+  "뜻으로 맞는 것을 고르세요.": "เลือกข้อที่ความหมายถูกต้อง"
  },
  "vi": {
-  "회화 L1 20편 전부(무료는 10편)": "Toàn bộ 20 hội thoại L1 (miễn phí 10)"
+  "회화 L1 20편 전부(무료는 10편)": "Toàn bộ 20 hội thoại L1 (miễn phí 10)",
+  "누적 단어 포함": "Gồm cả từ tích lũy",
+  "(이 방언에 없는 편)": "(Tập này không có ở phương ngữ này)",
+  "뜻으로 맞는 것을 고르세요.": "Chọn nghĩa đúng."
  },
  "zh-Hant": {
-  "회화 L1 20편 전부(무료는 10편)": "L1 全部 20 段對話(免費 10 段)"
+  "회화 L1 20편 전부(무료는 10편)": "L1 全部 20 段對話(免費 10 段)",
+  "누적 단어 포함": "包含累積單字",
+  "(이 방언에 없는 편)": "(此方言沒有這一集)",
+  "뜻으로 맞는 것을 고르세요.": "請選出正確的意思。"
  }
 }
