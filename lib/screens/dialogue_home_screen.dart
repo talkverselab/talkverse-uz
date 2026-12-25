@@ -38,13 +38,13 @@ class Domains {
     'culture': 'friends', 'chat': 'friends', 'study': 'work',
     '언어교류앱': 'friends', '채팅': 'friends', '약속': 'love', '직장': 'work',
   };
-  static bool _loaded = false;
+  static int? _loadedRev; // 읽었을 때의 원고 번호 — 서버 원고가 늦게 오면 다시 읽는다
 
   static String of(String raw) => merge[raw] ?? raw;
 
   static Future<void> ensure() async {
-    if (_loaded) return;
-    _loaded = true;
+    if (_loadedRev == DialogueRepository.revision.value) return;
+    _loadedRev = DialogueRepository.revision.value;
     try {
       final j = (jsonDecode(await ScriptSync.instance.load('domains_uz.json')) as Map<String, dynamic>)['domains'] as Map<String, dynamic>?;
       if (j == null) return;

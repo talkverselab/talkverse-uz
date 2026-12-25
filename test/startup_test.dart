@@ -22,6 +22,8 @@ import 'package:uz_app/services/script_sync.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
   late Directory dir;
+  // 기기 상태 읽기를 진짜 시계에서 먼저 끝내 둔다 — 위젯 시험(가짜 시계) 안에서 처음 시작되면 뒤 시험이 그것을 기다리다 멈춘다
+  setUpAll(() => ScriptSync.instance.init());
   setUp(() {
     dir = Directory.systemTemp.createTempSync('startup');
     SharedPreferences.setMockInitialValues({});
@@ -29,6 +31,7 @@ void main() {
         .setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (_) async => dir.path);
   });
   tearDown(() {
+    DialogueRepository.clearAll(); // 가짜 시계 안에서 읽다 만 것을 다음 시험이 이어받지 않게
     Embed.embedded = false;
     UiLang.chosen = false;
     SyncScreen.passed = false;
@@ -118,9 +121,10 @@ void main() {
   });
 
   testWidgets('떠 있는 편 목록은 새 원고가 오면 다시 읽고, 읽는 동안 비지 않는다', (t) async {
-    await t.runAsync(() => DialogueRepository.fresh.load());
+    await t.runAsync(() => loadDomains(DialogueLevel.all.first)); // 미리 읽어 두면 화면은 기다릴 것이 없다
     await t.pumpWidget(MaterialApp(home: DialogueLevelScreen(level: DialogueLevel.all.first)));
-    await t.pumpAndSettle();
+    await t.pump();
+    await t.pump();
     expect(find.byKey(const ValueKey('dlg-domain-$kEssential')), findsOneWidget);
     DialogueRepository.clearAll();
     await t.pump();

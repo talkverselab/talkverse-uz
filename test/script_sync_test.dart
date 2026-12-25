@@ -78,6 +78,27 @@ void main() {
     expect(File('${dir.path}/state.json').existsSync(), isFalse);
   });
 
+  test('나란히 불러도 — 기기 상태를 다 읽기 전에는 옛 원고를 내주거나 서버 확인을 건너뛰지 않는다', () async {
+    File('${dir.path}/files/$a')
+      ..createSync(recursive: true)
+      ..writeAsStringSync(newA);
+    File('${dir.path}/state.json').writeAsStringSync(json.encode({'rev': 3, 'files': {a: sha(newA)}, 'removed': []}));
+    final asked = <String>[];
+    final s = ScriptSync.forTest(
+        dir: dir,
+        fetch: (u) async {
+          asked.add(u);
+          return json.encode({'rev': 3, 'files': {a: sha(newA)}});
+        },
+        baseline: base(2));
+    final first = s.init(); // 읽는 중
+    final (text, changed) = await (s.load(a), s.refresh()).wait;
+    await first;
+    expect(text, newA);
+    expect(changed, isFalse); // 이미 받은 판
+    expect(asked.length, 1); // 서버는 확인했다
+  });
+
   test('서버 rev 가 앱 안 rev 이하면 받지 않는다', () async {
     final s = ScriptSync.forTest(dir: dir, fetch: (u) async => json.encode({'rev': 2, 'files': {a: 'x'}}), baseline: base(2));
     expect(await s.refresh(), isFalse);
