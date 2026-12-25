@@ -12,6 +12,8 @@ import json
 import re
 from pathlib import Path
 
+from pack_content import name_templates
+
 ROOT = Path(__file__).resolve().parents[2]
 HAN = re.compile('[가-힣]')
 PH = re.compile(r'\{\d+\}')
@@ -41,9 +43,13 @@ def main():
             t.append([k, v])
         t += [[k, v] for k, v in COMPAT.get(code, {}).items() if PH.search(k)]
         t.sort(key=lambda x: -len(PH.sub('', x[0])))
+        n_ui = len(t)
+        # 이름이 든 회화 문장 틀 — 12-26 이전 빌드는 영어 뜻풀이의 틀을 먼저 써서, 맨 먼저 싣는 이 묶음에 고른 언어 것을 함께 둔다
+        names = [x for x in name_templates(code) if x[0] not in {k for k, _ in t}]
+        t += names
         han = sum(1 for k, v in d.get('s', {}).items() if k in S and v and HAN.search(v))
         (out_dir / f'{code}.json').write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {len(t)}/{len(T)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')
+        print(f'{code}: 문장 {len(s)}/{len(S)} · 틀 {n_ui}/{len(T)} · 이름 틀 {len(names)} · 뺀 틀 {bad} · 한글 남아 뺀 문장 {han}')
 
 
 if __name__ == '__main__':

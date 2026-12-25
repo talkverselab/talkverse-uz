@@ -24,23 +24,33 @@ def ph_key(x):
     return '|' + x.rsplit('|', 1)[1] if '|' in x else x
 
 
+def name_templates(code):
+    """이름이 든 문장의 틀 — pack_ui.py 가 화면 문구 묶음에도 싣는다(12-26 이전 빌드는 영어 뜻풀이 틀을 먼저 써서)."""
+    return build(code, set())[1]
+
+
+def build(code, ui):
+    s, t, empty, han, ph = {}, [], 0, 0, 0
+    for p in sorted((ROOT / 'data/i18n/content_tr' / code).glob('*.json')):
+        for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
+            if ko in ui: continue
+            if not tr: empty += 1; continue
+            if HAN.search(PH.sub('', tr)): han += 1; continue
+            if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
+            if '{name}' in ko:
+                t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
+            else:
+                s[ko] = tr
+    return s, t, empty, han, ph
+
+
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
         if not d.is_dir(): continue
-        s, t, empty, han, ph = {}, [], 0, 0, 0
-        for p in sorted(d.glob('*.json')):
-            for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
-                if ko in ui: continue
-                if not tr: empty += 1; continue
-                if HAN.search(PH.sub('', tr)): han += 1; continue
-                if sorted(map(ph_key, PH.findall(ko))) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
-                if '{name}' in ko:
-                    t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
-                else:
-                    s[ko] = tr
+        s, t, empty, han, ph = build(d.name, ui)
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

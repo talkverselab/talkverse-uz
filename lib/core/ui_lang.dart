@@ -118,7 +118,9 @@ class UiLang {
         }
       } catch (_) {}
     }
+    int? ui; // 화면 문구 틀 수
     for (final text in texts) {
+      final ts = <(RegExp, String)>[];
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
@@ -135,9 +137,13 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          t.add((re, out));
+          ts.add((re, out));
         }
       } catch (_) {/* 묶음이 없으면 한국어 그대로 */}
+      // 문장(s)은 나중 것이 이기지만 틀은 먼저 맞는 것을 쓴다 → 화면 문구 · 고른 언어 · 영어 차례로 쌓는다
+      // (전에는 영어가 앞이라 이름이 든 문장이 다른 언어에서도 영어로 나왔다, 12-26)
+      t.insertAll(ui ?? 0, ts);
+      ui ??= t.length;
     }
     if (lang != code) return; // 읽는 사이에 언어를 바꿨다
     // 다 읽은 뒤 한꺼번에 바꾼다 — 화면이 떠 있을 때 다시 읽어도 한국어가 비치지 않게
