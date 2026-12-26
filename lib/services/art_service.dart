@@ -79,17 +79,23 @@ class ArtService {
     return WordArt(w, g?.ko ?? '', g?.reading ?? '', _base.isEmpty ? null : _url(key));
   }
 
-  /// 편의 장면 컷(턴 번호 1부터 → 컷 (num+1)~/2). 장면 컷이 없으면 null.
-  /// 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f')을 먼저 — 없으면 기본 컷(2026-11-04).
-  Future<String?> sceneCut(String episodeId, int turnNum, {bool large = false}) async {
-    final n = (turnNum + 1) ~/ 2;
-    if (AppPrefs.isFemale) {
-      final f = await _sceneCuts('${episodeId}_f', large: large);
-      if (f[n] != null) return f[n];
-    }
-    final cuts = await _sceneCuts(episodeId, large: large);
+  /// 대사 [turnNum](1부터)에 보일 컷 — 대사 [total] 줄을 그 편의 컷 수(가장 큰 컷 번호)로 고르게 나눈다(vi·fr 과 같은 규칙, 12-26).
+  /// 줄 i(0부터) → 컷 i×C÷N+1. 두 줄에 한 컷씩 넘기면 8줄이 넘는 편은 그림이 대사보다 앞서간다. 빠진 컷은 가장 가까운 컷, 컷이 없으면 null.
+  static String? pickCut(Map<int, String> cuts, int turnNum, int total) {
     if (cuts.isEmpty) return null;
-    return cuts[n] ?? cuts[cuts.keys.last];
+    final c = cuts.keys.reduce((a, b) => a > b ? a : b);
+    final n = ((turnNum - 1) * c ~/ total + 1).clamp(1, c);
+    return cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
+  }
+
+  /// 편의 장면 컷 URL. 장면 컷이 없으면 null.
+  /// 학습자가 여자로 설정돼 있으면 여자판 컷(편id + '_f')을 먼저, 여자판의 컷 수로 — 없으면 기본 컷(2026-11-04).
+  Future<String?> sceneCut(String episodeId, int turnNum, {required int total, bool large = false}) async {
+    if (AppPrefs.isFemale) {
+      final f = pickCut(await _sceneCuts('${episodeId}_f', large: large), turnNum, total);
+      if (f != null) return f;
+    }
+    return pickCut(await _sceneCuts(episodeId, large: large), turnNum, total);
   }
 
   Future<Map<int, String>> _sceneCuts(String episodeId, {bool large = false}) async {

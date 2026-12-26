@@ -402,7 +402,7 @@ class _ControlBar extends StatelessWidget {
   }
 }
 
-/// 장면 컷: ① 장면 그림(uk `/art/uz/scene`, A·B 한 쌍당 1컷 — 아직 없음) → ② 이 줄 단어의 그림(공용 그림 DB) → ③ 장면 카드.
+/// 장면 컷: ① 장면 그림(uk `/art/uz/scene`, 대사를 컷 수로 고르게 나눔 — 아직 없음) → ② 이 줄 단어의 그림(공용 그림 DB) → ③ 장면 카드.
 /// 둥근 틀, 컷 전환 400ms 페이드. `bubble` 이면 현재 대사를 그림 **아래 띠**(화자 이름표 + 한 줄)로 — 그림을 덮지 않는다(2026-11-04 사용자 지시).
 class SceneCut extends StatelessWidget {
   final Dialogue dialogue;
@@ -415,7 +415,7 @@ class SceneCut extends StatelessWidget {
 
   Future<_ArtPick?> _pick() async {
     if (artUrl != null) return _ArtPick(artUrl!, null);
-    final scene = await ArtService.instance.sceneCut(dialogue.ref, index + 1, large: true);
+    final scene = await ArtService.instance.sceneCut(dialogue.ref, index + 1, total: dialogue.lines.length, large: true);
     if (scene != null) return _ArtPick(scene, null);
     final w = await ArtService.instance.urlInText(line.vi);
     if (w != null) return _ArtPick(w.value, w.key);
