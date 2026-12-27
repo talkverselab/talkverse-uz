@@ -1,9 +1,37 @@
 # 우즈베크어앱(uz) HANDOFF
 
-## 12-26 lab 계정으로 옮겨 재개함
-- 하던 일 없음(서버 원고 rev 17 까지 올림). 지시를 기다림.
-- 재개하면: 새로 시작할 일은 없음, 지시를 기다림. 사용자가 「빌드」라고 하면 — 먼저 `tools/ios_release.sh` 의 성공 판정을 `** EXPORT SUCCEEDED **` 로만 하게 고치고(본보기 el 89e4a859), `~/talkverse/READY/build_turn.sh` 로 빌드. 빌드 11 뒤의 고침(첫 화면·원고 읽기·내려받기 화면·이름 문장 순서)이 그때 들어감. 빌드 뒤 새로 설치해 켜지는 시간과 내려받기 화면을 확인.
-- PC 가 돌아오면 APK·IPA 백업이 남음.
+## ▶▶ 12-27 튀르키예어 세션에 넘김 (사용자 결정, uk 전달)
+사용자 「튀크키예어 우즈벡어 카자흐어를 한 묶음으로 하고 튀르키예어를 중심으로 해」. 기준 코드는 `~/talkverse/tr`, 이어받는 쪽은 튀르키예어 세션. 우즈베크어 세션은 이 글을 쓰고 닫힘. 그림·서버는 같이 쓰고 스토어 앱(번들 ID·상품)은 따로 둠. **합칠 때 볼 것은 `MERGE_ANSWERS.md`.**
+
+**지금 상태**
+- 하던 일 없음. 앱 코드 마지막 커밋 97371f9, 시험 64개 통과(12-26). 커밋 안 된 것 없음. 돌고 있는 명령·하위 에이전트·크롬 없음.
+- 서버 원고 rev 17. 회화 30편(L1 20 + 필수 10), 화면 언어 20개 번역 다 됨, 회화 음성 600개, 그림 0장.
+- 나간 빌드: 안드로이드 11(https://apps.talkverse.uk/op1L2/1533) · 아이폰 TestFlight 0.1.0 (2612251825), 둘 다 fc85119. **폰에서 켜 본 확인은 아직 없음**(첫 실행 언어·아이콘·소리·구독).
+
+**다음 빌드에 들어갈 것(이미 커밋됨)**: 켤 때 첫 화면 바로 그리기 · 내려받기 「나중에」 기억과 설정에서 이어 받기 · 이름이 든 문장 순서 · 회화 그림 컷 나누기 · 낱말 칩 짧은 뜻.
+
+**기다리는 일**
+- 사용자가 「빌드」라고 할 때만: `tools/ios_release.sh` 성공 판정부터 고침(본보기 el 89e4a859) → 번호 12 로 빌드 → 새로 설치해 켜지는 시간과 내려받기 화면 확인.
+- 사용자: 폰에서 소리·첫 화면·아이콘 확인, TestFlight 내부 그룹에 본인 추가, 상품 `lang_uz_1m/3m/1y/life` 스토어 등록.
+- PC 가 돌아오면 APK·IPA 백업(파일은 치웠으니 IPA 는 다시 만들어야 함).
+- 지시 없음: 심사 제출, 회화 그림(계획 20편 있음), L2 회화 30편(밑글 `data/newconv/draft/l2.txt`), L0·단어·글자 자료.
+- 아티팩트 「우즈베크어 필수 회화」는 검수 전 글이 그대로 남아 있음.
+
+**자주 쓰는 명령**(저장소 루트에서)
+- 검사: `flutter analyze lib test` · `flutter test`. 번역이 서버와 같은지 `python3 ~/talkverse-uk/tools/i18n_server_diff.py`.
+- 빌드: `~/talkverse/READY/build_turn.sh uz <명령>` 을 백그라운드로(줄 보기 `--list`). 명령은 아래 「앱 운영 사실」.
+- 서버 원고: `python3 tools/script_publish.py`(미리 보기) → 「빠짐」이 1 이상이면 uk 에 먼저 물음 → 서버 사본을 `~/talkverse/READY/backup_uz_script_rev<N>_<날짜>/` 에 둠 → `--publish` → 다시 받아 해시 대조 → `assets/data/script_rev.json` 커밋.
+- 화면 문구: `python3 tools/i18n/extract_ui.py` → `data/i18n/tr/<언어>.json` 채움 → `python3 tools/i18n/pack_ui.py` → 원고 올리기.
+- 뜻풀이 번역: `python3 tools/i18n/extract_content.py` → `data/i18n/content_tr/<언어>/` → `python3 tools/i18n/pack_content.py --upload`.
+- 회화 원고: `data/newconv/review/*.txt` 를 고침 → `python3 tools/newconv/to_app.py` → 번역 → 원고 올리기.
+- 제미나이 검수: `/usr/bin/python3 ~/talkverse/READY/gemini_turn.py uz <질문 파일> <답 파일>`.
+
+**사용자가 정한 것**(자세히는 아래 「정해진 것」)
+- 낱말은 상위 1,000위까지(밖은 회화에 나오면 더함) · 회화 150편 · L3 까지 · 내용은 제미나이 검수를 거침.
+- 언어 이름 「Oʻzbekcha」, 아이콘 「Oʻ」. 빌드는 사용자가 말할 때만. 출시국은 `LAUNCH_COUNTRIES.md` 만.
+- 일상 업무는 Opus 5.6, 기획과 필수 회화 대본은 Fable.
+- 결정할 것은 사용자에게 고르는 방식으로 직접 물음(알림과 함께).
+- 저장소는 공개: 비밀·개인 정보·전자책 본문을 넣지 않음. CLAUDE.md 를 만들지 않음.
 
 _2026-12-03 vi `7690f90` 을 복제해 시작. **12-13 외부 리뷰 수정·빌드 10(아래 첫 절)** · 2026-12-10 사용자 지시(uk 전달)로 세션 닫음 — 화면 리뷰 통과(uk 판정, 빌드 7) 뒤 심사 4건(빌드 8)·영어 화면 확인(빌드 9)까지, 심사 제출 대기. 다시 열기 = `~/logs/rc/start_uz_lab.sh`._
 
