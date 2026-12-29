@@ -284,7 +284,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       var ds = byRepo[repo.key];
       if (ds == null) {
         ds = byRepo[repo.key] = await repo.load().catchError((_) => <Dialogue>[]);
-        pool.addAll([for (final d in ds) ...d.lines]);
+        pool.addAll([for (final d in ds) if (!Locks.episode(repo, d)) ...d.lines]); // 오답 보기에 잠긴 편의 문장을 쓰지 않는다(2026-12-29)
       }
       final d = ds.where((d) => dialogueIdOf(repo, d) == did).firstOrNull;
       final i = d == null || turn == null ? -1 : [for (var k = 0; k < d.lines.length; k++) turnOf(d.lines[k], k)].indexOf(turn);
